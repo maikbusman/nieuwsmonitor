@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nieuwsmonitor Ísey Skyr Nederland</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logos/isey.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="kop">
+    <div class="kop-binnen">
+      <a class="merk" href="#/vandaag" aria-label="Naar Vandaag">
+        <img src="assets/logos/isey.png" alt="Ísey Skyr" class="merk-logo">
+        <span class="merk-naam">Nieuwsmonitor</span>
+      </a>
+      <button class="menu-knop" id="menuKnop" aria-expanded="false" aria-controls="menu" aria-label="Menu openen">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Hoofdmenu">
+        <a href="#/vandaag" data-route="vandaag">Vandaag</a>
+        <a href="#/week" data-route="week">Weekoverzicht</a>
+        <a href="#/maand" data-route="maand">Maandoverzicht</a>
+        <a href="#/logboek" data-route="logboek">Logboek</a>
+      </nav>
+      <div class="scaninfo" id="scaninfo"></div>
+    </div>
+  </header>
+
+  <div id="melding" class="melding" hidden></div>
+
+  <main id="app" class="pagina">
+    <p class="laden">Nieuwsmonitor laden…</p>
+  </main>
+
+  <footer class="voet">
+    <span><strong>Nieuwsmonitor Ísey Skyr Nederland</strong> · Ísey Skyr (zuivel) · Spraga (kombucha) · LOHILO (ijs)</span>
+    <span>Testdashboard (stageproject). Beoordeling door Claude; scores zijn een hulpmiddel, geen oordeel van de redactie.</span>
+  </footer>
+
+  <div id="exportVenster" class="venster-achtergrond" hidden>
+    <div class="venster" role="dialog" aria-modal="true" aria-labelledby="exportTitel">
+      <div class="venster-kop">
+        <h2 id="exportTitel">Exporteer briefing</h2>
+        <button class="sluit" data-sluit aria-label="Sluiten">×</button>
+      </div>
+      <label class="veld">Periode
+        <select id="expPeriode"></select>
+      </label>
+      <fieldset class="veld">
+        <legend>Merken</legend>
+        <label class="keuze"><input type="radio" name="expScope" value="merk" checked> <span id="expMerkLabel">Alleen dit merk</span></label>
+        <label class="keuze"><input type="radio" name="expScope" value="alle"> Alle merken</label>
+      </fieldset>
+      <fieldset class="veld">
+        <legend>Formaat</legend>
+        <label class="keuze"><input type="radio" name="expFormaat" value="word" checked> Word (.doc)</label>
+        <label class="keuze"><input type="radio" name="expFormaat" value="pdf"> PDF</label>
+      </fieldset>
+      <p class="teller" id="expTeller"></p>
+      <p class="hint" id="expHint" hidden>Je browser opent het afdrukvenster. Kies daar <strong>Opslaan als PDF</strong>.</p>
+      <div class="venster-voet">
+        <button class="knop knop-licht" data-sluit>Annuleren</button>
+        <button class="knop knop-primair" id="expDownload">Downloaden</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
