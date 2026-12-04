@@ -1,0 +1,106 @@
+{
+  "_uitleg": "Grove filter: een artikel gaat door naar een tabblad als de titel of samenvatting minstens één van deze woorden bevat. Daarna beslist Gemini of het echt relevant is. Hoofdletters maken niet uit.",
+  "tabs": {
+    "isey": {
+      "naam": "Ísey Skyr",
+      "woorden": [
+        "isey",
+        "ísey",
+        "skyr",
+        "ijslandse yoghurt",
+        "kwark",
+        "eiwitrijk",
+        "high protein",
+        "proteïne",
+        "proteine",
+        "yoghurt",
+        "zuivel",
+        "arla",
+        "danone",
+        "friesland campina",
+        "frieslandcampina",
+        "melkunie",
+        "optimel",
+        "mjólkursamsalan"
+      ]
+    },
+    "spraga": {
+      "naam": "Spraga",
+      "woorden": [
+        "spraga",
+        "kombucha",
+        "gefermenteerd",
+        "gefermenteerde",
+        "functionele drank",
+        "functional drink",
+        "probiotic",
+        "probiotica",
+        "darmgezondheid",
+        "frisdrank",
+        "softdrink",
+        "suikervrij",
+        "light frisdrank"
+      ]
+    },
+    "lohilo": {
+      "naam": "LOHILO",
+      "woorden": [
+        "lohilo",
+        "eiwitijs",
+        "proteïne-ijs",
+        "proteine ijs",
+        "protein ice cream",
+        "roomijs",
+        "ijsjes",
+        "ijsmerk",
+        "diepvriesijs",
+        "halo top",
+        "ben & jerry",
+        "ola ",
+        "magnum",
+        "consumptie-ijs"
+      ]
+    },
+    "algemeen": {
+      "naam": "Algemeen / supermarkt",
+      "woorden": [
+        "supermarkt",
+        "albert heijn",
+        "jumbo",
+        "lidl",
+        "aldi",
+        "plus ",
+        "dirk ",
+        "dekamarkt",
+        "coop",
+        "spar ",
+        "ekoplaza",
+        "picnic",
+        "colruyt",
+        "delhaize",
+        "carrefour",
+        "hoogvliet",
+        "vomar",
+        "retail",
+        "fmcg",
+        "huismerk",
+        "private label",
+        "a-merk",
+        "schap",
+        "promodruk",
+        "promotie",
+        "prijsoorlog",
+        "levensmiddelen",
+        "foodservice",
+        "boodschappen",
+        "nielsen",
+        "circana",
+        "gfk",
+        "voedselprijzen",
+        "foodsector",
+        "consumentenbestedingen",
+        "levensmiddelenindustrie"
+      ]
+    }
+  }
+}

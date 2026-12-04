@@ -1,0 +1,54 @@
+# Dagelijkse nieuwsscan.
+#
+# Tijdstip: GitHub rekent in UTC. 10:00 Nederlandse tijd = 08:00 UTC (zomertijd) of 09:00 UTC (wintertijd).
+# Daarom staat de taak op beide tijden gepland. Het script (scripts/run.py) controleert zelf of het in
+# Nederland 10:00 of later is en of de geplande run van vandaag al gedaan is. Zo draait hij één keer per dag.
+# Let op: GitHub start geplande taken soms 5-30 minuten later dan gepland.
+#
+# Handmatig starten: tabblad "Actions" > "Dagelijkse nieuwsscan" > knop "Run workflow".
+
+name: Dagelijkse nieuwsscan
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # om de resultaten (data/*.json) terug te schrijven
+  models: read      # om GitHub Models te gebruiken voor de beoordeling
+
+concurrency:
+  group: nieuwsscan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Python klaarzetten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Nieuws ophalen en beoordelen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/run.py --trigger "${{ github.event_name }}" --door "${{ github.actor }}"
+
+      - name: Resultaten opslaan
+        run: |
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "Geen wijzigingen in data/ (run overgeslagen of niets nieuws)."
+            exit 0
+          fi
+          git config user.name "nieuwsmonitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Nieuwsscan $(TZ=Europe/Amsterdam date '+%Y-%m-%d %H:%M')"
+          git push

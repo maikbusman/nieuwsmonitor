@@ -1,0 +1,80 @@
+{
+  "_uitleg": "Lijst met nieuwsbronnen. 'tab' leeg = artikel gaat door de trefwoordfilter; 'tab' gevuld = het artikel hoort direct bij dat merk (zoekopdracht op merknaam). 'toegang' is een inschatting per bron: gratis of abonnement.",
+  "bronnen": [
+    {
+      "id": "distrifood",
+      "naam": "Distrifood",
+      "url": "https://www.distrifood.nl/rss.xml",
+      "toegang": "abonnement"
+    },
+    {
+      "id": "retaildetail-nl",
+      "naam": "RetailDetail NL",
+      "url": "https://www.retaildetail.nl/nl/rss",
+      "toegang": "gratis"
+    },
+    {
+      "id": "retaildetail-be",
+      "naam": "RetailDetail BE",
+      "url": "https://www.retaildetail.be/nl/rss",
+      "toegang": "gratis"
+    },
+    {
+      "id": "foodpersonality",
+      "naam": "FoodPersonality",
+      "url": "https://www.foodpersonality.nl/feed/",
+      "toegang": "abonnement",
+      "actief": false,
+      "_reden_uit": "Website weigert automatische toegang (HTTP 403, getest 4 dec 2026). Vervangen door de Google Nieuws-bron hieronder."
+    },
+    {
+      "id": "foodpersonality-via-google",
+      "naam": "FoodPersonality (via Google Nieuws)",
+      "url": "https://news.google.com/rss/search?q=site:foodpersonality.nl+when:7d&hl=nl&gl=NL&ceid=NL:nl",
+      "toegang": "abonnement",
+      "bronnaam_vast": "FoodPersonality"
+    },
+    {
+      "id": "foodclicks",
+      "naam": "FoodClicks",
+      "url": "https://www.foodclicks.nl/rss",
+      "toegang": "gratis"
+    },
+    {
+      "id": "google-isey-nl",
+      "naam": "Google Nieuws: Ísey Skyr (NL)",
+      "url": "https://news.google.com/rss/search?q=%22Isey+Skyr%22+OR+%22%C3%8Dsey%22+OR+skyr&hl=nl&gl=NL&ceid=NL:nl",
+      "tab": "isey"
+    },
+    {
+      "id": "google-isey-en",
+      "naam": "Google Nieuws: Ísey Skyr (internationaal)",
+      "url": "https://news.google.com/rss/search?q=%22Isey+Skyr%22+OR+%22%C3%8Dsey+Skyr%22&hl=en-US&gl=US&ceid=US:en",
+      "tab": "isey"
+    },
+    {
+      "id": "google-spraga-nl",
+      "naam": "Google Nieuws: Spraga (NL)",
+      "url": "https://news.google.com/rss/search?q=Spraga&hl=nl&gl=NL&ceid=NL:nl",
+      "tab": "spraga"
+    },
+    {
+      "id": "google-spraga-en",
+      "naam": "Google Nieuws: Spraga (internationaal)",
+      "url": "https://news.google.com/rss/search?q=Spraga&hl=en-US&gl=US&ceid=US:en",
+      "tab": "spraga"
+    },
+    {
+      "id": "google-lohilo-nl",
+      "naam": "Google Nieuws: LOHILO (NL)",
+      "url": "https://news.google.com/rss/search?q=LOHILO&hl=nl&gl=NL&ceid=NL:nl",
+      "tab": "lohilo"
+    },
+    {
+      "id": "google-lohilo-en",
+      "naam": "Google Nieuws: LOHILO (internationaal)",
+      "url": "https://news.google.com/rss/search?q=LOHILO&hl=en-US&gl=US&ceid=US:en",
+      "tab": "lohilo"
+    }
+  ]
+}
