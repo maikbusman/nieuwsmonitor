@@ -325,6 +325,13 @@
   }
 
   function lijstHTML() {
+    // Knop naar de laatste dag met nieuws (in plaats van een lege periode)
+    function laatsteKnop(totaal, filterActief) {
+      if (filterActief || !totaal) return "";
+      const laatste = vanTab(staat.tab).map(v => v.dag).sort().pop();
+      if (staat.periode.soort === "dag" && staat.periode.dag === laatste) return "";
+      return `<div style="margin-top:12px"><button class="knop" data-periode='${esc(JSON.stringify({ soort: "dag", dag: laatste }))}'>Naar het laatste nieuws (${esc(dagNaam(laatste))})</button></div>`;
+    }
     const lijst = gefilterd();
     if (!lijst.length) {
       const totaal = vanTab(staat.tab).length;
@@ -332,7 +339,7 @@
       return `<div class="blok leeg"><strong>Geen nieuws voor deze periode</strong>
         ${filterActief ? "Er zijn geen artikelen die aan je zoekopdracht of filters voldoen." : `Er zijn geen duidelijk relevante artikelen binnengekomen in deze periode voor ${esc(TAB[staat.tab].naam)}.`}
         In totaal zijn er ${totaal} relevante ${totaal === 1 ? "artikel" : "artikelen"} beschikbaar in het archief.
-        <div style="margin-top:12px"><button class="knop" data-periode='${esc(JSON.stringify({ soort: "maand" }))}'>Deze maand bekijken</button></div></div>`;
+        ${laatsteKnop(totaal, filterActief)}</div>`;
     }
     const perDag = new Map();
     for (const v of lijst) { if (!perDag.has(v.dag)) perDag.set(v.dag, []); perDag.get(v.dag).push(v); }
