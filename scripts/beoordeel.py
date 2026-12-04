@@ -22,7 +22,7 @@ TIMEOUT_SEC = 240
 
 TABS_UITLEG = {
     "isey": "Ísey Skyr: IJslandse skyr (zuivel, eiwitrijk). Relevant: skyr, kwark, high-protein zuivel, concurrenten (huismerk-skyr, Arla, Danone, FrieslandCampina), zuivelschap in NL/BE-supermarkten, Ísey zelf.",
-    "spraga": "Spraga: kombucha / gefermenteerde functionele frisdrank. Relevant: kombucha, functionele en gezonde frisdranken, concurrenten, frisdrankschap, Spraga zelf.",
+    "spraga": "Spraga: kombucha / gefermenteerde functionele drank. Relevant: Spraga zelf, kombucha, gefermenteerde of functionele dranken, en schap- of assortimentsnieuws over die categorie.",
     "lohilo": "LOHILO: eiwitrijk light-ijs. Relevant: (eiwit)ijs, ijsschap, ijsmerken en concurrenten (Halo Top, Ben & Jerry's, Magnum, Ola), LOHILO zelf.",
     "algemeen": "Algemeen / supermarkt: Nederlandse en Belgische supermarkten, retail en FMCG-trends die een salesteam van een A-merk zuivel/drank/ijs moet weten (promoties, huismerken, prijzen, listings, schap, inkoop, consumententrends).",
 }
@@ -31,6 +31,21 @@ INSTRUCTIE = (
     "Je bent een nieuwsanalist voor het salesteam van Ísey Skyr Nederland, dat de merken Ísey Skyr, Spraga en LOHILO "
     "verkoopt aan Nederlandse en Belgische supermarkten. Beoordeel de nieuwsartikelen hieronder op relevantie voor dit salesteam.\n\n"
     "Tabbladen:\n" + "\n".join(f"- {k}: {v}" for k, v in TABS_UITLEG.items()) + "\n\n"
+    "STRENGE REGELS VOOR SCORE 2:\n"
+    "- spraga: score 2 ALLEEN bij nieuws over Spraga, kombucha, gefermenteerde of functionele dranken, of schap- en "
+    "assortimentsnieuws over die categorie. Algemeen frisdrank-, Coca-Cola-, bier-, water- of drankenmarktnieuws krijgt MAXIMAAL score 1.\n"
+    "- algemeen: score 2 ALLEEN als het nieuws direct invloed heeft op zuivel, gezonde voeding, prijzen en promoties, "
+    "beschikbaarheid in het schap of assortimentsbeslissingen van supermarkten. Podcasts, weekoverzichten, nieuwsrubrieken "
+    "(zoals 'Niet te missen' of 'Check-out'), opinies en algemene bedrijfsnieuwtjes (personeel, campagnes, beveiliging, "
+    "IT, cyberhacks, winkeltechniek) krijgen MAXIMAAL score 1.\n"
+    "- isey en lohilo: score 2 bij nieuws over het merk zelf, directe concurrenten of het schap/assortiment van die categorie.\n"
+    "Twijfel je, geef dan score 1.\n\n"
+    "VERHALEN SAMENVOEGEN: hetzelfde nieuws wordt vaak door meerdere bronnen gemeld (bijv. 'AH verplaatst productie skyr "
+    "naar Heerenveen' en 'AH en A-ware breiden productie kwark en skyr uit'). Geef daarom per artikel ook:\n"
+    "- zelfde_als: het verhaal_id uit de lijst 'Bekende verhalen' als het artikel over precies dezelfde gebeurtenis gaat, anders null\n"
+    "- groep: een kort label (2-4 woorden) dat GELIJK is voor artikelen in deze aanvraag die over dezelfde gebeurtenis gaan; "
+    "elk ander artikel krijgt een eigen, uniek label\n"
+    "Alleen samenvoegen bij dezelfde gebeurtenis, niet bij alleen hetzelfde onderwerp.\n\n"
     "Geef per artikel:\n"
     "- score: 0 = niet relevant, 1 = twijfel, 2 = duidelijk relevant voor het salesteam\n"
     "- impact: 1 t/m 10, hoe groot de impact is op de verkoop of het gesprek met supermarkten (10 = zeer groot)\n"
@@ -39,8 +54,8 @@ INSTRUCTIE = (
     "- samenvatting: 1-2 Nederlandse zinnen in je EIGEN woorden over waar het artikel over gaat (max 40 woorden). "
     "Kopieer geen zinnen uit de tekst. Verzin niets wat niet in titel of tekst staat.\n\n"
     "Antwoord met ALLEEN geldige JSON, zonder uitleg ervoor of erna, in deze vorm:\n"
-    '{"artikelen": [{"id": "...", "score": 0, "impact": 1, "tabs": [], "uitleg": "...", "samenvatting": "..."}]}\n\n'
-    "Artikelen:\n"
+    '{"artikelen": [{"id": "...", "score": 0, "impact": 1, "tabs": [], "uitleg": "...", "samenvatting": "...", "zelfde_als": null, "groep": "..."}]}\n\n'
+
 )
 
 # Teksten waaraan we zien dat we moeten stoppen (te veel aanvragen, overbelast of Pro-limiet bereikt).
@@ -105,8 +120,11 @@ def _lees_json(tekst):
     return json.loads(tekst[begin:eind + 1])
 
 
-def beoordeel_batch(batch):
-    """batch: lijst dicts met id, titel, bron, tabs (kandidaten), _snippet. Geeft dict id -> oordeel."""
+def beoordeel_batch(batch, bekende_verhalen=None):
+    """batch: lijst dicts met id, titel, bron, tabs (kandidaten), _snippet.
+    bekende_verhalen: lijst {"verhaal_id", "titel"} van recente verhalen (om dubbel nieuws samen te voegen).
+    Geeft dict id -> oordeel (met 'verhaal': het id van het verhaal waar het artikel bij hoort)."""
+    bekende_verhalen = bekende_verhalen or []
     regels = [{
         "id": a["id"],
         "titel": a["titel"],
@@ -114,7 +132,12 @@ def beoordeel_batch(batch):
         "kandidaat_tabs": list(a["tabs"].keys()),
         "tekst": (a.get("_snippet") or "")[:400],
     } for a in batch]
-    antwoord, _meta = _claude(INSTRUCTIE + json.dumps(regels, ensure_ascii=False))
+    prompt = (INSTRUCTIE
+              + "Bekende verhalen (laatste dagen):\n" + json.dumps(bekende_verhalen, ensure_ascii=False) + "\n\n"
+              + "Artikelen:\n" + json.dumps(regels, ensure_ascii=False))
+    antwoord, _meta = _claude(prompt)
+    bekende_ids = {v["verhaal_id"] for v in bekende_verhalen}
+    groep_naar_verhaal = {}
     data = _lees_json(antwoord)
 
     per_id = {a["id"]: a for a in batch}
@@ -131,7 +154,16 @@ def beoordeel_batch(batch):
         tabs = [t for t in (r.get("tabs") or []) if t in art["tabs"]]
         if score == 2 and not tabs:
             tabs = list(art["tabs"].keys())
+        zelfde = r.get("zelfde_als")
+        groep = str(r.get("groep") or "").strip().lower()
+        if zelfde in bekende_ids:
+            verhaal = zelfde
+        elif groep:
+            verhaal = groep_naar_verhaal.setdefault(groep, art["id"])
+        else:
+            verhaal = art["id"]
         uit[art["id"]] = {
+            "verhaal": verhaal,
             "score": score,
             "impact": impact,
             "tabs": tabs if score > 0 else [],
@@ -142,16 +174,25 @@ def beoordeel_batch(batch):
     return uit
 
 
-def beoordeel_alles(wachtend, max_aanvragen=10, batch_grootte=25, pauze=5):
+def beoordeel_alles(wachtend, max_aanvragen=10, batch_grootte=25, pauze=5, bekende_verhalen=None):
     """Beoordeelt in batches. Geeft (oordelen, aantal_aanvragen, fout_of_None).
-    Stopt direct bij 429/503 of een Pro-limiet; wat al beoordeeld is blijft bewaard."""
+    Stopt direct bij 429/503 of een Pro-limiet; wat al beoordeeld is blijft bewaard.
+    Na elke batch worden de nieuwe verhalen toegevoegd, zodat de volgende batch ze ook kent."""
     oordelen, aanvragen, fout = {}, 0, None
+    bekende_verhalen = list(bekende_verhalen or [])
+    per_id = {a["id"]: a for a in wachtend}
     for i in range(0, len(wachtend), batch_grootte):
         if aanvragen >= max_aanvragen:
             break
         aanvragen += 1
         try:
-            oordelen.update(beoordeel_batch(wachtend[i:i + batch_grootte]))
+            nieuw = beoordeel_batch(wachtend[i:i + batch_grootte], bekende_verhalen[-80:])
+            oordelen.update(nieuw)
+            bekend = {v["verhaal_id"] for v in bekende_verhalen}
+            for art_id, o in nieuw.items():
+                if o["score"] >= 1 and o["verhaal"] not in bekend:
+                    bekende_verhalen.append({"verhaal_id": o["verhaal"], "titel": per_id[art_id]["titel"]})
+                    bekend.add(o["verhaal"])
         except Gestopt as e:
             fout = {"soort": "gestopt", "code": e.code, "melding": str(e)[:300]}
             break

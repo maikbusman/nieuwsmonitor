@@ -14,6 +14,11 @@ on:
     - cron: "0 8 * * *"
     - cron: "0 9 * * *"
   workflow_dispatch:
+    inputs:
+      opnieuw_beoordelen:
+        description: "Alle artikelen eenmalig opnieuw beoordelen (alleen na nieuwe beoordelingsregels)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # om de resultaten (data/*.json) terug te schrijven
@@ -44,7 +49,7 @@ jobs:
         env:
           # Toegangspas van je Claude Pro-abonnement, als geheim opgeslagen door /install-github-app.
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: python scripts/run.py --trigger "${{ github.event_name }}" --door "${{ github.actor }}"
+        run: python scripts/run.py --trigger "${{ github.event_name }}" --door "${{ github.actor }}" ${{ inputs.opnieuw_beoordelen && '--opnieuw' || '' }}
 
       - name: Resultaten opslaan
         run: |

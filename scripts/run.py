@@ -72,6 +72,8 @@ def main():
     p.add_argument("--trigger", default=os.environ.get("GITHUB_EVENT_NAME", "lokaal"))
     p.add_argument("--door", default=os.environ.get("GITHUB_ACTOR", "onbekend"))
     p.add_argument("--data", default=str(DATA))
+    p.add_argument("--opnieuw", action="store_true",
+                   help="eenmalig ALLE artikelen opnieuw beoordelen (alleen handmatig, bijv. na nieuwe regels)")
     args = p.parse_args()
 
     data_map = Path(args.data)
@@ -86,6 +88,12 @@ def main():
 
     artikelen = lees(data_map / "artikelen.json", {})
     wachtrij = lees(data_map / "wachtrij.json", [])
+
+    opnieuw = args.opnieuw and args.trigger != "schedule"
+    if opnieuw:
+        for a in artikelen.values():
+            a["beoordeling"] = None
+        wachtrij = list(artikelen.keys())
 
     # 1. Nieuws ophalen
     opgehaald, bron_log = verzamel.verzamel(nu)
@@ -122,7 +130,17 @@ def main():
         ai_fout = {"soort": "fout", "code": None,
                    "melding": "Geheim CLAUDE_CODE_OAUTH_TOKEN ontbreekt in GitHub (stel in met /install-github-app)"}
     elif te_doen:
-        oordelen, aanvragen, ai_fout = beoordeel.beoordeel_alles(te_doen, MAX_AANVRAGEN, BATCH)
+        grens_verhaal = (nu - timedelta(days=10)).isoformat()
+        bekende, gezien = [], set()
+        for a in sorted(artikelen.values(), key=lambda x: x.get("gepubliceerd") or "", reverse=True):
+            o = a.get("beoordeling")
+            if o and o["score"] >= 1 and (a.get("gepubliceerd") or "") >= grens_verhaal:
+                v = o.get("verhaal") or a["id"]
+                if v not in gezien:
+                    gezien.add(v)
+                    bekende.append({"verhaal_id": v, "titel": a["titel"]})
+        oordelen, aanvragen, ai_fout = beoordeel.beoordeel_alles(
+            te_doen, MAX_AANVRAGEN, BATCH, bekende_verhalen=list(reversed(bekende[:80])))
 
     tijd = nu.isoformat(timespec="seconds")
     for art_id, o in oordelen.items():
@@ -162,6 +180,7 @@ def main():
         "ai_model": beoordeel.MODEL_NAAM,
         "ai_fout": ai_fout,
         "wachtrij_over": len(wachtrij),
+        "opnieuw_beoordeeld": opnieuw,
         "bronnen": bron_log,
         "bron_fouten": bron_fouten,
         "run_url": (f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
