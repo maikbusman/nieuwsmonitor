@@ -1825,5 +1825,166 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T10:30:34+00:00"
   }
+ },
+ "189ed159c3a2d54c": {
+  "id": "189ed159c3a2d54c",
+  "titel": "Onderzoek: Agf en vlees extra populair bij glp-1-gebruikers, brood verliest",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202848/onderzoek-versafdeling-extra-populair-bij-glp-1-gebruikers-brood-verliest",
+  "gepubliceerd": "2026-12-04T12:13:36+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "189ed159c3a2d54c",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Consumententrend rond glp-1 raakt gezonde voeding, maar heeft geen directe impact op zuivel of ijs; twijfelgeval.",
+   "samenvatting": "Onderzoek meldt dat gebruikers van glp-1-medicijnen in de supermarkt vaker agf en vlees kopen en minder brood.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
+ },
+ "12eecc207b0519d1": {
+  "id": "12eecc207b0519d1",
+  "titel": "🎧 Distrifood Podcast: De koers van Plus na een moeizame fusie",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202847/%f0%9f%8e%a7-distrifood-podcast-de-koers-van-plus-na-een-moeizame-fusie",
+  "gepubliceerd": "2026-12-04T12:02:04+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "12eecc207b0519d1",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Podcast over de Plus-koers na een fusie; podcasts krijgen maximaal score 1.",
+   "samenvatting": "Plus herpakt na een moeizame fusie zijn koers en wil met lokale impact nationaal groeien.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
+ },
+ "96f5d470b3fd4441": {
+  "id": "96f5d470b3fd4441",
+  "titel": "Supermarkten blijven flink achter bij omzetgroei detailhandel",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202725/supermarkten-blijven-flink-achter-bij-omzetgroei-detailhandel",
+  "gepubliceerd": "2026-12-01T09:44:00+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "96f5d470b3fd4441",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Algemene omzetcijfers van de detailhandel; geen directe impact op zuivel, prijzen of schap.",
+   "samenvatting": "Nederlandse supermarkten hadden in oktober een matige maand en blijven achter bij de omzetgroei van de detailhandel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
+ },
+ "8fc3ce4e4aba13ad": {
+  "id": "8fc3ce4e4aba13ad",
+  "titel": "Plus wil volgend jaar 40 supermarkten ombouwen naar Briljant 3.0",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202726/plus-wil-volgend-jaar-40-supermarkten-ombouwen-naar-briljant-3-0",
+  "gepubliceerd": "2026-12-01T09:16:39+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8fc3ce4e4aba13ad",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Ombouw van veertig Plus-winkels kan later assortimentswijzigingen geven; nu nog niet direct relevant.",
+   "samenvatting": "Plus wil volgend jaar ongeveer veertig supermarkten ombouwen naar het Briljant 3.0-concept.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
+ },
+ "846aab3c1f0ac1e2": {
+  "id": "846aab3c1f0ac1e2",
+  "titel": "[In Beeld] Streetfoodconcept Delhaize maakt Belgisch debuut in compact formaat",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/in-beeld-streetfoodconcept-delhaize-maakt-belgisch-debuut-in-compact-formaat/",
+  "gepubliceerd": "2026-12-03T13:20:54+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "a5e82bf234aef7ce",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Winkelconcept in België zonder directe impact op zuivel, drank of ijs; zelfde gebeurtenis als eerder gemeld bericht.",
+   "samenvatting": "Delhaize opent in Elsene een compacte Proxy-winkel met Cravy-streetfoodstand, waar klanten warme gerechten en snacks kunnen bestellen om mee te nemen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
+ },
+ "b3c94abe9be6a317": {
+  "id": "b3c94abe9be6a317",
+  "titel": "Tech in de super: Wat Albert Heijn is overkomen, is een ‘wake-up call’",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlNWYzhTb08wWS1RdE9vb1k1aTdzY0UzYXlHNmtnYVRpeTN1ampwbTBkSTRWZWdRWjZqZ2pDd3hYWjF6OWNUSFRrektxU19TbnM0Z1hCaXg1VnNrUzZ0YXlQWElxMjNPaGtCRzhOZTdlblk1b2d0RHdiT2JUZ05uWlMxaEdnUjlrTGU5TzlHODBENUNGekJNNElSeFFFYzR2MlpuNWp1aExMUmJXUGFEb1ltTXZsd0hMQnRRUEN1OHZpQVlUOXN2UFFn?oc=5",
+  "gepubliceerd": "2026-12-04T08:37:00+00:00",
+  "eerst_gezien": "2026-12-04T12:59:36.425352+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b3c94abe9be6a317",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Winkel- en techniek-nieuws zonder duidelijke link met zuivel, drank of ijs; tekst te beperkt om te beoordelen.",
+   "samenvatting": "Artikel stelt dat wat Albert Heijn is overkomen een wake-up call is; de aangeleverde tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T12:59:36+00:00"
+  }
  }
 }
