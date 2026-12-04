@@ -59,7 +59,13 @@ def _vraag(berichten, token):
     })
     try:
         with urllib.request.urlopen(verzoek, timeout=120) as antwoord:
-            return json.loads(antwoord.read().decode("utf-8"))
+            ruw = antwoord.read().decode("utf-8", errors="replace")
+            try:
+                return json.loads(ruw)
+            except json.JSONDecodeError:
+                raise RuntimeError(
+                    f"Onverwacht antwoord (HTTP {antwoord.status}, {antwoord.headers.get('Content-Type')}): {ruw[:200]!r}"
+                ) from None
     except urllib.error.HTTPError as e:
         tekst = e.read().decode("utf-8", errors="replace")[:300]
         if e.code in (429, 503):
@@ -83,8 +89,12 @@ def beoordeel_batch(batch, token):
         {"role": "user", "content": "Beoordeel deze artikelen:\n" + json.dumps(regels, ensure_ascii=False)},
     ]
     antwoord = _vraag(berichten, token)
-    inhoud = antwoord["choices"][0]["message"]["content"]
-    data = json.loads(inhoud)
+    inhoud = antwoord["choices"][0]["message"].get("content") or ""
+    inhoud = inhoud.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+    try:
+        data = json.loads(inhoud)
+    except json.JSONDecodeError:
+        raise RuntimeError(f"Model gaf geen geldige JSON: {inhoud[:200]!r}") from None
 
     geldig_ids = {a["id"]: a for a in batch}
     uit = {}
