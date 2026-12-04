@@ -115,14 +115,14 @@ def main():
     wachtrij.sort(key=prioriteit)
     te_doen = [dict(artikelen[i], _snippet=snippets.get(i, "")) for i in wachtrij[: MAX_AANVRAGEN * BATCH]]
 
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("AI_TOKEN")
     ai_fout = None
     aanvragen = 0
     oordelen = {}
-    if te_doen and not token:
-        ai_fout = {"soort": "fout", "code": None, "melding": "Geen toegangstoken voor GitHub Models gevonden"}
+    if te_doen and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and args.trigger != "lokaal":
+        ai_fout = {"soort": "fout", "code": None,
+                   "melding": "Geheim CLAUDE_CODE_OAUTH_TOKEN ontbreekt in GitHub (stel in met /install-github-app)"}
     elif te_doen:
-        oordelen, aanvragen, ai_fout = beoordeel.beoordeel_alles(te_doen, token, MAX_AANVRAGEN, BATCH)
+        oordelen, aanvragen, ai_fout = beoordeel.beoordeel_alles(te_doen, MAX_AANVRAGEN, BATCH)
 
     tijd = nu.isoformat(timespec="seconds")
     for art_id, o in oordelen.items():
@@ -159,7 +159,7 @@ def main():
         "geselecteerd": geselecteerd,
         "scores": {str(s): sum(1 for o in oordelen.values() if o["score"] == s) for s in (0, 1, 2)},
         "ai_aanvragen": aanvragen,
-        "ai_model": beoordeel.MODEL,
+        "ai_model": beoordeel.MODEL_NAAM,
         "ai_fout": ai_fout,
         "wachtrij_over": len(wachtrij),
         "bronnen": bron_log,

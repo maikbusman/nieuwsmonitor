@@ -1,18 +1,24 @@
 """
-Beoordeling van artikelen met een AI-model via GitHub Models (gratis bij een GitHub-account).
+Beoordeling van artikelen met Claude via het Claude Pro-abonnement.
 
-In GitHub Actions wordt de ingebouwde GITHUB_TOKEN gebruikt (met 'models: read' rechten).
-Er is dus geen aparte sleutel nodig en er staat nooit een sleutel in de code.
+In GitHub Actions draait Claude Code in 'print'-modus (claude -p). De toegangspas staat als
+geheim CLAUDE_CODE_OAUTH_TOKEN in GitHub (aangemaakt met /install-github-app). Er staat nooit
+een sleutel of pas in de code.
+
+Regels (zie run.py): max 10 aanvragen per run, max 25 artikelen per aanvraag, elk artikel één keer,
+en bij 429 (te veel aanvragen), 503/529 (overbelast) of een bereikte Pro-limiet stopt de run direct.
 """
 
 import json
 import os
+import re
+import shutil
+import subprocess
 import time
-import urllib.error
-import urllib.request
 
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
-MODEL = os.environ.get("AI_MODEL", "openai/gpt-4o-mini")
+MODEL = os.environ.get("AI_MODEL", "haiku")  # Claude Haiku: snel en zuinig met je Pro-limiet
+MODEL_NAAM = f"Claude ({MODEL}) via Pro-abonnement"
+TIMEOUT_SEC = 240
 
 TABS_UITLEG = {
     "isey": "Ísey Skyr: IJslandse skyr (zuivel, eiwitrijk). Relevant: skyr, kwark, high-protein zuivel, concurrenten (huismerk-skyr, Arla, Danone, FrieslandCampina), zuivelschap in NL/BE-supermarkten, Ísey zelf.",
@@ -21,94 +27,107 @@ TABS_UITLEG = {
     "algemeen": "Algemeen / supermarkt: Nederlandse en Belgische supermarkten, retail en FMCG-trends die een salesteam van een A-merk zuivel/drank/ijs moet weten (promoties, huismerken, prijzen, listings, schap, inkoop, consumententrends).",
 }
 
-SYSTEEM = (
+INSTRUCTIE = (
     "Je bent een nieuwsanalist voor het salesteam van Ísey Skyr Nederland, dat de merken Ísey Skyr, Spraga en LOHILO "
-    "verkoopt aan Nederlandse en Belgische supermarkten. Je beoordeelt nieuwsartikelen op relevantie voor dit salesteam.\n\n"
+    "verkoopt aan Nederlandse en Belgische supermarkten. Beoordeel de nieuwsartikelen hieronder op relevantie voor dit salesteam.\n\n"
     "Tabbladen:\n" + "\n".join(f"- {k}: {v}" for k, v in TABS_UITLEG.items()) + "\n\n"
     "Geef per artikel:\n"
     "- score: 0 = niet relevant, 1 = twijfel, 2 = duidelijk relevant voor het salesteam\n"
-    "- impact: 1 t/m 10, hoe groot de impact is op de verkoop/het gesprek met supermarkten (10 = zeer groot)\n"
+    "- impact: 1 t/m 10, hoe groot de impact is op de verkoop of het gesprek met supermarkten (10 = zeer groot)\n"
     "- tabs: lijst met tabblad-id's waarvoor het artikel echt relevant is (alleen uit de kandidaten van dat artikel; leeg bij score 0)\n"
     "- uitleg: één korte Nederlandse zin waarom (max 25 woorden)\n"
     "- samenvatting: 1-2 Nederlandse zinnen in je EIGEN woorden over waar het artikel over gaat (max 40 woorden). "
-    "Kopieer geen zinnen uit de tekst. Verzin niets dat niet in titel of tekst staat.\n\n"
-    'Antwoord alleen met JSON: {"artikelen": [{"id": "...", "score": 0, "impact": 1, "tabs": [], "uitleg": "...", "samenvatting": "..."}]}'
+    "Kopieer geen zinnen uit de tekst. Verzin niets wat niet in titel of tekst staat.\n\n"
+    "Antwoord met ALLEEN geldige JSON, zonder uitleg ervoor of erna, in deze vorm:\n"
+    '{"artikelen": [{"id": "...", "score": 0, "impact": 1, "tabs": [], "uitleg": "...", "samenvatting": "..."}]}\n\n'
+    "Artikelen:\n"
 )
+
+# Teksten waaraan we zien dat we moeten stoppen (te veel aanvragen, overbelast of Pro-limiet bereikt).
+STOP_PATRONEN = [
+    (r"\b429\b|rate.?limit|too many requests|temporarily limiting", 429),
+    (r"\b503\b|\b529\b|overloaded|service unavailable", 503),
+    (r"session limit|weekly limit|usage limit|hit your .*limit", 429),
+]
 
 
 class Gestopt(Exception):
-    """Wordt gegooid bij 429 (te veel aanvragen) of 503 (dienst niet beschikbaar): de run stopt dan netjes."""
+    """Bij 429/503/529 of een bereikte Pro-limiet: de run stopt netjes, de rest blijft in de wachtrij."""
 
     def __init__(self, code, bericht):
-        super().__init__(f"HTTP {code}: {bericht}")
+        super().__init__(bericht)
         self.code = code
 
 
-def _vraag(berichten, token):
-    body = json.dumps({
-        "model": MODEL,
-        "messages": berichten,
-        "temperature": 0.2,
-        "max_tokens": 3500,
-        "response_format": {"type": "json_object"},
-    }).encode("utf-8")
-    verzoek = urllib.request.Request(ENDPOINT, data=body, method="POST", headers={
-        "Authorization": f"Bearer {token}",
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-    })
-    try:
-        with urllib.request.urlopen(verzoek, timeout=120) as antwoord:
-            ruw = antwoord.read().decode("utf-8", errors="replace")
-            try:
-                return json.loads(ruw)
-            except json.JSONDecodeError:
-                raise RuntimeError(
-                    f"Onverwacht antwoord (HTTP {antwoord.status}, {antwoord.headers.get('Content-Type')}): {ruw[:200]!r}"
-                ) from None
-    except urllib.error.HTTPError as e:
-        tekst = e.read().decode("utf-8", errors="replace")[:300]
-        if e.code in (429, 503):
-            raise Gestopt(e.code, tekst) from None
-        raise RuntimeError(f"HTTP {e.code}: {tekst}") from None
+def _stopcode(tekst):
+    for patroon, code in STOP_PATRONEN:
+        if re.search(patroon, tekst, re.IGNORECASE):
+            return code
+    return None
 
 
-def beoordeel_batch(batch, token):
-    """batch: lijst dicts met id, titel, bron, tabs (kandidaten), _snippet. Geeft dict id -> oordeel."""
-    regels = []
-    for a in batch:
-        regels.append({
-            "id": a["id"],
-            "titel": a["titel"],
-            "bron": a["bron"],
-            "kandidaat_tabs": list(a["tabs"].keys()),
-            "tekst": (a.get("_snippet") or "")[:400],
-        })
-    berichten = [
-        {"role": "system", "content": SYSTEEM},
-        {"role": "user", "content": "Beoordeel deze artikelen:\n" + json.dumps(regels, ensure_ascii=False)},
-    ]
-    antwoord = _vraag(berichten, token)
-    inhoud = antwoord["choices"][0]["message"].get("content") or ""
-    inhoud = inhoud.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+def _claude(prompt):
+    """Roept 'claude -p' aan zonder tools, één beurt, en geeft de antwoordtekst terug."""
+    if not shutil.which("claude"):
+        raise RuntimeError("Het programma 'claude' is niet geïnstalleerd in deze omgeving")
+    opdracht = ["claude", "-p", "--output-format", "json", "--model", MODEL, "--max-turns", "1", "--tools", ""]
     try:
-        data = json.loads(inhoud)
+        proces = subprocess.run(opdracht, input=prompt, capture_output=True, text=True, timeout=TIMEOUT_SEC)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError(f"Claude gaf binnen {TIMEOUT_SEC} seconden geen antwoord") from None
+
+    uitvoer = (proces.stdout or "").strip()
+    fouttekst = (proces.stderr or "").strip()
+    try:
+        data = json.loads(uitvoer)
     except json.JSONDecodeError:
-        raise RuntimeError(f"Model gaf geen geldige JSON: {inhoud[:200]!r}") from None
+        data = None
 
-    geldig_ids = {a["id"]: a for a in batch}
+    is_fout = proces.returncode != 0 or (isinstance(data, dict) and data.get("is_error"))
+    if is_fout:
+        melding = ((data or {}).get("result") if isinstance(data, dict) else None) or fouttekst or uitvoer
+        melding = str(melding)[:300]
+        code = _stopcode(melding)
+        if code:
+            raise Gestopt(code, f"Gestopt (code {code}): {melding}")
+        raise RuntimeError(f"Claude gaf een fout (exitcode {proces.returncode}): {melding}")
+    if not isinstance(data, dict) or "result" not in data:
+        raise RuntimeError(f"Onverwacht antwoord van Claude: {uitvoer[:200]!r}")
+    return data["result"], data
+
+
+def _lees_json(tekst):
+    tekst = tekst.strip()
+    tekst = re.sub(r"^```(?:json)?\s*|\s*```$", "", tekst)
+    begin, eind = tekst.find("{"), tekst.rfind("}")
+    if begin == -1 or eind == -1:
+        raise RuntimeError(f"Claude gaf geen JSON terug: {tekst[:200]!r}")
+    return json.loads(tekst[begin:eind + 1])
+
+
+def beoordeel_batch(batch):
+    """batch: lijst dicts met id, titel, bron, tabs (kandidaten), _snippet. Geeft dict id -> oordeel."""
+    regels = [{
+        "id": a["id"],
+        "titel": a["titel"],
+        "bron": a["bron"],
+        "kandidaat_tabs": list(a["tabs"].keys()),
+        "tekst": (a.get("_snippet") or "")[:400],
+    } for a in batch]
+    antwoord, _meta = _claude(INSTRUCTIE + json.dumps(regels, ensure_ascii=False))
+    data = _lees_json(antwoord)
+
+    per_id = {a["id"]: a for a in batch}
     uit = {}
     for r in data.get("artikelen", []):
-        art = geldig_ids.get(str(r.get("id")))
+        art = per_id.get(str(r.get("id")))
         if not art:
             continue
         try:
-            score = int(r.get("score", 0))
-            impact = float(r.get("impact", 1))
+            score = min(max(int(r.get("score", 0)), 0), 2)
+            impact = round(min(max(float(r.get("impact", 1)), 1), 10), 1)
         except (TypeError, ValueError):
             continue
-        score = min(max(score, 0), 2)
-        impact = round(min(max(impact, 1), 10), 1)
         tabs = [t for t in (r.get("tabs") or []) if t in art["tabs"]]
         if score == 2 and not tabs:
             tabs = list(art["tabs"].keys())
@@ -118,29 +137,26 @@ def beoordeel_batch(batch, token):
             "tabs": tabs if score > 0 else [],
             "uitleg": str(r.get("uitleg", "")).strip()[:300],
             "samenvatting": str(r.get("samenvatting", "")).strip()[:400],
-            "model": MODEL,
+            "model": MODEL_NAAM,
         }
     return uit
 
 
-def beoordeel_alles(wachtend, token, max_aanvragen=10, batch_grootte=25, pauze=5):
-    """Beoordeelt artikelen in batches. Geeft (oordelen, aantal_aanvragen, fout_of_None) terug.
-    Bij 429/503 stopt het direct; wat al beoordeeld is blijft bewaard."""
-    oordelen = {}
-    aanvragen = 0
-    fout = None
+def beoordeel_alles(wachtend, max_aanvragen=10, batch_grootte=25, pauze=5):
+    """Beoordeelt in batches. Geeft (oordelen, aantal_aanvragen, fout_of_None).
+    Stopt direct bij 429/503 of een Pro-limiet; wat al beoordeeld is blijft bewaard."""
+    oordelen, aanvragen, fout = {}, 0, None
     for i in range(0, len(wachtend), batch_grootte):
         if aanvragen >= max_aanvragen:
             break
-        batch = wachtend[i:i + batch_grootte]
         aanvragen += 1
         try:
-            oordelen.update(beoordeel_batch(batch, token))
+            oordelen.update(beoordeel_batch(wachtend[i:i + batch_grootte]))
         except Gestopt as e:
-            fout = {"soort": "gestopt", "code": e.code, "melding": str(e)}
+            fout = {"soort": "gestopt", "code": e.code, "melding": str(e)[:300]}
             break
         except Exception as e:  # noqa: BLE001
             fout = {"soort": "fout", "code": None, "melding": f"{type(e).__name__}: {e}"[:300]}
             break
-        time.sleep(pauze)  # niet te snel achter elkaar (limiet per minuut)
+        time.sleep(pauze)
     return oordelen, aanvragen, fout
