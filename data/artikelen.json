@@ -15,7 +15,17 @@
     "nielsen"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Historisch hoge promodruk in België, met 21,6 procent; bepalend voor promotieplanning en margeonderhandelingen.",
+   "samenvatting": "Volgens NielsenIQ is de promodruk in België dit jaar gestegen naar 21,6 procent, een historisch hoog niveau. Albert Heijn wordt in de titel als aanjager genoemd.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "6fc9715f73fe1909": {
   "id": "6fc9715f73fe1909",
@@ -31,7 +41,15 @@
     "lidl"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Kerstcampagne van Lidl; alleen merkcommunicatie zonder directe impact op het salesgesprek.",
+   "samenvatting": "Lidl zet Nico de Notenkraker centraal in de kerstcampagne. Het gaat om een tv-reclame met een speelgoedfiguur.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "cb564bb8a31af779": {
   "id": "cb564bb8a31af779",
@@ -48,7 +66,17 @@
     "spar"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Spar schrapt de communicatieafdeling; mogelijk relevant voor contactpersonen bij de klant, maar weinig direct effect.",
+   "samenvatting": "Spar schrapt zijn communicatieafdeling als onderdeel van een transitie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "ed2ef5e6c1f2699c": {
   "id": "ed2ef5e6c1f2699c",
@@ -69,7 +97,17 @@
     "schap"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Challengerbrand over zijn listings bij AH en Jumbo; laat zien hoe schapdynamiek en listingonzekerheid werken.",
+   "samenvatting": "Mayoneur ligt bij AH, Jumbo, Plus en Dekamarkt en verkoopt ruim een miljoen flesjes per jaar. Oprichter Geert Kranendonk beschrijft de onzekerheid of het merk in de schappen blijft.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "a7a1b8f59767ff01": {
   "id": "a7a1b8f59767ff01",
@@ -85,7 +123,17 @@
     "supermarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "27 procent van de shoppers stapt bij out-of-stock naar een andere winkel; belangrijk argument voor beschikbaarheid en listings.",
+   "samenvatting": "Als een product niet op voorraad is, gaat 27 procent van de shoppers meestal naar een andere supermarkt. De reactie verschilt sterk per gezinssamenstelling.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "205d81e7f38ea28f": {
   "id": "205d81e7f38ea28f",
@@ -103,7 +151,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Mening van een retailexpert over de kerstacties van AH en Plus; weinig direct bruikbaar voor het salesgesprek.",
+   "samenvatting": "Retailexpert Paul Moers is kritisch over de kerstacties van AH en Plus. Hij vermoedt dat de AH-marketingmanager niet blij is met de actie van Plus.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1d535f83eda11053": {
   "id": "1d535f83eda11053",
@@ -119,7 +177,15 @@
     "albert heijn"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Zelfde cadeaukaartenhack als eerder artikel; geen relevantie voor het salesteam.",
+   "samenvatting": "Een hack bij Intersolve treft ook AH, waardoor cadeaukaarten niet kunnen worden ingewisseld. De supermarkt laat weten dat het vervelend is voor klanten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1c91c0d3d023c75a": {
   "id": "1c91c0d3d023c75a",
@@ -135,7 +201,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Raakt de watercategorie, een aangrenzende drankcategorie, en de samenwerking met retailers over beschikbaarheid.",
+   "samenvatting": "Spadel wil met innovatie en duurzaamheid consumenten blijven overtuigen om voor water te kiezen. Het bedrijf werkt daarvoor samen met retailers aan goede beschikbaarheid in de winkel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "06fcaa2cc50f0bf3": {
   "id": "06fcaa2cc50f0bf3",
@@ -151,7 +227,15 @@
     "jumbo"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Lokaal vastgoednieuws over een tijdelijk gesloten Jumbo; geen impact op het salesgesprek.",
+   "samenvatting": "De Jumbo in Leiden blijft minimaal een week langer dicht dan eerst verwacht.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "98eec534d7764ce8": {
   "id": "98eec534d7764ce8",
@@ -167,7 +251,17 @@
     "dirk"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Reportage over dezelfde Dirk-opening in Arnhem; relevant als signaal over de expansie van de discounter.",
+   "samenvatting": "Dirk van den Broek opende zijn eerste filiaal in Arnhem. De opening trok direct veel klanten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "517568da8787c541": {
   "id": "517568da8787c541",
@@ -184,7 +278,15 @@
     "delhaize"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Beveiligingsnieuws over bodycams; geen directe relevantie voor het salesteam.",
+   "samenvatting": "Albert Heijn heeft een bodycam-pilot verlengd, omdat de de-escalatie en het veiligheidsgevoel van medewerkers zijn verbeterd.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "9a6cb3148878b926": {
   "id": "9a6cb3148878b926",
@@ -200,7 +302,17 @@
     "supermarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Consumententrends per generatie in de supermarkt zijn relevant voor de positionering en het gesprek met retailers.",
+   "samenvatting": "Distrifood onderzoekt in een serie de generatieverschillen op de winkelvloer en welke ontwikkelingen de supermarkt van morgen bepalen. Dit deel vat de serie samen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "4e94f1139efab973": {
   "id": "4e94f1139efab973",
@@ -216,7 +328,17 @@
     "plus"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Plus gaat ongeveer 40 winkels ombouwen en investeert weer in de voorkant, wat listingkansen oplevert.",
+   "samenvatting": "Henk van Harn, commercieel directeur bij Plus, zegt dat de keten weer kan investeren in de voorkant. Plus plant naar verwachting ongeveer 40 winkels te ombouwen in het komende jaar.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "001e4bea6fe78dda": {
   "id": "001e4bea6fe78dda",
@@ -232,7 +354,17 @@
     "supermarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Weekoverzicht dat volgens de titel een cao-doorbraak en een nieuwe prijzenslag noemt; de tekst zelf is beperkt.",
+   "samenvatting": "Distrifood selecteert negen verhalen van de afgelopen week. Volgens de titel gaat het onder meer om een doorbraak in de supermarkt-cao en een nieuwe prijzenslag.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "605301b7f875e14d": {
   "id": "605301b7f875e14d",
@@ -248,7 +380,17 @@
     "dekamarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Formulewijziging van een discountketen; relevant om de nieuwe winkelconcepten te kennen, maar weinig direct effect op het assortiment.",
+   "samenvatting": "Dekamarkt bouwt zijn World of Food-vestigingen om naar reguliere winkels met de nieuwe formule en behoudt de naam alleen in Beverwijk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "6ccfa93474456041": {
   "id": "6ccfa93474456041",
@@ -265,7 +407,17 @@
     "boodschappen"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Opinie over Duitse supermarkten en prijsacties, zoals korting op de totale boodschappen, als inspiratie voor promoties.",
+   "samenvatting": "Distrifood-redacteur Joep Meijsen vergelijkt Nederlandse supermarkten met Duitse. Hij noemt onder meer een korting van 5 euro op de totale boodschappen als voorbeeld.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "85c528c308fb06c9": {
   "id": "85c528c308fb06c9",
@@ -281,7 +433,15 @@
     "jumbo"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Persoonlijke column over een reis van Jumbo-medewerkers; geen commerciële relevantie.",
+   "samenvatting": "Jumbo-ondernemer Monique Ravenstijn beschrijft hoe een reis met ruim honderd collega's haar nieuwe gesprekken en inzichten opleverde.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "fce43ffe0ec69884": {
   "id": "fce43ffe0ec69884",
@@ -298,7 +458,17 @@
     "promodruk"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Promodruk boven 28 procent raakt direct aan promotie-afspraken met supermarkten en laat zien waarom retailers onder druk staan.",
+   "samenvatting": "Een column stelt dat de hoge promotiedruk in Nederland vooral een symptoom is van een worstelend servicesupermarktmodel in een tijd van laag consumentenvertrouwen. De promodruk is volgens de schrijver boven de 28 procent uitgekomen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "9099cac096c57a53": {
   "id": "9099cac096c57a53",
@@ -317,7 +487,18 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "spraga",
+    "algemeen"
+   ],
+   "uitleg": "Frisdrankcategorie krijgt nieuwe groeirichtingen, relevant voor functionele en volwassen frisdrank en categorietrends bij supermarkten.",
+   "samenvatting": "Vrumona ziet via een categorievisie vijf groeiplatforms voor frisdrank, zoals drankjes met extra's en volwassen fris voor de borrel. Sandra Vingerling licht toe hoe dat innovaties en categoriegroei stuurt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1ef3c14ec3e74b98": {
   "id": "1ef3c14ec3e74b98",
@@ -333,7 +514,17 @@
     "a-merk"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Snackingtrend 'clockless eating' met eiwit- en gezondheidsthema's raakt direct de high-protein zuivel- en ijscategorie.",
+   "samenvatting": "Lotus Bakeries speelt in op 'clockless eating', omdat 91 procent van de Nederlanders dagelijks tussendoor eet. Het bedrijf richt zich op bewuste keuzes, voedzaamheid onderweg en genieten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "531dd1240d043a55": {
   "id": "531dd1240d043a55",
@@ -349,7 +540,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Bickery Food Group positioneert zich als distributiepartner voor merken, wat relevant is voor distributie-afspraken.",
+   "samenvatting": "Shella Blancaflor, ceo van Bickery Food Group, legt uit dat het concern kiest voor partnerschap met merkeigenaren en retailers. Het doel is merken samen groot te maken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "5c19ac8918484910": {
   "id": "5c19ac8918484910",
@@ -365,7 +566,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Coca-Cola richt zijn aanpak meer op de winkelvloer; een concurrerende aanpak die inzicht geeft in hoe grote FMCG-merken met retailers samenwerken.",
+   "samenvatting": "Coca-Cola Europacific Partners Nederland zet sterker in op de winkelvloer, omdat betaalbaarheid en veranderend consumentengedrag meer vragen dan alleen sterke merken. Het bedrijf wil keuzes maken die aansluiten bij wat consumenten en retailers verwachten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "3a6e5272eda44b3f": {
   "id": "3a6e5272eda44b3f",
@@ -381,7 +592,15 @@
     "boodschappen"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Politienieuws over winkeldiefstal zonder relevantie voor het salesteam.",
+   "samenvatting": "Politie in Loon op Zand heeft twee mannen aangehouden die boodschappen van ruim 10.000 euro stalen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "50773e0bf3667d10": {
   "id": "50773e0bf3667d10",
@@ -399,7 +618,17 @@
     "plus"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Marktpositie van Albert Heijn als dichtstbijzijnde supermarkt in acht provincies is nuttige context voor listingonderhandelingen.",
+   "samenvatting": "Voor 27 procent van de Nederlanders is Albert Heijn de dichtstbijzijnde supermarkt. Albert Heijn staat in acht van de twaalf provincies bovenaan de lijst.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "0991a132d34c12af": {
   "id": "0991a132d34c12af",
@@ -415,7 +644,17 @@
     "supermarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nieuwe vestiging van een kleinere regionale supermarktketen na doorstart; mogelijk een nieuw listingmoment, maar beperkte impact.",
+   "samenvatting": "Supermarktketen 2 Brüder heeft na een doorstart een derde supermarkt geopend, aan de Herungerberg in Venlo, naast de vestigingen in Venlo-centrum en Siebengewald.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "96e78dc510f06396": {
   "id": "96e78dc510f06396",
@@ -432,7 +671,17 @@
     "schap"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Prijzenslag bij supermarkten en budgetmerken beïnvloedt direct prijsposities, promoties en schapverhoudingen waarover het salesteam onderhandelt.",
+   "samenvatting": "Supermarkten verlagen de prijzen van sommige budgetproducten fors, waardoor op het schap grote prijsverschillen ontstaan tussen varianten van hetzelfde product. De podcast gaat over de risico's van deze prijsrace.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "34d0cfbb89cb0430": {
   "id": "34d0cfbb89cb0430",
@@ -448,7 +697,17 @@
     "dekamarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Update van een nieuw Dekamarkt-concept in één filiaal; van beperkt belang voor het salesgesprek.",
+   "samenvatting": "Dekamarkt presenteert bij de heropening van zijn filiaal in Zwaag een update van de nieuwe winkelformule.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "86b7018de9f41fbf": {
   "id": "86b7018de9f41fbf",
@@ -466,7 +725,17 @@
     "aldi"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Groeiende biologische verkoop bij supermarkten raakt aan assortiment en consumententrends die bij de gesprekken met retailers terugkomen.",
+   "samenvatting": "De zes grootste Nederlandse supermarkten verkopen steeds meer biologische producten, met Albert Heijn als koploper met het grootste biologische omzetaandeel in 2025. Aldi staat onderaan.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "5b93cc8f48b250e3": {
   "id": "5b93cc8f48b250e3",
@@ -482,7 +751,15 @@
     "jumbo"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Juridische zaak over een botsing met een winkelcontainer; geen relevantie voor het salesteam.",
+   "samenvatting": "Een rechter heeft Jumbo vrijgesproken van schadevergoeding na een botsing in 2017 met een winkelcontainer. Het gerechtshof bevestigde deze uitspraak.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "aecb127f52f38d9f": {
   "id": "aecb127f52f38d9f",
@@ -498,7 +775,17 @@
     "supermarkt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Boete voor een foutieve kortingssticker raakt aan promotie-uitvoering en compliance op de winkelvloer, maar is een incident.",
+   "samenvatting": "De NVWA heeft een supermarkt in Vriezenveen beboet met 1665 euro, nadat een medewerker per ongeluk een kortingssticker van 35 procent op vier flesjes bier plakte.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "cb9d3052b7ad917a": {
   "id": "cb9d3052b7ad917a",
@@ -514,7 +801,17 @@
     "zuivel"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Statiegeld op plastic zuivelflessen kan verpakkingen en kosten raken; nog onzeker of Ísey-producten eronder de regeling vallen.",
+   "samenvatting": "Verpact bereidt een statiegeldsysteem voor plastic sap- en zuivelflessen tot drie liter voor. De uitrol gebeurt gefaseerd en begint komend jaar.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "18ccc7d447e48d7a": {
   "id": "18ccc7d447e48d7a",
@@ -530,7 +827,15 @@
     "lidl"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Gaat over transparantieregels voor de eigenaar van Lidl, zonder raakvlak met het salesgesprek.",
+   "samenvatting": "Dieter Schwarz, eigenaar van Lidl en Kaufland, moet zijn persoonlijke gegevens opvraagbaar laten zijn in het Duitse transparantieregister.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "b2930e050852531a": {
   "id": "b2930e050852531a",
@@ -548,7 +853,15 @@
     "jumbo"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Test van volkorenbroodjes; valt buiten het zuivel-, drank- en ijsassortiment van de merken.",
+   "samenvatting": "Een consumententest heeft verse en afbakbroodjes van Albert Heijn en Jumbo beoordeeld, waarbij de broodjes van beide ketens als winnaars uit de bus kwamen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "5a73a4b96192d329": {
   "id": "5a73a4b96192d329",
@@ -565,7 +878,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "AH-app op ChatGPT is een digitale ontwikkeling bij een grote retailer; relevant voor het gesprek over online kanalen, maar nog niet direct commercieel.",
+   "samenvatting": "Albert Heijn lanceert een app op het AI-platform ChatGPT en claimt daarmee de eerste Nederlandse retailer te zijn die dit doet.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1b463525d60cdaae": {
   "id": "1b463525d60cdaae",
@@ -581,7 +904,17 @@
     "frisdrank"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "spraga"
+   ],
+   "uitleg": "Onderzoek naar mogelijk misbruik van een dominante positie bij een grote frisdrankbottelaar raakt de frisdrankmarkt en onderhandelingen met supermarkten.",
+   "samenvatting": "De Europese Commissie onderzoekt of Coca-Cola European Partners zijn dominante positie heeft misbruikt. Het gaat om een grote frisdrankbottelaar.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "3a1977ac7cf0ffcb": {
   "id": "3a1977ac7cf0ffcb",
@@ -601,7 +934,15 @@
     "boodschappen"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Podcast over een supermarkt in een gevangenis; geen relevantie voor het salesgesprek of de categorieën.",
+   "samenvatting": "Een podcast over hoe een supermarkt in een gevangenis werkt, met assortiment van groente tot frisdrank. Het heeft geen directe link met de verkoop van onze merken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "de40594d495fd379": {
   "id": "de40594d495fd379",
@@ -620,7 +961,17 @@
     "promotie"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Verschil in promotiestrategie tussen full-service supermarkten en discounters in België is relevant voor promotieonderhandelingen.",
+   "samenvatting": "In België kiezen Carrefour en Delhaize vooral voor 2e halve prijs of 1+1 gratis. Discounters verlagen juist vaker direct de prijs.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "3f8576333664f142": {
   "id": "3f8576333664f142",
@@ -636,7 +987,17 @@
     "schap"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Robots voor schapcontrole in Polen; interessant als winkeltrend, maar nog ver van de NL- en BE-praktijk.",
+   "samenvatting": "Auchan en een Poolse universiteit testen humanoïde robots die schappen filmen om lege plekken te herkennen. De test vond plaats in een hypermarkt in Krakau.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "d929c9d6a915ab4c": {
   "id": "d929c9d6a915ab4c",
@@ -652,7 +1013,15 @@
     "albert heijn"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Cyberhack bij een cadeaukaartenbedrijf; geen relevantie voor leveranciers van zuivel, drank of ijs.",
+   "samenvatting": "Door een hack bij Intersolve kunnen klanten bij AH, Bol en HEMA geen cadeaukaarten inwisselen. Het platform is preventief offline gehaald.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "a5e82bf234aef7ce": {
   "id": "a5e82bf234aef7ce",
@@ -668,7 +1037,17 @@
     "delhaize"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Streetfoodstand bij een Delhaize Proxy in Elsene; retailformuleontwikkeling met beperkte directe relevantie.",
+   "samenvatting": "Delhaize opent een Proxy-winkel in Elsene met een Cravy-streetfoodstand voor versbereide snacks en gerechten. Het moet nieuwe klanten trekken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "18acf478bb644355": {
   "id": "18acf478bb644355",
@@ -686,7 +1065,17 @@
     "promotie"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Promodruk in België raakt direct aan promotiebeleid, marges en de positie van kleinere producenten.",
+   "samenvatting": "Buurtsuper.be en UNIZO vinden dat de promotiestrijd tussen supermarktketens de voedselketen ontwricht. Zij vragen de Belgische overheid om in te grijpen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "9bfb8ce3f33c7315": {
   "id": "9bfb8ce3f33c7315",
@@ -702,7 +1091,15 @@
     "colruyt"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Winkeltechnologie bij Colruyt heeft weinig directe waarde voor het salesgesprek over producten.",
+   "samenvatting": "Alle Colruyt Laagste Prijzen-winkels hebben nu een AI-kassasysteem dat het scannen sneller maakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "7beeeac8455f6908": {
   "id": "7beeeac8455f6908",
@@ -719,7 +1116,17 @@
     "schap"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "AI voor schapbeheer en bijvullen is een retailtrend die de schapsituatie van merken kan beïnvloeden.",
+   "samenvatting": "Auchan test in een Franse hypermarkt AI om medewerkers te helpen bij schapbeheer en het sneller bijvullen van producten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "2dc19fb93690b9ab": {
   "id": "2dc19fb93690b9ab",
@@ -735,7 +1142,15 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Nieuws over een modeketen; niet relevant voor zuivel, drank of ijs.",
+   "samenvatting": "Het Nederlandse modemerk Norah opent een eerste winkel in België en plant nog drie Vlaamse locaties.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "76d9420afb956c7d": {
   "id": "76d9420afb956c7d",
@@ -751,7 +1166,17 @@
     "carrefour"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Vastgoedtransactie in Brussel met een Carrefour Market; beperkte impact op het salesgesprek.",
+   "samenvatting": "Een anonieme privé-investeerder koopt een groot deel van het Brusselse winkelcomplex Bascule Shopping. De koper plant een grondige renovatie.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "5726c645482b60d5": {
   "id": "5726c645482b60d5",
@@ -767,7 +1192,15 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Speelgoedretail is buiten het assortiment van het salesteam.",
+   "samenvatting": "Smyths Toys opent een tweede Belgische winkel in Schelle, na de start in Wallonië.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1f0f56d46df34c30": {
   "id": "1f0f56d46df34c30",
@@ -784,7 +1217,17 @@
     "fmcg"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Verslag van een retailevent met trends en plannen; algemeen contextnieuws zonder concrete actie voor het salesteam.",
+   "samenvatting": "De RetailDetail Night 2026 werd op 19 november gehouden met meer dan 450 retail- en FMCG-professionals. Het artikel bevat een beeldverslag van de avond.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "8436ee7bc1d80419": {
   "id": "8436ee7bc1d80419",
@@ -800,7 +1243,15 @@
     "albert heijn"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Verpakkingsnieuws over bio-groenten; geen directe relevantie voor de categorieën van het salesteam.",
+   "samenvatting": "Albert Heijn vervangt de plastic verpakking van biologische groenten. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "4ce1c470f97f8a2e": {
   "id": "4ce1c470f97f8a2e",
@@ -816,7 +1267,17 @@
     "voedselprijzen"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Verwachte stijging van voedselprijzen in 2027 is relevant voor prijsonderhandelingen en prijsstrategie.",
+   "samenvatting": "De inflatie daalt licht, maar er wordt een stijging van de voedselprijzen in 2027 verwacht. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "2f502ba0823344e2": {
   "id": "2f502ba0823344e2",
@@ -832,7 +1293,17 @@
     "retail"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Oproep aan inkopers over de volledige oogst; de tekst is te beperkt om de inkoopimpact te beoordelen.",
+   "samenvatting": "De titel roept retailers en inkopers op om voortaan de hele oogst af te nemen. Het artikel bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "ea6b8dbfac28a991": {
   "id": "ea6b8dbfac28a991",
@@ -848,7 +1319,17 @@
     "huismerk"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Huismerken zijn een directe concurrent voor A-merken, dus de positie van Nijmegen als huismerkstad is relevant.",
+   "samenvatting": "Het artikel noemt Nijmegen als huismerkhoofdstad van Nederland. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "322172742c8035d0": {
   "id": "322172742c8035d0",
@@ -864,7 +1345,17 @@
     "albert heijn"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nieuwe directeur Winkels bij Albert Heijn is een relevant contactpersoon voor het salesteam bij de grootste supermarktketen.",
+   "samenvatting": "Bart Hofmans is begonnen als directeur Winkels bij Albert Heijn. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "8ffea21eb5aaa328": {
   "id": "8ffea21eb5aaa328",
@@ -880,7 +1371,15 @@
     "lidl"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 0,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Alleen de titel is beschikbaar over een Lidl-kerstcommercial; geen inhoud die voor het salesteam relevant is.",
+   "samenvatting": "Lidl presenteert een nieuwe kerstcommercial. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "468677ffe792b66e": {
   "id": "468677ffe792b66e",
@@ -896,7 +1395,17 @@
     "dirk"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nieuwe Dirk-vestiging in Arnhem kan nieuwe listingkansen en een extra afzetkanaal betekenen.",
+   "samenvatting": "Dirk is in Arnhem geopend, waarmee de discounter een nieuw marktgebied betreedt. De tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "0a0543faa3e834ad": {
   "id": "0a0543faa3e834ad",
@@ -913,7 +1422,17 @@
     "foodsector"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Mogelijk invloed op prijzen van voedingsproducten door EU-regels, maar de tekst ontbreekt, dus de beoordeling is op basis van de titel.",
+   "samenvatting": "Volgens de titel vreest de voedingssector dat Europese regels de voedselprijzen zullen verhogen. De tekst van het artikel is niet beschikbaar.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "08d1fa6272b9e6a3": {
   "id": "08d1fa6272b9e6a3",
@@ -932,7 +1451,18 @@
     "schap"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 8.0,
+   "tabs": [
+    "isey",
+    "algemeen"
+   ],
+   "uitleg": "Vrijwel lege skyrschappen in twee steden wijzen op grote vraag en mogelijke voorraadproblemen, belangrijk voor Ísey en supermarktgesprekken.",
+   "samenvatting": "In Arnhem en Nijmegen zijn de skyrschappen vrijwel leeg, wat wijst op veel vraag. Het bericht gaat over beschikbaarheid in winkels in die twee steden.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "505073e14734c23d": {
   "id": "505073e14734c23d",
@@ -950,7 +1480,17 @@
     "zuivel"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "AH-nieuws over kwark- en skyrproductie in de vernieuwde zuivelfabriek Heerenveen, relevant voor eigen-merkconcurrentie.",
+   "samenvatting": "AH brengt de productie van kwark en skyr over naar de vernieuwde zuivelfabriek in Heerenveen. Het is een verplaatsing van productie naar die fabriek.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "b39eaf6cbb6f504a": {
   "id": "b39eaf6cbb6f504a",
@@ -968,7 +1508,17 @@
     "zuivel"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 8.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "AH en A-ware breiden hun zuivellijn met kwark en skyr uit, directe concurrentie voor Ísey in het schap.",
+   "samenvatting": "Albert Heijn en A-ware voegen kwark en skyr toe aan de Beter Voor-zuivellijn. Het gaat om eigen merkproducten in dezelfde categorie als Ísey.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "3256e0ea2cbb910c": {
   "id": "3256e0ea2cbb910c",
@@ -985,7 +1535,17 @@
     "kwark"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "AH verplaatst kwark- en skyrproductie naar Heerenveen, relevant voor eigen-merkskyr die met Ísey concurreert.",
+   "samenvatting": "Albert Heijn verplaatst de productie van kwark en skyr naar Heerenveen. Het gaat om dezelfde ontwikkeling als de andere berichten over die fabriek.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "022f1037915e2710": {
   "id": "022f1037915e2710",
@@ -1001,7 +1561,17 @@
     "skyr"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Journalistieke test van twaalf skyrs, mogelijk met invloed op merkvoorkeur in de categorie; de titel noemt geen merk.",
+   "samenvatting": "Frederic Van Tricht test twaalf skyrproducten en geeft er een zeer hoge score aan. De titel laat niet zien welk merk dat is.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "1eedc0446a85b061": {
   "id": "1eedc0446a85b061",
@@ -1018,7 +1588,17 @@
     "kwark"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Uitbreiding van de AH-productie van kwark en skyr wijst op sterke inzet van de supermarkt op eigen skyr.",
+   "samenvatting": "AH en A-ware breiden de productie van kwark en skyr in Heerenveen uit. Het bericht gaat over productiecapaciteit voor eigen zuivel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "ffb116abd0a945a2": {
   "id": "ffb116abd0a945a2",
@@ -1035,7 +1615,17 @@
     "arla"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Arla breidt de productie van skyr en cottage cheese uit, directe concurrentie voor Ísey in de skyrcategorie.",
+   "samenvatting": "Arla vergroot de productie van skyr en cottage cheese. Het is een uitbreiding van een grote zuivelspeler in een categorie waarin Ísey actief is.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "cf71604e822bb5c4": {
   "id": "cf71604e822bb5c4",
@@ -1052,7 +1642,17 @@
     "skyr"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Nieuws over de internationale uitrol van Ísey Skyr in Singapore; vooral merkbekendheid, weinig direct effect op NL en BE.",
+   "samenvatting": "Ísey Skyr is nu verkrijgbaar in Singapore. Het artikel koppelt dat aan het recept, dat volgens de titel 1.100 jaar oud is.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  },
  "9f6d4fd88454c607": {
   "id": "9f6d4fd88454c607",
@@ -1068,6 +1668,16 @@
     "spraga"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "score": 2,
+   "impact": 3.0,
+   "tabs": [
+    "spraga"
+   ],
+   "uitleg": "Spraga breidt de distributie in het VK uit met nieuwe listings; geen directe impact op NL en BE, wel merkgroei.",
+   "samenvatting": "Spraga krijgt nieuwe listings en breidt zijn distributie in het Verenigd Koninkrijk uit. Het nieuws gaat alleen over die markt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-04T10:18:19+00:00"
+  }
  }
 }

@@ -1,8 +1,8 @@
 {
- "laatste_run": "2026-12-04T09:34:34+00:00",
- "laatste_status": "gedeeltelijk",
- "laatste_melding": "RuntimeError: Onverwacht antwoord (HTTP 200, text/plain): 'OK\\r\\n'",
+ "laatste_run": "2026-12-04T10:18:19+00:00",
+ "laatste_status": "ok",
+ "laatste_melding": null,
  "volgende_scan": "2026-12-05T10:00:00+01:00",
  "aantal_artikelen": 64,
- "wachtrij": 64
+ "wachtrij": 0
 }
