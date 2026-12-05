@@ -1986,5 +1986,114 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T12:59:36+00:00"
   }
+ },
+ "7c1ccde91240a924": {
+  "id": "7c1ccde91240a924",
+  "titel": "Niet te missen: De nieuwe koers van Plus en Dirk landt in Arnhem",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202858/weekoverzicht-foodretail-2026-week-49",
+  "gepubliceerd": "2026-12-05T06:57:00+00:00",
+  "eerst_gezien": "2026-12-05T09:43:55.259565+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus",
+    "dirk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "7c1ccde91240a924",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Wekelijks overzicht van meerdere verhalen; rubrieken krijgen maximaal score 1 en er is geen directe impact op het schap.",
+   "samenvatting": "Distrifood-weekoverzicht met zeven verhalen van de afgelopen week, waaronder de nieuwe koers van Plus en de opening van Dirk in Arnhem.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-05T09:43:55+00:00"
+  }
+ },
+ "598bb6480b0b1bb7": {
+  "id": "598bb6480b0b1bb7",
+  "titel": "Opinie: Wordt 2027 een rampjaar voor supermarkten?",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202849/opinie-wordt-2027-een-rampjaar-voor-supermarkten",
+  "gepubliceerd": "2026-12-04T13:34:29+00:00",
+  "eerst_gezien": "2026-12-05T09:43:55.259565+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "598bb6480b0b1bb7",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Opinie over de supermarktbranche in 2027; algemeen beeld zonder concrete impact op zuivel of schap.",
+   "samenvatting": "Distrifood-opinie waarin senior redacteur Joep Meijsen pessimistisch vooruitkijkt naar 2027 voor de supermarktbranche.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-05T09:43:55+00:00"
+  }
+ },
+ "6d6e5d9ea94f2d71": {
+  "id": "6d6e5d9ea94f2d71",
+  "titel": "Jaaroverzicht 2026: Van actiekanon tot stroopwafeloorlog",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202746/jaaroverzicht-2026-van-actiekanon-tot-stroopwafeloorlog",
+  "gepubliceerd": "2026-12-01T09:46:26+00:00",
+  "eerst_gezien": "2026-12-05T09:43:55.259565+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "plus",
+    "promodruk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "6d6e5d9ea94f2d71",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Jaaroverzicht over promodruk en prijzenslag; relevant voor promoties, maar retrospectief en algemeen.",
+   "samenvatting": "Terugblik op 2026 met de Euroweken van Plus, de Dikke Deka Deals en de stroopwafeloorlog in november; promodruk liep op en klantenapps leidden tot discussie.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-05T09:43:55+00:00"
+  }
+ },
+ "325ba9ccee088b38": {
+  "id": "325ba9ccee088b38",
+  "titel": "Cru wil met feestcoaches de kerststress wegnemen",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/cru-wil-met-feestcoaches-de-kerststress-wegnemen/",
+  "gepubliceerd": "2026-12-04T15:39:03+00:00",
+  "eerst_gezien": "2026-12-05T09:43:55.259565+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "colruyt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "325ba9ccee088b38",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Service- en feestcampagne van Cru zonder directe impact op zuivel, drank, ijs of schap.",
+   "samenvatting": "Cru, de versmarktformule van Colruyt Group, zet in de feestperiode op persoonlijke feestcoaches die klanten helpen bij het samenstellen van een eindejaarsmenu.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-05T09:43:55+00:00"
+  }
  }
 }
