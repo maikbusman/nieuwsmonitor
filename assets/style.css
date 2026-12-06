@@ -243,3 +243,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0; }
   .kaart { padding: 12px; }
   .titelregel .rechts { margin-left: 0; }
 }
+
+/* Knoppen in een lege melding mogen afbreken, zodat ze op mobiel binnen het scherm blijven */
+.leeg .knop { white-space: normal; max-width: 100%; height: auto; text-align: center; }

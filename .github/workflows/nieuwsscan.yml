@@ -1,18 +1,26 @@
 # Dagelijkse nieuwsscan.
 #
-# Tijdstip: GitHub rekent in UTC. 10:00 Nederlandse tijd = 08:00 UTC (zomertijd) of 09:00 UTC (wintertijd).
-# Daarom staat de taak op beide tijden gepland. Het script (scripts/run.py) controleert zelf of het in
-# Nederland 10:00 of later is en of de geplande run van vandaag al gedaan is. Zo draait hij één keer per dag.
-# Let op: GitHub start geplande taken soms 5-30 minuten later dan gepland.
+# Planning: GitHub rekent in UTC en start geplande taken vaak 10-60 minuten later dan gepland (en slaat
+# ze bij drukte soms over). Daarom staat de taak op zes momenten tussen 08:05 en 10:40 UTC
+# (= 09:05-11:40 NL in wintertijd, 10:05-12:40 NL in zomertijd). De eerste stap ("Controle") kijkt in
+# data/logboek.json of er voor vandaag (Nederlandse datum) al een geslaagde scan is. Zo ja, dan stopt de
+# run direct. Zo wordt een gemiste of mislukte start opgevangen en draait er per dag één scan.
+# "concurrency" zorgt dat twee runs nooit tegelijk lopen: een tweede wacht en ziet dan het bijgewerkte logboek.
+# Wijzig je de tijden, pas dan ook SCAN_TIJDEN_UTC aan in scripts/run.py en assets/app.js.
 #
-# Handmatig starten: tabblad "Actions" > "Dagelijkse nieuwsscan" > knop "Run workflow".
+# Handmatig starten: tabblad "Actions" > "Dagelijkse nieuwsscan" > knop "Run workflow". Een handmatige
+# scan draait altijd (ook als er vandaag al een scan was). De daglimiet van 10 AI-aanvragen geldt wel.
 
 name: Dagelijkse nieuwsscan
 
 on:
   schedule:
-    - cron: "0 8 * * *"
-    - cron: "0 9 * * *"
+    - cron: "5 8 * * *"
+    - cron: "40 8 * * *"
+    - cron: "5 9 * * *"
+    - cron: "40 9 * * *"
+    - cron: "5 10 * * *"
+    - cron: "40 10 * * *"
   workflow_dispatch:
     inputs:
       opnieuw_beoordelen:
@@ -34,24 +42,33 @@ jobs:
     steps:
       - name: Code ophalen
         uses: actions/checkout@v4
+        with:
+          ref: main   # altijd de nieuwste versie, ook als een eerdere run net nieuwe data heeft opgeslagen
 
       - name: Python klaarzetten
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Controle - is de scan van vandaag al gedaan?
+        id: controle
+        run: python scripts/run.py --trigger "${{ github.event_name }}" --alleen-controle
+
       - name: Claude Code installeren (voor de AI-beoordeling)
+        if: steps.controle.outputs.doen == 'true'
         run: |
           curl -fsSL https://claude.ai/install.sh | bash -s stable
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Nieuws ophalen en beoordelen
+        if: steps.controle.outputs.doen == 'true'
         env:
           # Toegangspas van je Claude Pro-abonnement, als geheim opgeslagen door /install-github-app.
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python scripts/run.py --trigger "${{ github.event_name }}" --door "${{ github.actor }}" ${{ inputs.opnieuw_beoordelen && '--opnieuw' || '' }}
 
       - name: Resultaten opslaan
+        if: steps.controle.outputs.doen == 'true'
         run: |
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "Geen wijzigingen in data/ (run overgeslagen of niets nieuws)."
@@ -61,4 +78,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git commit -m "Nieuwsscan $(TZ=Europe/Amsterdam date '+%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
           git push

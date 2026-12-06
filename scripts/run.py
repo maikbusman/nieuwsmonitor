@@ -1,10 +1,11 @@
 """
 Hoofdscript van de dagelijkse taak:
-1. Tijdcontrole (alleen bij geplande runs): draai alleen als het in Nederland 10:00 of later is
-   en er vandaag nog geen geplande run was. Wordt de run overgeslagen, dan komt er GEEN logregel
-   (want er heeft geen run plaatsgevonden).
+1. Dagcontrole (alleen bij geplande runs): draai alleen als er voor vandaag (Nederlandse datum) nog
+   geen geslaagde scan in het logboek staat. De taak staat op meerdere momenten gepland
+   (SCAN_TIJDEN_UTC), zodat een gemiste of mislukte start later die ochtend wordt opgevangen.
+   Wordt de run overgeslagen, dan komt er GEEN logregel (er heeft geen scan plaatsgevonden).
 2. Nieuws ophalen (verzamel.py).
-3. Nieuwe artikelen in de wachtrij zetten; maximaal 10 AI-aanvragen van 25 artikelen.
+3. Nieuwe artikelen in de wachtrij zetten; maximaal 10 AI-aanvragen PER DAG (alle runs samen) van 25 artikelen.
 4. Alles opslaan in data/: artikelen.json, wachtrij.json, logboek.json, status.json.
 
 Er wordt nooit artikeltekst opgeslagen: alleen titel, bron, datum, link, label en het AI-oordeel.
@@ -25,7 +26,12 @@ import verzamel  # noqa: E402
 MAP = Path(__file__).resolve().parent.parent
 DATA = MAP / "data"
 NL = ZoneInfo("Europe/Amsterdam")
-MAX_AANVRAGEN = 10
+MAX_AANVRAGEN = 10          # per dag (Nederlandse datum), alle runs van die dag samen
+# Moet gelijk zijn aan de cron-regels in .github/workflows/nieuwsscan.yml en SCAN_TIJDEN_UTC in assets/app.js.
+SCAN_TIJDEN_UTC = [(8, 5), (8, 40), (9, 5), (9, 40), (10, 5), (10, 40)]
+# Een scan telt als "gedaan voor vandaag" bij status ok of gedeeltelijk (nieuws is opgehaald en opgeslagen).
+# Alleen een mislukte scan (alle bronnen fout) of een afgebroken run wordt bij het volgende moment opnieuw geprobeerd.
+GESLAAGD = ("ok", "gedeeltelijk")
 BATCH = 25
 BEWAAR_DAGEN = 400          # oudere artikelen worden opgeruimd
 MAX_LOGREGELS = 500
@@ -47,24 +53,39 @@ def schrijf(pad, data):
     tmp.replace(pad)
 
 
-def volgende_scan(nu_nl):
-    """Volgende geplande scan: vandaag 10:00 als dat nog moet komen, anders morgen 10:00 (NL-tijd)."""
-    kandidaat = nu_nl.replace(hour=10, minute=0, second=0, microsecond=0)
-    if nu_nl >= kandidaat:
-        kandidaat += timedelta(days=1)
-    return kandidaat
+def runs_van_dag(logboek, dag):
+    return [r for r in logboek if r.get("tijdstip_nl", "")[:10] == dag]
+
+
+def geslaagde_scan_vandaag(logboek, nu_nl):
+    for r in runs_van_dag(logboek, nu_nl.date().isoformat()):
+        if r.get("status") in GESLAAGD:
+            return r
+    return None
+
+
+def volgende_scan(nu, klaar_vandaag):
+    """Eerstvolgende geplande moment in de toekomst. Is de scan van vandaag al gedaan, dan het eerste moment morgen."""
+    dag = nu.date()
+    for extra in range(0, 3):
+        d = dag + timedelta(days=extra)
+        for uur, minuut in SCAN_TIJDEN_UTC:
+            t = datetime(d.year, d.month, d.day, uur, minuut, tzinfo=timezone.utc)
+            if t <= nu:
+                continue
+            if klaar_vandaag and t.astimezone(NL).date() == nu.astimezone(NL).date():
+                continue
+            return t
+    return None
 
 
 def moet_draaien(trigger, logboek, nu_nl):
     if trigger != "schedule":
         return True, "handmatig gestart"
-    if nu_nl.hour < 10:
-        return False, f"het is pas {nu_nl:%H:%M} in Nederland (planning: 10:00)"
-    vandaag = nu_nl.date().isoformat()
-    for r in logboek:
-        if r.get("trigger") == "schedule" and r.get("tijdstip_nl", "")[:10] == vandaag:
-            return False, "de geplande run van vandaag is al gedaan"
-    return True, "geplande run"
+    r = geslaagde_scan_vandaag(logboek, nu_nl)
+    if r:
+        return False, f"er staat vandaag al een geslaagde scan in het logboek ({r['tijdstip_nl'][11:16]}, {r['status']})"
+    return True, "nog geen geslaagde scan vandaag"
 
 
 def main():
@@ -74,6 +95,8 @@ def main():
     p.add_argument("--data", default=str(DATA))
     p.add_argument("--opnieuw", action="store_true",
                    help="eenmalig ALLE artikelen opnieuw beoordelen (alleen handmatig, bijv. na nieuwe regels)")
+    p.add_argument("--alleen-controle", action="store_true",
+                   help="alleen bepalen of de scan moet draaien (schrijft doen=true/false naar GITHUB_OUTPUT)")
     args = p.parse_args()
 
     data_map = Path(args.data)
@@ -82,6 +105,12 @@ def main():
 
     logboek = lees(data_map / "logboek.json", [])
     doorgaan, reden = moet_draaien(args.trigger, logboek, nu_nl)
+    if args.alleen_controle:
+        print(f"Controle {nu_nl:%Y-%m-%d %H:%M} NL: {'scan draait' if doorgaan else 'scan overgeslagen'} ({reden}).")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"doen={'true' if doorgaan else 'false'}\n")
+        return 0
     if not doorgaan:
         print(f"Run overgeslagen: {reden}. Er wordt niets gelogd.")
         return 0
@@ -121,7 +150,10 @@ def main():
         return (0 if merk else 1, -(datetime.fromisoformat(a["gepubliceerd"]).timestamp() if a.get("gepubliceerd") else 0))
 
     wachtrij.sort(key=prioriteit)
-    te_doen = [dict(artikelen[i], _snippet=snippets.get(i, "")) for i in wachtrij[: MAX_AANVRAGEN * BATCH]]
+    # Daglimiet: de AI-aanvragen van eerdere runs van vandaag tellen mee.
+    al_vandaag = sum(r.get("ai_aanvragen") or 0 for r in runs_van_dag(logboek, nu_nl.date().isoformat()))
+    over_vandaag = max(0, MAX_AANVRAGEN - al_vandaag)
+    te_doen = [dict(artikelen[i], _snippet=snippets.get(i, "")) for i in wachtrij[: over_vandaag * BATCH]]
 
     ai_fout = None
     aanvragen = 0
@@ -140,7 +172,7 @@ def main():
                     gezien.add(v)
                     bekende.append({"verhaal_id": v, "titel": a["titel"]})
         oordelen, aanvragen, ai_fout = beoordeel.beoordeel_alles(
-            te_doen, MAX_AANVRAGEN, BATCH, bekende_verhalen=list(reversed(bekende[:80])))
+            te_doen, over_vandaag, BATCH, bekende_verhalen=list(reversed(bekende[:80])))
 
     tijd = nu.isoformat(timespec="seconds")
     for art_id, o in oordelen.items():
@@ -179,6 +211,7 @@ def main():
         "ai_aanvragen": aanvragen,
         "ai_model": beoordeel.MODEL_NAAM,
         "ai_fout": ai_fout,
+        "ai_aanvragen_vandaag_eerder": al_vandaag,
         "wachtrij_over": len(wachtrij),
         "opnieuw_beoordeeld": opnieuw,
         "bronnen": bron_log,
@@ -189,11 +222,13 @@ def main():
     logboek.insert(0, regel)
     logboek = logboek[:MAX_LOGREGELS]
 
+    geslaagd = [r for r in logboek if r.get("status") in GESLAAGD]
     status_bestand = {
         "laatste_run": tijd,
+        "laatste_geslaagde_run": geslaagd[0]["tijdstip"] if geslaagd else None,
         "laatste_status": status,
         "laatste_melding": (ai_fout or {}).get("melding") if ai_fout else (f"{len(bron_fouten)} bron(nen) met fout" if bron_fouten else None),
-        "volgende_scan": volgende_scan(nu_nl).isoformat(),
+        "volgende_scan": (lambda t: t.isoformat() if t else None)(volgende_scan(nu, status in GESLAAGD)),
         "aantal_artikelen": len(artikelen),
         "wachtrij": len(wachtrij),
     }
@@ -205,6 +240,8 @@ def main():
 
     print(f"Status: {status} | bekeken {regel['bekeken']} | door filter {len(opgehaald)} | nieuw {nieuw} | "
           f"beoordeeld {len(oordelen)} (score 0/1/2: {regel['scores']}) | AI-aanvragen {aanvragen} | wachtrij {len(wachtrij)}")
+    if over_vandaag == 0 and wachtrij:
+        print(f"Daglimiet van {MAX_AANVRAGEN} AI-aanvragen is vandaag al bereikt; {len(wachtrij)} artikel(en) wachten tot morgen.")
     if ai_fout:
         print("AI-melding:", ai_fout["melding"])
     for f in bron_fouten:

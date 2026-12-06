@@ -7,6 +7,10 @@
   const REPO = "maikbusman/nieuwsmonitor";
   const ACTIONS_URL = `https://github.com/${REPO}/actions/workflows/nieuwsscan.yml`;
   const TZ = "Europe/Amsterdam";
+  // Geplande scanmomenten in UTC. Moet gelijk zijn aan de cron-regels in .github/workflows/nieuwsscan.yml.
+  const SCAN_TIJDEN_UTC = [[8, 5], [8, 40], [9, 5], [9, 40], [10, 5], [10, 40]];
+  const GESLAAGD = ["ok", "gedeeltelijk"];
+  const BEHEER_TIP = "Opent de GitHub-pagina van de dagelijkse scan in een nieuw tabblad. Klik daar op 'Run workflow'. Alleen voor de beheerder: je hebt een GitHub-account met toegang tot de repo nodig.";
 
   const TABS = [
     { id: "isey", naam: "Ísey Skyr", logo: "assets/logos/isey.png", sub: "— Zuivel & FMCG", tagline: "Originele IJslandse eiwitrijke skyr",
@@ -75,10 +79,14 @@
   }
 
   // ---------------- Toestand ----------------
-  const opgeslagen = (() => { try { return JSON.parse(localStorage.getItem("nieuwsmonitor") || "{}"); } catch { return {}; } })();
+  const lees = (opslag, sleutel) => { try { return JSON.parse(opslag.getItem(sleutel) || "null"); } catch { return null; } };
+  const opgeslagen = lees(localStorage, "nieuwsmonitor") || {};
+  // De periode wordt alleen binnen dit bezoek onthouden (ook bij het wisselen van tabblad).
+  // Bij een nieuw bezoek kiest het dashboard zelf: Vandaag, of Deze maand als er vandaag niets is.
+  const sessiePeriode = lees(sessionStorage, "nieuwsmonitor-periode");
   const staat = {
     tab: TAB[opgeslagen.tab] ? opgeslagen.tab : "isey",
-    periode: opgeslagen.periode && opgeslagen.periode.soort ? opgeslagen.periode : { soort: "dag", dag: vandaag() },
+    periode: sessiePeriode && sessiePeriode.soort ? sessiePeriode : { soort: "dag", dag: vandaag() },
     zoek: "",
     bron: "alle",
     minScore: 0,
@@ -89,7 +97,10 @@
   if (staat.periode.soort === "dag" && staat.periode.dag > vandaag()) staat.periode = { soort: "dag", dag: vandaag() };
 
   function bewaar() {
-    try { localStorage.setItem("nieuwsmonitor", JSON.stringify({ tab: staat.tab, periode: staat.periode })); } catch { /* privémodus */ }
+    try {
+      localStorage.setItem("nieuwsmonitor", JSON.stringify({ tab: staat.tab }));
+      sessionStorage.setItem("nieuwsmonitor-periode", JSON.stringify(staat.periode));
+    } catch { /* privémodus */ }
   }
 
   let DATA = { artikelen: {}, logboek: [], status: null };
@@ -197,20 +208,60 @@
   }
 
   // ---------------- Kop en melding ----------------
+  // Laatste geslaagde scan (ok of gedeeltelijk): uit status.json, anders uit het logboek.
+  function laatsteGeslaagd() {
+    const s = DATA.status || {};
+    if (s.laatste_geslaagde_run) return s.laatste_geslaagde_run;
+    const r = (DATA.logboek || []).find(x => GESLAAGD.includes(x.status));
+    return r ? r.tijdstip : null;
+  }
+
+  // Eerstvolgende geplande scan in de toekomst. Is vandaag al geslaagd gescand, dan het eerste moment van morgen.
+  // Geeft {eerste, laatste}: het eerste komende moment en het laatste moment van die dag.
+  function volgendeScan() {
+    const nu = new Date();
+    const geslaagd = laatsteGeslaagd();
+    const klaarVandaag = geslaagd && dagSleutel(new Date(geslaagd)) === vandaag();
+    const momenten = [];
+    for (let extra = 0; extra < 3; extra++) {
+      for (const [u, m] of SCAN_TIJDEN_UTC) {
+        const t = new Date(Date.UTC(nu.getUTCFullYear(), nu.getUTCMonth(), nu.getUTCDate() + extra, u, m));
+        if (t > nu && !(klaarVandaag && dagSleutel(t) === vandaag())) momenten.push(t);
+      }
+    }
+    if (!momenten.length) return null;
+    const eerste = momenten[0];
+    const zelfdeDag = momenten.filter(t => dagSleutel(t) === dagSleutel(eerste));
+    return { eerste, laatste: zelfdeDag[zelfdeDag.length - 1] };
+  }
+
   function tekenKop() {
     const s = DATA.status;
     const el = document.getElementById("scaninfo");
-    if (!s) { el.innerHTML = `Nog geen scan uitgevoerd · <a href="${ACTIONS_URL}" target="_blank" rel="noopener">Scan starten</a>`; return; }
-    const kleur = s.laatste_status === "ok" ? "" : s.laatste_status === "gedeeltelijk" ? "half" : "fout";
-    el.innerHTML = `<span class="punt ${kleur}"></span>Laatst gecontroleerd: <strong>${esc(datumTijd(s.laatste_run))}</strong><br>
-      Volgende scan: ${esc(datumTijd(s.volgende_scan))} · <a href="${ACTIONS_URL}" target="_blank" rel="noopener" title="Opent GitHub Actions; klik daar op 'Run workflow'">Nu scannen</a>`;
+    const beheerLink = `<a href="${ACTIONS_URL}" target="_blank" rel="noopener" title="${esc(BEHEER_TIP)}">Scan starten (beheerder)</a>`;
+    const vs = volgendeScan();
+    const volgendeTekst = !vs ? "onbekend" :
+      `${dagSleutel(vs.eerste) === vandaag() ? "vandaag" : datumKortFmt.format(vs.eerste) + " " + vs.eerste.getFullYear()}, ` +
+      (vs.eerste.getTime() === vs.laatste.getTime() ? tijdFmt.format(vs.eerste) : `tussen ${tijdFmt.format(vs.eerste)} en ${tijdFmt.format(vs.laatste)}`);
+    if (!s) { el.innerHTML = `Nog geen scan uitgevoerd<br>Volgende scan: ${esc(volgendeTekst)} · ${beheerLink}`; return; }
+
+    const geslaagd = laatsteGeslaagd();
+    const urenGeslaagd = geslaagd ? (Date.now() - new Date(geslaagd).getTime()) / 36e5 : Infinity;
+    // Stip: rood als de laatste geslaagde scan ouder is dan 24 uur, oranje als de laatste scan (deels) mislukte, anders groen.
+    const kleur = urenGeslaagd > 24 ? "fout" : s.laatste_status !== "ok" ? "half" : "";
+    const stipTitel = urenGeslaagd > 24 ? "Laatste geslaagde scan is ouder dan 24 uur"
+      : s.laatste_status !== "ok" ? "Laatste scan was niet helemaal geslaagd" : "Laatste scan geslaagd";
+    el.innerHTML = `<span class="punt ${kleur}" title="${esc(stipTitel)}"></span>Laatst gecontroleerd: <strong>${esc(datumTijd(s.laatste_run))}</strong><br>
+      Volgende scan: ${esc(volgendeTekst)} · ${beheerLink}`;
 
     const m = document.getElementById("melding");
-    const uren = (Date.now() - new Date(s.laatste_run).getTime()) / 36e5;
     let tekst = null, detail = "";
-    if (s.laatste_status === "mislukt") { tekst = "Laatste scan mislukt, nieuws kan achterlopen"; detail = s.laatste_melding || ""; }
+    if (urenGeslaagd > 24) {
+      tekst = "Laatste scan mislukt, nieuws kan achterlopen";
+      detail = geslaagd ? `De laatste geslaagde scan is ${Math.floor(urenGeslaagd)} uur oud (${datumTijd(geslaagd)}).` : "Er is nog geen geslaagde scan.";
+    }
+    else if (s.laatste_status === "mislukt") { tekst = "Laatste scan mislukt, nieuws kan achterlopen"; detail = s.laatste_melding || ""; }
     else if (s.laatste_status === "gedeeltelijk") { tekst = "Laatste scan gedeeltelijk mislukt, nieuws kan achterlopen"; detail = s.laatste_melding || ""; }
-    else if (uren > 24) { tekst = "Laatste scan mislukt, nieuws kan achterlopen"; detail = `De laatste geslaagde scan is ${Math.floor(uren)} uur oud.`; }
     if (tekst) {
       m.innerHTML = `${esc(tekst)}<small>${esc(detail)} <a href="#/logboek">Bekijk het logboek</a></small>`;
       m.hidden = false;
@@ -427,7 +478,7 @@
     if (!runs.length) return `<div class="titelregel"><h1>Logboek</h1></div><div class="blok leeg"><strong>Nog geen runs</strong>Zodra de dagelijkse scan heeft gedraaid, verschijnt hier elke run.</div>`;
     const statusTekst = { ok: "Geslaagd", gedeeltelijk: "Gedeeltelijk", mislukt: "Mislukt" };
     return `<div class="titelregel"><h1>Logboek</h1><span class="sub">${runs.length} ${runs.length === 1 ? "run" : "runs"} · alleen runs die echt hebben plaatsgevonden</span>
-        <div class="rechts"><a class="knop" href="${ACTIONS_URL}" target="_blank" rel="noopener">Scan starten op GitHub ↗</a></div></div>
+        <div class="rechts"><a class="knop" href="${ACTIONS_URL}" target="_blank" rel="noopener" title="${esc(BEHEER_TIP)}">Scan starten (beheerder) ↗</a></div></div>
       <div class="runs">${runs.map(r => {
         const fouten = [...(r.bron_fouten || []).map(f => `${f.bron}: ${f.fout}`), ...(r.ai_fout ? [`AI-beoordeling: ${r.ai_fout.melding}`] : [])];
         const cijfer = (n, l) => `<div class="cijfer"><b>${n ?? "–"}</b><span>${l}</span></div>`;
@@ -623,9 +674,20 @@
   window.addEventListener("hashchange", () => { teken(); window.scrollTo(0, 0); });
 
   // Starten
-  laad().then(teken).catch(err => {
+  laad().then(() => {
+    // Nieuw bezoek: open op Vandaag, of op Deze maand als er vandaag niets is voor dit merk.
+    if (!sessiePeriode && telIn(staat.tab, { soort: "dag", dag: vandaag() }) === 0) staat.periode = { soort: "maand" };
+    teken();
+  }).catch(err => {
     document.getElementById("app").innerHTML = `<div class="blok leeg"><strong>De gegevens konden niet worden geladen</strong>${esc(err.message)}</div>`;
   });
   // Elk kwartier stil verversen, zodat een open tabblad nieuwe scans laat zien.
-  setInterval(() => { laad().then(() => { tekenKop(); if (route() !== "vandaag" || !document.activeElement || document.activeElement.id !== "zoek") teken(); }); }, 15 * 60 * 1000);
+  const ververs = () => laad().then(() => { tekenKop(); if (route() !== "vandaag" || !document.activeElement || document.activeElement.id !== "zoek") teken(); });
+  setInterval(ververs, 15 * 60 * 1000);
+  // Ook direct verversen als je terugkomt naar een tabblad dat lang open stond (bijv. na slaapstand),
+  // zodat je nooit oude scangegevens ziet. Hooguit één keer per minuut.
+  let laatsteVerversing = Date.now();
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && Date.now() - laatsteVerversing > 60 * 1000) { laatsteVerversing = Date.now(); ververs(); }
+  });
 })();
