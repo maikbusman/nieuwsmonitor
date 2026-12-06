@@ -1,8 +1,9 @@
 {
- "laatste_run": "2026-12-05T09:43:55+00:00",
+ "laatste_run": "2026-12-06T07:59:01+00:00",
+ "laatste_geslaagde_run": "2026-12-06T07:59:01+00:00",
  "laatste_status": "ok",
  "laatste_melding": null,
- "volgende_scan": "2026-12-06T10:00:00+01:00",
- "aantal_artikelen": 77,
+ "volgende_scan": "2026-12-07T08:05:00+00:00",
+ "aantal_artikelen": 79,
  "wachtrij": 0
 }

@@ -1,5 +1,164 @@
 [
  {
+  "tijdstip": "2026-12-06T07:59:01+00:00",
+  "tijdstip_nl": "2026-12-06T08:59:01+01:00",
+  "trigger": "workflow_dispatch",
+  "gestart_door": "handmatig door maikbusman",
+  "status": "ok",
+  "bekeken": 152,
+  "door_trefwoordfilter": 69,
+  "nieuw": 2,
+  "beoordeeld": 2,
+  "geselecteerd": 1,
+  "scores": {
+   "0": 0,
+   "1": 1,
+   "2": 1
+  },
+  "ai_aanvragen": 1,
+  "ai_model": "Claude (haiku) via Pro-abonnement",
+  "ai_fout": null,
+  "ai_aanvragen_vandaag_eerder": 0,
+  "wachtrij_over": 0,
+  "opnieuw_beoordeeld": false,
+  "bronnen": [
+   {
+    "id": "distrifood",
+    "naam": "Distrifood",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 47,
+    "recent": 45,
+    "na_filter": 39,
+    "dubbel": 0,
+    "duur_sec": 0.9
+   },
+   {
+    "id": "retaildetail-nl",
+    "naam": "RetailDetail NL",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 10,
+    "recent": 10,
+    "na_filter": 4,
+    "dubbel": 0,
+    "duur_sec": 2.2
+   },
+   {
+    "id": "retaildetail-be",
+    "naam": "RetailDetail BE",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 50,
+    "recent": 50,
+    "na_filter": 7,
+    "dubbel": 4,
+    "duur_sec": 2.8
+   },
+   {
+    "id": "foodpersonality",
+    "naam": "FoodPersonality",
+    "status": "uit",
+    "fout": null,
+    "in_feed": 0,
+    "recent": 0,
+    "na_filter": 0,
+    "dubbel": 0,
+    "opmerking": "Website weigert automatische toegang (HTTP 403, getest 4 dec 2026). Vervangen door de Google Nieuws-bron hieronder."
+   },
+   {
+    "id": "foodpersonality-via-google",
+    "naam": "FoodPersonality (via Google Nieuws)",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 16,
+    "recent": 16,
+    "na_filter": 9,
+    "dubbel": 0,
+    "duur_sec": 0.3
+   },
+   {
+    "id": "foodclicks",
+    "naam": "FoodClicks",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 12789,
+    "recent": 22,
+    "na_filter": 1,
+    "dubbel": 0,
+    "duur_sec": 11.9
+   },
+   {
+    "id": "google-isey-nl",
+    "naam": "Google Nieuws: Ísey Skyr (NL)",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 61,
+    "recent": 7,
+    "na_filter": 7,
+    "dubbel": 0,
+    "duur_sec": 0.6
+   },
+   {
+    "id": "google-isey-en",
+    "naam": "Google Nieuws: Ísey Skyr (internationaal)",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 12,
+    "recent": 1,
+    "na_filter": 1,
+    "dubbel": 0,
+    "duur_sec": 0.4
+   },
+   {
+    "id": "google-spraga-nl",
+    "naam": "Google Nieuws: Spraga (NL)",
+    "status": "leeg",
+    "fout": null,
+    "in_feed": 0,
+    "recent": 0,
+    "na_filter": 0,
+    "dubbel": 0,
+    "duur_sec": 0.2
+   },
+   {
+    "id": "google-spraga-en",
+    "naam": "Google Nieuws: Spraga (internationaal)",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 10,
+    "recent": 1,
+    "na_filter": 1,
+    "dubbel": 0,
+    "duur_sec": 0.3
+   },
+   {
+    "id": "google-lohilo-nl",
+    "naam": "Google Nieuws: LOHILO (NL)",
+    "status": "leeg",
+    "fout": null,
+    "in_feed": 0,
+    "recent": 0,
+    "na_filter": 0,
+    "dubbel": 0,
+    "duur_sec": 0.2
+   },
+   {
+    "id": "google-lohilo-en",
+    "naam": "Google Nieuws: LOHILO (internationaal)",
+    "status": "ok",
+    "fout": null,
+    "in_feed": 21,
+    "recent": 0,
+    "na_filter": 0,
+    "dubbel": 0,
+    "duur_sec": 0.4
+   }
+  ],
+  "bron_fouten": [],
+  "run_url": "https://github.com/maikbusman/nieuwsmonitor/actions/runs/47625482652"
+ },
+ {
   "tijdstip": "2026-12-05T09:43:55+00:00",
   "tijdstip_nl": "2026-12-05T10:43:55+01:00",
   "trigger": "schedule",

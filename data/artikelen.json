@@ -2095,5 +2095,64 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-05T09:43:55+00:00"
   }
+ },
+ "da3cac7f52e8efca": {
+  "id": "da3cac7f52e8efca",
+  "titel": "A-merk versus private label: waarom relevantie belangrijker is geworden dan marktaandeel",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM3MxODRHTVRTSDQyelhkY3BCNmVOQ0tVWHBhNFR1ZzlUNVZGYlRXbk15R0FuVkE4NXlaSU1HSzUzamtIY1lrVFdkUXN6REppbzZMTkdHeXdCM0tsN2tlM1NSdDg2YzE5TF9QQTlFRFZUV1hrSUZfcDBwM18wamc4NkNncmJyZ0lVOU5COXNPamxPbjNNSzVvbXNyYkFNb2Q0Y201eEJUdGZOeG5BYWY4X013?oc=5",
+  "gepubliceerd": "2026-12-05T16:02:00+00:00",
+  "eerst_gezien": "2026-12-06T07:59:01.310185+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "private label",
+    "a-merk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "da3cac7f52e8efca",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Beschouwing over A-merken versus huismerken en relevantie; algemene trend en geen concreet nieuws, dus maximaal score 1.",
+   "samenvatting": "Het artikel bespreekt waarom relevantie voor consumenten belangrijker is geworden dan marktaandeel, in de verhouding tussen A-merken en private label.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-06T07:59:01+00:00"
+  }
+ },
+ "9db4438417dcc55a": {
+  "id": "9db4438417dcc55a",
+  "titel": "De skyr is niet aan te slepen: vrijwel lege schappen in Arnhem en Nijmegen",
+  "bron": "AD.nl",
+  "via": "google-isey-nl",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmNpc1gyUkFkUzNhSUtQWDBWWmV3NzhFcmV6R21lNlZFdURnUzZzZ1BZZGxtYkExakZsVFZwbzRRUmh3MVZNLW9XWGlXcTRGQ2pCX3JPcl9NMHpmb3BFNjFNeW03Z1RyUEpqU1Vyam1pS3dOblcyOFdXN1F2Ymt1QmhOZTU3d0xOY2pPZXhHOEkzMFF0aDlyQlVMLVRBMmxvUjVjb1Q2R2tsYU9YZ1I3S1JBc05nWnlyNWxidg?oc=5",
+  "gepubliceerd": "2026-07-16T07:00:00+00:00",
+  "eerst_gezien": "2026-12-06T07:59:01.310185+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "isey": [
+    "skyr"
+   ],
+   "algemeen": [
+    "schap"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "9db4438417dcc55a",
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "isey",
+    "algemeen"
+   ],
+   "uitleg": "Skyr is vrijwel uitverkocht in winkels, direct relevant voor Ísey en de beschikbaarheid van skyr in het schap.",
+   "samenvatting": "Volgens AD.nl zijn de schappen met skyr in Arnhem en Nijmegen vrijwel leeg. De titel geeft de grote vraag aan.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-06T07:59:01+00:00"
+  }
  }
 }
