@@ -128,6 +128,23 @@ def main():
     opgehaald, bron_log = verzamel.verzamel(nu)
     snippets = {k: v.get("_snippet", "") for k, v in opgehaald.items()}
 
+    # Al bewaarde artikelen met een Google Nieuws-link vervangen door de directe link als dezelfde titel nu
+    # rechtstreeks uit een vakbladfeed komt. Het oordeel blijft staan (geen nieuwe AI-aanvraag).
+    google_per_titel = {verzamel.titel_sleutel(x["titel"]): k for k, x in artikelen.items()
+                        if "news.google.com" in (x.get("link") or "")}
+    omgezet = 0
+    for art_id, a in list(opgehaald.items()):
+        oud_id = google_per_titel.get(verzamel.titel_sleutel(a["titel"]))
+        if oud_id and "news.google.com" not in a["link"] and art_id not in artikelen:
+            oud = artikelen[oud_id]
+            oud.update({"link": a["link"], "via": a["via"], "bron": a["bron"],
+                        "gepubliceerd": a.get("gepubliceerd") or oud.get("gepubliceerd"),
+                        "toegang": a.get("toegang", oud.get("toegang"))})
+            for t, h in a["tabs"].items():
+                oud["tabs"].setdefault(t, h)
+            del opgehaald[art_id]
+            omgezet += 1
+
     nieuw = 0
     for art_id, a in opgehaald.items():
         if art_id in artikelen:
@@ -195,6 +212,25 @@ def main():
     else:
         status = "ok"
 
+    # Reden in gewone taal, zodat het logboek een bereikte gebruikslimiet onderscheidt van andere fouten.
+    # (Een planningsfout herken je juist aan het ONTBREKEN van een run in het logboek.)
+    if ai_fout and ai_fout.get("code") == "limiet":
+        reden = "limiet bereikt"
+        ai_fout["melding"] = "Limiet bereikt: de gebruikslimiet van het Claude Pro-abonnement is op. " \
+                             "Niet-beoordeelde artikelen blijven in de wachtrij. Details: " + ai_fout["melding"]
+    elif ai_fout and ai_fout.get("code") == 429:
+        reden = "te veel aanvragen (429)"
+    elif ai_fout and ai_fout.get("code") == 503:
+        reden = "Claude overbelast (503)"
+    elif ai_fout:
+        reden = "AI-fout"
+    elif status == "mislukt":
+        reden = "alle bronnen onbereikbaar"
+    elif bron_fouten:
+        reden = "bronfout"
+    else:
+        reden = None
+
     geselecteerd = sum(1 for o in oordelen.values() if o["score"] == 2)
     regel = {
         "tijdstip": tijd,
@@ -202,6 +238,7 @@ def main():
         "trigger": args.trigger,
         "gestart_door": "automatische planning" if args.trigger == "schedule" else f"handmatig door {args.door}",
         "status": status,
+        "reden": reden,
         "bekeken": sum(r.get("recent", 0) for r in bron_log),
         "door_trefwoordfilter": len(opgehaald),
         "nieuw": nieuw,
@@ -214,6 +251,7 @@ def main():
         "ai_aanvragen_vandaag_eerder": al_vandaag,
         "wachtrij_over": len(wachtrij),
         "opnieuw_beoordeeld": opnieuw,
+        "google_links_omgezet": omgezet,
         "bronnen": bron_log,
         "bron_fouten": bron_fouten,
         "run_url": (f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
@@ -242,6 +280,8 @@ def main():
           f"beoordeeld {len(oordelen)} (score 0/1/2: {regel['scores']}) | AI-aanvragen {aanvragen} | wachtrij {len(wachtrij)}")
     if over_vandaag == 0 and wachtrij:
         print(f"Daglimiet van {MAX_AANVRAGEN} AI-aanvragen is vandaag al bereikt; {len(wachtrij)} artikel(en) wachten tot morgen.")
+    if reden:
+        print("Reden:", reden)
     if ai_fout:
         print("AI-melding:", ai_fout["melding"])
     for f in bron_fouten:

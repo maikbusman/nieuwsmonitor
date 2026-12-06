@@ -62,6 +62,7 @@
   const datumKort = iso => { const d = new Date(iso); return `${datumKortFmt.format(d)} ${d.getFullYear()}`; };
   // Google Nieuws-zoekopdrachten geven bij veel bronnen alleen een datum: de tijd staat dan op precies
   // een heel uur (bijv. 08:00 UTC). Die tijd is niet echt, dus dan tonen we alleen de datum.
+  const viaGoogle = a => /^https:\/\/news\.google\.com\//.test(a.link || "");
   const tijdOnbekend = a => /^google-/.test(a.via || "") && /T\d\d:00:00/.test(a.gepubliceerd || "");
   const publicatie = a => a.gepubliceerd ? (tijdOnbekend(a) ? datumKort(a.gepubliceerd) : datumTijd(a.gepubliceerd)) : `gevonden ${datumTijd(a.eerst_gezien)}`;
 
@@ -339,7 +340,8 @@
       ${ook}
       <div class="kaart-acties">
         <button class="knop knop-klein" data-kopieer="${esc(v.id)}">Kopieer tekst</button>
-        <a class="knop knop-klein knop-primair" href="${esc(veiligeLink(a.link))}" target="_blank" rel="noopener">Lees artikel ↗</a>
+        <a class="knop knop-klein knop-primair" href="${esc(veiligeLink(a.link))}" target="_blank" rel="noopener"${viaGoogle(a) ? ` title="Deze link loopt via Google Nieuws. Kies op het cookiescherm van Google 'Alles afwijzen' of 'Alles accepteren'; daarna opent het artikel."` : ""}>Lees artikel ↗</a>
+        ${viaGoogle(a) ? `<span class="hint-google">Via Google Nieuws: mogelijk eerst een cookievraag van Google</span>` : ""}
       </div>
     </article>`;
   }
@@ -529,6 +531,7 @@
           <div class="run-kop">
             <strong>${esc(datumTijd(r.tijdstip))}</strong>
             <span class="status ${esc(r.status)}">${esc(statusTekst[r.status] || r.status)}</span>
+            ${r.reden ? `<span class="status reden ${r.reden === "limiet bereikt" ? "limiet" : ""}" title="Reden van de status">${esc(r.reden)}</span>` : ""}
             <span class="sub" style="color:var(--tekst-zacht);font-size:13px">${esc(r.gestart_door)}${r.opnieuw_beoordeeld ? " · alles opnieuw beoordeeld" : ""}</span>
             ${r.run_url ? `<a href="${esc(veiligeLink(r.run_url))}" target="_blank" rel="noopener" style="margin-left:auto;font-size:13px">Bekijk op GitHub ↗</a>` : ""}
           </div>

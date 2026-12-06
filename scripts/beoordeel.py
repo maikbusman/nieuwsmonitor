@@ -59,10 +59,12 @@ INSTRUCTIE = (
 )
 
 # Teksten waaraan we zien dat we moeten stoppen (te veel aanvragen, overbelast of Pro-limiet bereikt).
+# Volgorde is belangrijk: de gebruikslimiet van het Pro-abonnement eerst, zodat die apart in het logboek komt
+# ("limiet bereikt") en niet wordt verward met een tijdelijke 429 (te veel aanvragen tegelijk).
 STOP_PATRONEN = [
+    (r"session limit|weekly limit|usage limit|hit your .*limit|limit reached|limit will reset|resets? (at|in) ", "limiet"),
     (r"\b429\b|rate.?limit|too many requests|temporarily limiting", 429),
     (r"\b503\b|\b529\b|overloaded|service unavailable", 503),
-    (r"session limit|weekly limit|usage limit|hit your .*limit", 429),
 ]
 
 
