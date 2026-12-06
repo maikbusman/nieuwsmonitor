@@ -59,6 +59,11 @@
   const dagNaam = k => hoofdletter(datumLangFmt.format(naarUTC(k)));
   const volDatum = k => datumVolFmt.format(naarUTC(k));
   const datumTijd = iso => { const d = new Date(iso); return `${datumKortFmt.format(d)} ${d.getFullYear()}, ${tijdFmt.format(d)}`; };
+  const datumKort = iso => { const d = new Date(iso); return `${datumKortFmt.format(d)} ${d.getFullYear()}`; };
+  // Google Nieuws-zoekopdrachten geven bij veel bronnen alleen een datum: de tijd staat dan op precies
+  // een heel uur (bijv. 08:00 UTC). Die tijd is niet echt, dus dan tonen we alleen de datum.
+  const tijdOnbekend = a => /^google-/.test(a.via || "") && /T\d\d:00:00/.test(a.gepubliceerd || "");
+  const publicatie = a => a.gepubliceerd ? (tijdOnbekend(a) ? datumKort(a.gepubliceerd) : datumTijd(a.gepubliceerd)) : `gevonden ${datumTijd(a.eerst_gezien)}`;
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const veiligeLink = url => /^https?:\/\//i.test(url || "") ? url : "#";
@@ -81,25 +86,41 @@
   // ---------------- Toestand ----------------
   const lees = (opslag, sleutel) => { try { return JSON.parse(opslag.getItem(sleutel) || "null"); } catch { return null; } };
   const opgeslagen = lees(localStorage, "nieuwsmonitor") || {};
-  // De periode wordt alleen binnen dit bezoek onthouden (ook bij het wisselen van tabblad).
-  // Bij een nieuw bezoek kiest het dashboard zelf: Vandaag, of Deze maand als er vandaag niets is.
-  const sessiePeriode = lees(sessionStorage, "nieuwsmonitor-periode");
+  // Periodes:
+  // - "vast": de vaste periode die je zelf kiest (Vandaag, Gisteren, Eergisteren, Deze week, Deze maand).
+  //   Die blijft staan bij het wisselen van tabblad.
+  // - Een losse datum (Kies datum, de pijltjes of "Naar het laatste nieuws") geldt alleen in het tabblad
+  //   waar je hem koos ("losseTab"). Wissel je van tabblad, dan geldt weer de vaste periode.
+  // - Heeft het nieuwe tabblad in de vaste periode geen artikelen, dan kiest het dashboard de kortste
+  //   periode met artikelen en toont het een kleine melding ("periodeMelding").
+  // Alles wordt alleen binnen dit bezoek onthouden (sessionStorage).
+  const VASTE_PERIODES = [
+    { sleutel: "vandaag", label: "Vandaag", periode: () => ({ soort: "dag", dag: vandaag() }) },
+    { sleutel: "gisteren", label: "Gisteren", periode: () => ({ soort: "dag", dag: plusDagen(vandaag(), -1) }) },
+    { sleutel: "eergisteren", label: "Eergisteren", periode: () => ({ soort: "dag", dag: plusDagen(vandaag(), -2) }) },
+    { sleutel: "week", label: "Deze week", periode: () => ({ soort: "week" }) },
+    { sleutel: "maand", label: "Deze maand", periode: () => ({ soort: "maand" }) },
+  ];
+  const VAST = Object.fromEntries(VASTE_PERIODES.map(v => [v.sleutel, v]));
+  const sessie = lees(sessionStorage, "nieuwsmonitor-sessie");
   const staat = {
     tab: TAB[opgeslagen.tab] ? opgeslagen.tab : "isey",
-    periode: sessiePeriode && sessiePeriode.soort ? sessiePeriode : { soort: "dag", dag: vandaag() },
+    vast: sessie && VAST[sessie.vast] ? sessie.vast : "vandaag",
+    losse: sessie && sessie.losse && sessie.losse.dag && sessie.losse.dag <= vandaag() ? sessie.losse : null,  // {tab, dag}
+    periodeMelding: null,
+    periode: null,   // de periode die nu getoond wordt (wordt bepaald door kiesPeriode)
     zoek: "",
     bron: "alle",
     minScore: 0,
     criteriaOpen: false,
     uitgeklapt: new Set(),
   };
-  // Een opgeslagen dag die in de toekomst ligt (bijv. oude cache) terugzetten naar vandaag.
-  if (staat.periode.soort === "dag" && staat.periode.dag > vandaag()) staat.periode = { soort: "dag", dag: vandaag() };
+  staat.periode = VAST[staat.vast].periode();
 
   function bewaar() {
     try {
       localStorage.setItem("nieuwsmonitor", JSON.stringify({ tab: staat.tab }));
-      sessionStorage.setItem("nieuwsmonitor-periode", JSON.stringify(staat.periode));
+      sessionStorage.setItem("nieuwsmonitor-sessie", JSON.stringify({ vast: staat.vast, losse: staat.losse }));
     } catch { /* privémodus */ }
   }
 
@@ -148,12 +169,17 @@
       for (const l of leden) if (l.beoordeling.score === 2) (l.beoordeling.tabs || []).forEach(t => tabs.add(t));
       if (!tabs.size) continue;
       const tijdVan = l => l.gepubliceerd || l.eerst_gezien;
-      const tijd = tijdVan(hoofd);                                   // tijd van de getoonde (beste) bron
+      const tijd = tijdVan(hoofd);                                   // tijd van de getoonde bron
       const eerste = leden.map(tijdVan).sort()[0];                   // eerste melding van dit nieuws
+      const eersteDag = dagSleutel(new Date(eerste));
+      const relevant = leden.filter(l => l.beoordeling.score === 2);
       uit.push({
         id, hoofd, anderen: leden.slice(1), tabs: [...tabs],
-        impact: Number(hoofd.beoordeling.impact) || 0,
-        tijd, eerste, dag: dagSleutel(new Date(eerste)),             // verhaal staat op de dag van de eerste melding
+        // hoogste impactscore van de groep (alleen bronnen met score 2)
+        impact: Math.max(...relevant.map(l => Number(l.beoordeling.impact) || 0)),
+        aantalBronnen: leden.length,
+        tijd, eerste, dag: eersteDag,                                // verhaal staat op de dag van de eerste melding
+        eersteBronnen: [...new Set(leden.filter(l => dagSleutel(new Date(tijdVan(l))) === eersteDag).map(l => l.bron))],
         bronnen: [...new Set(leden.map(l => l.bron))],
         trefwoorden: [...new Set(leden.flatMap(l => Object.values(l.tabs || {}).flat()))],
       });
@@ -162,6 +188,22 @@
   }
 
   // ---------------- Perioden ----------------
+  // Bepaalt welke periode in het huidige tabblad getoond wordt (zie uitleg bij "staat").
+  // terugvallen = true: bij een tabwissel of het openen van het dashboard mag een lege vaste periode
+  // vervangen worden door de kortste periode met artikelen.
+  function kiesPeriode(terugvallen) {
+    staat.periodeMelding = null;
+    if (staat.losse && staat.losse.tab === staat.tab) { staat.periode = { soort: "dag", dag: staat.losse.dag }; return; }
+    staat.losse = null;
+    const gekozen = VAST[staat.vast];
+    staat.periode = gekozen.periode();
+    if (!terugvallen || telIn(staat.tab, staat.periode) > 0) return;
+    const alternatief = VASTE_PERIODES.find(v => telIn(staat.tab, v.periode()) > 0);
+    if (!alternatief) return;   // nergens artikelen: lege melding met knop naar het laatste nieuws
+    staat.periode = alternatief.periode();
+    staat.periodeMelding = `Geen artikelen in "${gekozen.label}" voor ${TAB[staat.tab].naam}. Je ziet nu "${alternatief.label}", de kortste periode met artikelen.`;
+  }
+
   function bereik(p) {
     const v = vandaag();
     switch (p.soort) {
@@ -280,15 +322,16 @@
     const tg = toegang(a);
     const sc = v.impact >= 8.5 ? "hoog" : v.impact >= 7 ? "goed" : "";
     const merken = v.tabs.filter(t => toonMerken === true || t !== toonMerken).map(t => `<span class="chip chip-merk">${esc(TAB[t].naam)}</span>`).join("");
+    const andereDag = v.dag !== dagSleutel(new Date(v.tijd));
     const ook = v.anderen.length
-      ? `<div class="ook">${v.eerste < v.tijd && dagSleutel(new Date(v.eerste)) !== dagSleutel(new Date(v.tijd)) ? `Eerst gemeld op ${esc(datumKortFmt.format(new Date(v.eerste)))}. ` : ""}Ook gemeld door: ${v.anderen.map(x => `<a href="${esc(veiligeLink(x.link))}" target="_blank" rel="noopener">${esc(x.bron)}</a>`).join(", ")}</div>` : "";
+      ? `<div class="ook">${andereDag ? `Eerst gemeld op ${esc(dagNaam(v.dag).toLowerCase())} door ${esc(v.eersteBronnen.join(" en "))}. ` : ""}Ook gemeld door: ${v.anderen.map(x => `<a href="${esc(veiligeLink(x.link))}" target="_blank" rel="noopener">${esc(x.bron)}</a> (${esc(publicatie(x))}, ${fmtScore(x.beoordeling.impact)})`).join(", ")}</div>` : "";
     return `<article class="kaart">
       <div class="kaart-top">
         <strong style="color:var(--tekst)">${esc(a.bron)}</strong>
-        <span>${esc(datumTijd(v.tijd))}</span>
+        <span title="${tijdOnbekend(a) ? "Google Nieuws geeft voor deze bron alleen de datum" : "Publicatietijd volgens de bron"}">${esc(publicatie(a))}</span>
         ${merken}
         <span class="chip ${tg === "gratis" ? "chip-gratis" : "chip-abo"}" title="${a.toegang === "onbekend" ? "Inschatting op basis van de bron" : ""}">${tg === "gratis" ? "Gratis te lezen" : "Abonnement"}</span>
-        <span class="score ${sc}" title="Impactscore (1-10)">${fmtScore(v.impact)}</span>
+        <span class="score ${sc}" title="${v.aantalBronnen > 1 ? `Impactscore (1-10): de hoogste van de ${v.aantalBronnen} samengevoegde bronnen` : "Impactscore (1-10)"}">${fmtScore(v.impact)}</span>
       </div>
       <h3>${esc(a.titel)}</h3>
       ${o.samenvatting ? `<p class="samenvatting">${esc(o.samenvatting)}</p>` : ""}
@@ -305,7 +348,7 @@
     const a = v.hoofd, o = a.beoordeling;
     return [
       a.titel,
-      `${a.bron} · ${datumTijd(v.tijd)} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}`,
+      `${a.bron} · ${publicatie(a)} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}`,
       o.samenvatting,
       o.uitleg ? `Waarom relevant: ${o.uitleg}` : "",
       a.link,
@@ -338,25 +381,25 @@
   function periodeKnoppen() {
     const v = vandaag();
     const p = staat.periode;
-    const knop = (label, per, actief) =>
-      `<button class="pknop ${actief ? "actief" : ""}" data-periode='${esc(JSON.stringify(per))}'>${label} <span class="n">(${telIn(staat.tab, per)})</span></button>`;
-    const isDag = d => p.soort === "dag" && p.dag === d;
-    const gekozen = p.soort === "dag" && ![v, plusDagen(v, -1), plusDagen(v, -2)].includes(p.dag);
+    const isLos = !!(staat.losse && staat.losse.tab === staat.tab);
+    const knop = vp => {
+      const per = vp.periode();
+      const actief = !isLos && JSON.stringify(per) === JSON.stringify(p);
+      return `<button class="pknop ${actief ? "actief" : ""}" data-vast="${vp.sleutel}">${vp.label} <span class="n">(${telIn(staat.tab, per)})</span></button>`;
+    };
     const kiesDag = p.soort === "dag" ? p.dag : v;
     return `<div class="periode">
       <span class="periode-label">Periode:</span>
-      ${knop("Vandaag", { soort: "dag", dag: v }, isDag(v))}
-      ${knop("Gisteren", { soort: "dag", dag: plusDagen(v, -1) }, isDag(plusDagen(v, -1)))}
-      ${knop("Eergisteren", { soort: "dag", dag: plusDagen(v, -2) }, isDag(plusDagen(v, -2)))}
-      ${knop("Deze week", { soort: "week" }, p.soort === "week")}
-      ${knop("Deze maand", { soort: "maand" }, p.soort === "maand")}
-      <span class="datumkiezer ${gekozen ? "actief" : ""}">
+      ${VASTE_PERIODES.map(knop).join("")}
+      <span class="datumkiezer ${isLos ? "actief" : ""}">
         <button class="pijl" data-dagstap="-1" aria-label="Vorige dag" title="Vorige dag">‹</button>
         <label class="periode-label" for="kiesDatum">Kies datum</label>
         <input type="date" id="kiesDatum" class="datumveld" value="${kiesDag}" max="${v}">
         <button class="pijl" data-dagstap="1" aria-label="Volgende dag" title="Volgende dag" ${kiesDag >= v ? "disabled" : ""}>›</button>
       </span>
-    </div>`;
+    </div>
+    ${staat.periodeMelding ? `<p class="periode-melding" role="status">${esc(staat.periodeMelding)}</p>` : ""}
+    ${isLos ? `<p class="periode-melding" role="status">Je bekijkt één losse datum: ${esc(dagNaam(p.dag))}. Die geldt alleen in dit tabblad.</p>` : ""}`;
   }
 
   function filtersHTML() {
@@ -381,7 +424,7 @@
       if (filterActief || !totaal) return "";
       const laatste = vanTab(staat.tab).map(v => v.dag).sort().pop();
       if (staat.periode.soort === "dag" && staat.periode.dag === laatste) return "";
-      return `<div style="margin-top:12px"><button class="knop" data-periode='${esc(JSON.stringify({ soort: "dag", dag: laatste }))}'>Naar het laatste nieuws (${esc(dagNaam(laatste))})</button></div>`;
+      return `<div style="margin-top:12px"><button class="knop" data-losse="${esc(laatste)}">Naar het laatste nieuws (${esc(dagNaam(laatste))})</button></div>`;
     }
     const lijst = gefilterd();
     if (!lijst.length) {
@@ -556,7 +599,7 @@
         const a = v.hoofd, o = a.beoordeling;
         return `<div class="item">
           <h3>${esc(a.titel)}</h3>
-          <p class="meta">${esc(a.bron)} · ${esc(datumTijd(v.tijd))} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}</p>
+          <p class="meta">${esc(a.bron)} · ${esc(publicatie(a))} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}</p>
           ${o.samenvatting ? `<p>${esc(o.samenvatting)}</p>` : ""}
           ${o.uitleg ? `<p class="waarom"><b>Waarom relevant:</b> ${esc(o.uitleg)}</p>` : ""}
           ${v.anderen.length ? `<p class="meta">Ook gemeld door: ${esc(v.anderen.map(x => x.bron).join(", "))}</p>` : ""}
@@ -627,25 +670,37 @@
     if (l) l.innerHTML = lijstHTML(); else teken();
   }
 
+  function kiesLosseDatum(dag) {
+    const vast = VASTE_PERIODES.find(v => { const p = v.periode(); return p.soort === "dag" && p.dag === dag; });
+    if (vast) { staat.vast = vast.sleutel; staat.losse = null; }
+    else staat.losse = { tab: staat.tab, dag };
+    staat.uitgeklapt.clear(); kiesPeriode(false); bewaar();
+    if (route() !== "vandaag") location.hash = "#/vandaag"; else teken();
+  }
+
   // ---------------- Gebeurtenissen ----------------
   document.addEventListener("click", e => {
-    const el = e.target.closest("[data-tab],[data-periode],[data-dagstap],[data-uitklap],[data-kopieer],[data-export],#exportKnop,#criteriaKnop,[data-sluit],#expDownload,#menuKnop");
+    const el = e.target.closest("[data-tab],[data-vast],[data-losse],[data-dagstap],[data-uitklap],[data-kopieer],[data-export],#exportKnop,#criteriaKnop,[data-sluit],#expDownload,#menuKnop");
     if (!el) { if (e.target.id === "exportVenster") sluitExport(); return; }
     if (el.id === "menuKnop") {
       const m = document.getElementById("menu"); const open = !m.classList.contains("open");
       m.classList.toggle("open", open); el.setAttribute("aria-expanded", String(open)); return;
     }
-    if (el.dataset.tab) { staat.tab = el.dataset.tab; staat.uitgeklapt.clear(); bewaar(); teken(); return; }
-    if (el.dataset.periode) {
-      staat.periode = JSON.parse(el.dataset.periode); staat.uitgeklapt.clear(); bewaar();
+    if (el.dataset.tab) {
+      if (el.dataset.tab !== staat.tab) { staat.tab = el.dataset.tab; staat.uitgeklapt.clear(); kiesPeriode(true); bewaar(); }
+      teken(); return;
+    }
+    if (el.dataset.vast) {
+      staat.vast = el.dataset.vast; staat.losse = null; staat.uitgeklapt.clear(); kiesPeriode(false); bewaar();
       if (route() !== "vandaag") location.hash = "#/vandaag"; else teken();
       return;
     }
+    if (el.dataset.losse) { kiesLosseDatum(el.dataset.losse); return; }
     if (el.dataset.dagstap) {
       const basis = staat.periode.soort === "dag" ? staat.periode.dag : vandaag();
       const nieuw = plusDagen(basis, Number(el.dataset.dagstap));
       if (nieuw > vandaag()) return;
-      staat.periode = { soort: "dag", dag: nieuw }; staat.uitgeklapt.clear(); bewaar(); teken(); return;
+      kiesLosseDatum(nieuw); return;
     }
     if (el.dataset.uitklap) {
       const d = el.dataset.uitklap; staat.uitgeklapt.has(d) ? staat.uitgeklapt.delete(d) : staat.uitgeklapt.add(d); tekenLijst(); return;
@@ -665,8 +720,7 @@
     if (e.target.id === "bronFilter") { staat.bron = e.target.value; tekenLijst(); }
     else if (e.target.id === "scoreFilter") { staat.minScore = Number(e.target.value); tekenLijst(); }
     else if (e.target.id === "kiesDatum" && e.target.value) {
-      const d = e.target.value > vandaag() ? vandaag() : e.target.value;
-      staat.periode = { soort: "dag", dag: d }; staat.uitgeklapt.clear(); bewaar(); teken();
+      kiesLosseDatum(e.target.value > vandaag() ? vandaag() : e.target.value);
     }
     else if (e.target.name === "expScope" || e.target.name === "expFormaat") werkTellerBij();
   });
@@ -676,7 +730,8 @@
   // Starten
   laad().then(() => {
     // Nieuw bezoek: open op Vandaag, of op Deze maand als er vandaag niets is voor dit merk.
-    if (!sessiePeriode && telIn(staat.tab, { soort: "dag", dag: vandaag() }) === 0) staat.periode = { soort: "maand" };
+    if (!sessie && telIn(staat.tab, VAST.vandaag.periode()) === 0) staat.vast = "maand";
+    kiesPeriode(true);
     teken();
   }).catch(err => {
     document.getElementById("app").innerHTML = `<div class="blok leeg"><strong>De gegevens konden niet worden geladen</strong>${esc(err.message)}</div>`;
