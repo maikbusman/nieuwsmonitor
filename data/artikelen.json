@@ -2154,5 +2154,548 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-06T07:59:01+00:00"
   }
+ },
+ "e3fba727b7ca7205": {
+  "id": "e3fba727b7ca7205",
+  "titel": "Gemeente perkt zondagsopening in: 'Kost duizenden euro's'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202869/gemeente-perkt-zondagsopening-in-kost-duizenden-euros",
+  "gepubliceerd": "2026-12-07T07:38:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "e3fba727b7ca7205",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Gemeente wil zondagsopening supermarkten beperken; openingstijden vallen buiten de kernregels.",
+   "samenvatting": "De gemeenteraad van Maasdriel wil het aantal zondagsopeninguren van supermarkten flink beperken, omdat dat duizenden euro's kost.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "e10ae8b350437a47": {
+  "id": "e10ae8b350437a47",
+  "titel": "Nettorama lanceert pagina voor benadrukken prijsclaim A-merken",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202743/nettorama-lanceert-pagina-voor-benadrukken-prijsclaim-a-merken",
+  "gepubliceerd": "2026-12-01T11:37:30+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "a-merk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "e10ae8b350437a47",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nettorama benadrukt prijsvoordeel tegenover A-merken; direct relevant voor de prijspositie van merken.",
+   "samenvatting": "Nettorama lanceert een pagina om de prijsafstand met concurrenten te benadrukken, na een Consumentenbond-onderzoek naar A-merken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "59e7b8392712fc27": {
+  "id": "59e7b8392712fc27",
+  "titel": "Boterprijs loopt voor geen meter",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/boterprijs-loopt-voor-geen-meter",
+  "gepubliceerd": "2026-12-04T10:28:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "59e7b8392712fc27",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Boterprijsdaling in de zuivelmarkt; boter valt buiten het Ísey-assortiment, dus alleen indirect relevant.",
+   "samenvatting": "De boterprijs blijft onder druk door hoge productie en grote voorraden, en herstel is voorlopig niet in zicht.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "c50dd97117d190af": {
+  "id": "c50dd97117d190af",
+  "titel": "Sybren Attema (coöperatievoorzitter FrieslandCampina): ‘Ondernemers gaan door en zoeken de nieuwe grenzen op’",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/sybren-attema-co-peratievoorzitter-frieslandcampina-ondernemers-gaan-door-en-zoeken-de-nieuwe-grenzen-op",
+  "gepubliceerd": "2026-12-03T15:42:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c50dd97117d190af",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Interview met FrieslandCampina-voorzitter; opinie zonder directe impact op merk of schap.",
+   "samenvatting": "FrieslandCampina-voorzitter Sybren Attema blikt terug op zijn periode en bespreekt uitdagingen voor de melkveehouderij.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "a2bb4aed3f721670": {
+  "id": "a2bb4aed3f721670",
+  "titel": "A-ware, Arla en DOC houden melkprijs gelijk, bio in de plus",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/melkprijs-doc-a-ware",
+  "gepubliceerd": "2026-12-03T14:23:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "arla"
+   ],
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "a2bb4aed3f721670",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Melkprijsverhogingen bij zuivelconcurrenten A-ware en DOC; indirect effect op zuivelprijzen.",
+   "samenvatting": "A-ware en DOC verhogen hun melkprijs voor september, met €1,40 respectievelijk €0,38 per 100 kilo.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "4437978f5136042f": {
+  "id": "4437978f5136042f",
+  "titel": "Boterprijs zakt verder weg, maar plus voor kaas",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/zuivelprijzen",
+  "gepubliceerd": "2026-12-03T13:06:46+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ],
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "4437978f5136042f",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Marktanalyse van zuivelprijzen; boter daalt verder terwijl kaas iets stijgt, zonder directe schapimpact.",
+   "samenvatting": "Een marktanalyse van de zuivelmarkt laat zien dat de boterprijs verder daalt terwijl de kaasprijs iets stijgt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "524c4df35c744df1": {
+  "id": "524c4df35c744df1",
+  "titel": "‘Wij werken niet voor aandeelhouders, maar voor boerenfamilies’",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/wij-werken-niet-voor-aandeelhouders-maar-voor-boerenfamilies",
+  "gepubliceerd": "2026-12-02T08:30:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "524c4df35c744df1",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Menselijk verhaal over een melkveebedrijf en FrieslandCampina-fabriek; geen relevantie voor sales.",
+   "samenvatting": "Melkveehouder Ad van den Berg en zoon Aart-Jan vertellen hoe hun werk op het familiebedrijf en bij FrieslandCampina samenwerkt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "94bc9a8ce62d2be0": {
+  "id": "94bc9a8ce62d2be0",
+  "titel": "Groei biologische bedrijven stagneert tijdelijk, markt positief",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/groei-biologische-bedrijven-stagneert-tijdelijk-markt-positief",
+  "gepubliceerd": "2026-12-01T13:15:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "94bc9a8ce62d2be0",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Ontwikkeling van biologische melkveebedrijven; geen relevantie voor het salesteam.",
+   "samenvatting": "Het aantal biologische melkveebedrijven blijft vrijwel gelijk, terwijl de zuivelafzet voorzichtig groeit.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "c77c03bc14d733ef": {
+  "id": "c77c03bc14d733ef",
+  "titel": "Stabiele prijzen schapenmarkt Leeuwarden",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/prijs-schapen",
+  "gepubliceerd": "2026-12-01T12:49:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "schap"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c77c03bc14d733ef",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Schapenmarktprijzen; geen relevantie voor zuivel, drank of ijs.",
+   "samenvatting": "Actuele prijzen en marktnoteringen van schapen en lammeren op markten in Leeuwarden, Purmerend en Utrecht.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "aac30fa4a347bd57": {
+  "id": "aac30fa4a347bd57",
+  "titel": "Verkoop Roemeense activiteiten FrieslandCampina mislukt",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/verkoop-roemeense-activiteiten-frieslandcampina-mislukt",
+  "gepubliceerd": "2026-11-30T15:49:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "aac30fa4a347bd57",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Corporate verkoop van een FrieslandCampina-onderdeel in Roemenië; geen impact op NL/BE-schap.",
+   "samenvatting": "De verkoop van FrieslandCampina Roemenië aan Bonafarm gaat niet door, onder meer door nationale belangen en zorgen over voedselveiligheid.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "64e7308c32ce9e71": {
+  "id": "64e7308c32ce9e71",
+  "titel": "FrieslandCampina verhoogt melkprijs december licht",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/melkprijs-friesland-campina",
+  "gepubliceerd": "2026-11-30T12:18:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel",
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "64e7308c32ce9e71",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "FrieslandCampina verhoogt melkprijs voor december; concurrentie-indicatie zonder schapnieuws.",
+   "samenvatting": "FrieslandCampina verhoogt de gangbare en biologische melkprijs voor december licht.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "15eeb22b616979be": {
+  "id": "15eeb22b616979be",
+  "titel": "Arla investeert €95 miljoen in productie wei-eiwitingrediënten in Wales",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/arla-investeert-95-miljoen-in-productie-wei-eiwitingredi-nten-in-wales",
+  "gepubliceerd": "2026-11-30T11:05:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "arla"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "15eeb22b616979be",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Arla-investering in wei-eiwit laat concurrentie in hoogeiwitte ingrediënten zien; B2B, geen consumentenschap.",
+   "samenvatting": "Arla investeert €95 miljoen in een grotere productie van wei-eiwitingrediënten in Wales, in reactie op wereldwijde vraag.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "4d4d321a54548924": {
+  "id": "4d4d321a54548924",
+  "titel": "Arla overweegt verkoop ijsdivisie",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/arla-overweegt-verkoop-ijsdivisie",
+  "gepubliceerd": "2026-11-24T08:13:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "arla"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "4d4d321a54548924",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Directe concurrent Arla overweegt verkoop van zijn ijsdivisie; raakt de ijscategorie.",
+   "samenvatting": "Arla onderzoekt de verkoop van zijn ijsdivisie, die na de fusie met DMK bij het bedrijf kwam; werknemers maken zich zorgen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "f090385733db0ca9": {
+  "id": "f090385733db0ca9",
+  "titel": "‘Wei-eiwithonger kleurt het melkprijspalet’",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/wei-eiwithonger-kleurt-het-melkprijspalet",
+  "gepubliceerd": "2026-11-24T08:00:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f090385733db0ca9",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Groeiende vraag naar wei-eiwit als gezondheidstrend; indirect relevant voor hoogeiwitzuivel.",
+   "samenvatting": "De vraag naar wei-eiwit drijft de melkprijs op en zorgt voor forse investeringen, terwijl de markt profiteert van de gezondheidstrend.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "d0bd71fcf39e9ca0": {
+  "id": "d0bd71fcf39e9ca0",
+  "titel": "Vraag naar wei-eiwit geeft melk meer waarde",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/vraag-naar-wei-eiwit-geeft-melk-meer-waarde",
+  "gepubliceerd": "2026-11-24T04:00:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f090385733db0ca9",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Groeiende vraag naar wei-eiwit als gezondheidstrend; indirect relevant voor hoogeiwitzuivel.",
+   "samenvatting": "Sterke vraag naar wei-eiwit verhoogt de waarde van melk en leidt tot forse investeringen in productiecapaciteit.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "8c456367e1006dca": {
+  "id": "8c456367e1006dca",
+  "titel": "Chinese melkproductie stijgt, consumptie ook",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/chinese-melkproductie-stijgt-consumptie-ook",
+  "gepubliceerd": "2026-11-23T10:00:32+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8c456367e1006dca",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Chinese zuivelmarkt; geen relevantie voor de NL/BE-markt.",
+   "samenvatting": "De Chinese zuivelmarkt groeit door meer melk per koe en hogere consumptie van kaas en boter, terwijl melkpoederimport daalt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "14fb727acce37fc8": {
+  "id": "14fb727acce37fc8",
+  "titel": "Fonterra rapporteert positief eerste kwartaal",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917562/fonterra-rapporteert-positief-eerste-kwartaal",
+  "gepubliceerd": "2026-12-04T12:00:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ],
+   "algemeen": [
+    "foodservice"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "14fb727acce37fc8",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Wereldwijde zuivelreus groeit sterk in hoogeiwitte zuivel, maar zonder directe impact op NL/BE-schap.",
+   "samenvatting": "Zuivelbedrijf Fonterra meldt een positief eerste kwartaal, met sterke verkopen in foodservice en hoogeiwitte zuivelproducten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "8523d1bc807fab0d": {
+  "id": "8523d1bc807fab0d",
+  "titel": "Aldi stunt met boerenchips voor 29 cent per zak",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/akkerbouw/aardappelen/artikel/10917555/aldi-stunt-met-boerenchips-voor-29-cent-per-zak",
+  "gepubliceerd": "2026-12-04T07:00:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "aldi"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8523d1bc807fab0d",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Aldi-prijsactie op chips; snacks vallen buiten het zuivel-, drank- en ijsportfolio.",
+   "samenvatting": "Aldi biedt boerenchips aan voor 29 cent per zak, terwijl prijsverschillen tussen paprika- en naturelchips bij supermarkten opvallen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "1c1d0da367199134": {
+  "id": "1c1d0da367199134",
+  "titel": "Nederlanse spotmelk stabiel in dalende markt",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917558/nederlanse-spotmelk-stabiel-in-dalende-markt",
+  "gepubliceerd": "2026-12-03T16:00:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1c1d0da367199134",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Indicatie van zuivelinkoopprijzen en marktontspanning; alleen indirect relevant voor het salesgesprek.",
+   "samenvatting": "De vloeibare zuivelmarkt ontspant iets, zichtbaar in de Duitse spotmelkprijs en halffabricaten, niet direct in de Nederlandse.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
+ },
+ "c42f04ffc77c154c": {
+  "id": "c42f04ffc77c154c",
+  "titel": "A-ware houdt melkprijs voor december gelijk",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917548/a-ware-houdt-melkprijs-voor-december-gelijk",
+  "gepubliceerd": "2026-12-02T15:55:00+00:00",
+  "eerst_gezien": "2026-12-07T09:33:00.768680+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c42f04ffc77c154c",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Melkprijsbesluit van A-ware voor december; concurrentie-indicatie zonder schapnieuws.",
+   "samenvatting": "A-ware houdt de melkprijs voor december gelijk aan november, in Nederland en België; de biologische prijs stijgt licht.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-07T09:33:00+00:00"
+  }
  }
 }
