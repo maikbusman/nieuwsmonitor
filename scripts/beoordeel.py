@@ -39,6 +39,8 @@ INSTRUCTIE = (
     "(zoals 'Niet te missen' of 'Check-out'), opinies en algemene bedrijfsnieuwtjes (personeel, campagnes, beveiliging, "
     "IT, cyberhacks, winkeltechniek) krijgen MAXIMAAL score 1.\n"
     "- isey en lohilo: score 2 bij nieuws over het merk zelf, directe concurrenten of het schap/assortiment van die categorie.\n"
+    "- gesponsord: artikelen met \"gesponsord\": true zijn reclame/advertorials (betaalde content). Die krijgen "
+    "MAXIMAAL score 1, tenzij Ísey Skyr, Spraga of LOHILO zelf in het artikel genoemd worden.\n"
     "Twijfel je, geef dan score 1.\n\n"
     "VERHALEN SAMENVOEGEN: hetzelfde nieuws wordt vaak door meerdere bronnen gemeld (bijv. 'AH verplaatst productie skyr "
     "naar Heerenveen' en 'AH en A-ware breiden productie kwark en skyr uit'). Geef daarom per artikel ook:\n"
@@ -133,6 +135,7 @@ def beoordeel_batch(batch, bekende_verhalen=None):
         "bron": a["bron"],
         "kandidaat_tabs": list(a["tabs"].keys()),
         "tekst": (a.get("_snippet") or "")[:400],
+        **({"gesponsord": True} if a.get("gesponsord") else {}),
     } for a in batch]
     prompt = (INSTRUCTIE
               + "Bekende verhalen (laatste dagen):\n" + json.dumps(bekende_verhalen, ensure_ascii=False) + "\n\n"

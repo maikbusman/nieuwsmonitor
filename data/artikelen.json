@@ -221,7 +221,9 @@
    "samenvatting": "Spadel, marktleider in water, benadrukt innovatie en duurzaamheid en wil met retailers de beschikbaarheid van water verbeteren.",
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T10:30:34+00:00"
-  }
+  },
+  "gesponsord": true,
+  "gesponsord_reden": "feed markeert het als gesponsord"
  },
  "06fcaa2cc50f0bf3": {
   "id": "06fcaa2cc50f0bf3",
@@ -520,7 +522,9 @@
    "samenvatting": "Vrumona werkt een categorievisie voor frisdrank uit met vijf groeiplatforms. Een retail-director licht toe hoe die innovaties en groei sturen.",
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T10:30:34+00:00"
-  }
+  },
+  "gesponsord": true,
+  "gesponsord_reden": "feed markeert het als gesponsord"
  },
  "1ef3c14ec3e74b98": {
   "id": "1ef3c14ec3e74b98",
@@ -547,7 +551,9 @@
    "samenvatting": "Lotus Bakeries speelt in op de trend 'clockless eating', waarbij 91 procent van de Nederlanders dagelijks tussendoor eet. Het merk richt zich op bewuste keuzes en genieten.",
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T10:30:34+00:00"
-  }
+  },
+  "gesponsord": true,
+  "gesponsord_reden": "feed markeert het als gesponsord"
  },
  "531dd1240d043a55": {
   "id": "531dd1240d043a55",
@@ -574,7 +580,9 @@
    "samenvatting": "Shella Blancaflor van Bickery Food Group zegt dat het concern als partner merken wil helpen groeien, niet alleen distribueren.",
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-04T10:30:34+00:00"
-  }
+  },
+  "gesponsord": true,
+  "gesponsord_reden": "feed markeert het als gesponsord"
  },
  "5c19ac8918484910": {
   "id": "5c19ac8918484910",
@@ -2714,16 +2722,18 @@
   },
   "beoordeling": {
    "verhaal": "243c8b1210fb6417",
-   "score": 2,
+   "score": 1,
    "impact": 5.0,
    "tabs": [
     "lohilo"
    ],
-   "uitleg": "Magnum is een directe concurrent in ijs; het artikel gaat over de koers en focus van het bedrijf na de afsplitsing.",
+   "uitleg": "Magnum is een directe concurrent in ijs; het artikel gaat over de koers en focus van het bedrijf na de afsplitsing. (Gesponsord artikel: maximaal score 1.)",
    "samenvatting": "Magnum Ice Cream Company bestaat een jaar als zelfstandig bedrijf na de afsplitsing van Unilever. Het bedrijf richt zich nu volledig op ijs, en er wordt besproken wat dat heeft gedaan.",
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-08T09:10:37+00:00"
-  }
+  },
+  "gesponsord": true,
+  "gesponsord_reden": "feed markeert het als gesponsord"
  },
  "b7bd1ad825807399": {
   "id": "b7bd1ad825807399",

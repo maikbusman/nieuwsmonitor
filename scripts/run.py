@@ -14,6 +14,7 @@ Er wordt nooit artikeltekst opgeslagen: alleen titel, bron, datum, link, label e
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -26,6 +27,22 @@ import verzamel  # noqa: E402
 MAP = Path(__file__).resolve().parent.parent
 DATA = MAP / "data"
 NL = ZoneInfo("Europe/Amsterdam")
+# Gesponsorde artikelen krijgen maximaal score 1, tenzij een van onze merken genoemd wordt.
+EIGEN_MERK = re.compile(r"\b[ií]sey\b|\bspraga\b|\blohilo\b", re.I)
+
+
+def sponsor_plafond(art, oordeel, tekst=""):
+    """Past de regel toe op een oordeel. Geeft True als de score is verlaagd."""
+    if not art.get("gesponsord") or not oordeel or oordeel.get("score", 0) < 2:
+        return False
+    if EIGEN_MERK.search(art.get("titel", "") + " " + tekst):
+        return False
+    oordeel["score"] = 1
+    oordeel["tabs"] = oordeel.get("tabs") or []
+    oordeel["uitleg"] = (oordeel.get("uitleg", "") + " (Gesponsord artikel: maximaal score 1.)").strip()
+    return True
+
+
 MAX_AANVRAGEN = 10          # per dag (Nederlandse datum), alle runs van die dag samen
 # Moet gelijk zijn aan de cron-regels in .github/workflows/nieuwsscan.yml en SCAN_TIJDEN_UTC in assets/app.js.
 SCAN_TIJDEN_UTC = [(8, 5), (8, 40), (9, 5), (9, 40), (10, 5), (10, 40)]
@@ -145,6 +162,15 @@ def main():
             del opgehaald[art_id]
             omgezet += 1
 
+    # Al bewaarde artikelen die nu als gesponsord herkend worden: vlag zetten en plafond toepassen (geen AI nodig).
+    sponsor_verlaagd = 0
+    for art_id, a in opgehaald.items():
+        oud = artikelen.get(art_id)
+        if oud and a.get("gesponsord") and not oud.get("gesponsord"):
+            oud["gesponsord"], oud["gesponsord_reden"] = True, a["gesponsord_reden"]
+            if sponsor_plafond(oud, oud.get("beoordeling"), snippets.get(art_id, "")):
+                sponsor_verlaagd += 1
+
     nieuw = 0
     for art_id, a in opgehaald.items():
         if art_id in artikelen:
@@ -194,6 +220,8 @@ def main():
     tijd = nu.isoformat(timespec="seconds")
     for art_id, o in oordelen.items():
         o["beoordeeld_op"] = tijd
+        if sponsor_plafond(artikelen[art_id], o, snippets.get(art_id, "")):
+            sponsor_verlaagd += 1
         artikelen[art_id]["beoordeling"] = o
     wachtrij = [i for i in wachtrij if i not in oordelen]
 
@@ -252,6 +280,9 @@ def main():
         "wachtrij_over": len(wachtrij),
         "opnieuw_beoordeeld": opnieuw,
         "google_links_omgezet": omgezet,
+        "gesponsord_herkend": sum(r.get("gesponsord", 0) for r in bron_log),
+        "gesponsord_door_filter": sum(1 for a in opgehaald.values() if a.get("gesponsord")),
+        "gesponsord_verlaagd": sponsor_verlaagd,
         "bronnen": bron_log,
         "bron_fouten": bron_fouten,
         "run_url": (f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
@@ -280,6 +311,8 @@ def main():
           f"beoordeeld {len(oordelen)} (score 0/1/2: {regel['scores']}) | AI-aanvragen {aanvragen} | wachtrij {len(wachtrij)}")
     if over_vandaag == 0 and wachtrij:
         print(f"Daglimiet van {MAX_AANVRAGEN} AI-aanvragen is vandaag al bereikt; {len(wachtrij)} artikel(en) wachten tot morgen.")
+    print(f"Gesponsord herkend: {regel['gesponsord_herkend']} in de feeds, {regel['gesponsord_door_filter']} door het "
+          f"trefwoordfilter, {sponsor_verlaagd} score(s) verlaagd naar 1")
     if reden:
         print("Reden:", reden)
     if ai_fout:

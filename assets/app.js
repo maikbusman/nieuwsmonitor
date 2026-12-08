@@ -332,6 +332,7 @@
         <span title="${tijdOnbekend(a) ? "Google Nieuws geeft voor deze bron alleen de datum" : "Publicatietijd volgens de bron"}">${esc(publicatie(a))}</span>
         ${merken}
         <span class="chip ${tg === "gratis" ? "chip-gratis" : "chip-abo"}" title="${a.toegang === "onbekend" ? "Inschatting op basis van de bron" : ""}">${tg === "gratis" ? "Gratis te lezen" : "Abonnement"}</span>
+        ${a.gesponsord ? `<span class="chip chip-sponsor" title="${esc("Betaalde content (advertorial). Herkend aan: " + (a.gesponsord_reden || "onbekend"))}">Gesponsord</span>` : ""}
         <span class="score ${sc}" title="${v.aantalBronnen > 1 ? `Impactscore (1-10): de hoogste van de ${v.aantalBronnen} samengevoegde bronnen` : "Impactscore (1-10)"}">${fmtScore(v.impact)}</span>
       </div>
       <h3>${esc(a.titel)}</h3>
@@ -350,7 +351,7 @@
     const a = v.hoofd, o = a.beoordeling;
     return [
       a.titel,
-      `${a.bron} · ${publicatie(a)} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}`,
+      `${a.bron} · ${publicatie(a)} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}${a.gesponsord ? " · Gesponsord" : ""}`,
       o.samenvatting,
       o.uitleg ? `Waarom relevant: ${o.uitleg}` : "",
       a.link,
@@ -543,6 +544,7 @@
             ${cijfer(r.geselecteerd, "geselecteerd (score 2)")}
             ${cijfer(r.ai_aanvragen, "AI-aanvragen")}
             ${cijfer(r.wachtrij_over, "in wachtrij")}
+            ${r.gesponsord_herkend !== undefined ? cijfer(r.gesponsord_herkend, "gesponsord herkend") : ""}
           </div>
           ${fouten.length ? `<ul class="run-fouten">${fouten.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
           <details><summary>Resultaat per bron</summary>
@@ -602,7 +604,7 @@
         const a = v.hoofd, o = a.beoordeling;
         return `<div class="item">
           <h3>${esc(a.titel)}</h3>
-          <p class="meta">${esc(a.bron)} · ${esc(publicatie(a))} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}</p>
+          <p class="meta">${esc(a.bron)} · ${esc(publicatie(a))} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}${a.gesponsord ? " · Gesponsord" : ""}</p>
           ${o.samenvatting ? `<p>${esc(o.samenvatting)}</p>` : ""}
           ${o.uitleg ? `<p class="waarom"><b>Waarom relevant:</b> ${esc(o.uitleg)}</p>` : ""}
           ${v.anderen.length ? `<p class="meta">Ook gemeld door: ${esc(v.anderen.map(x => x.bron).join(", "))}</p>` : ""}

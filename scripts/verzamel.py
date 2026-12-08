@@ -108,6 +108,28 @@ def html_tekens_naar_xml(data):
     return re.sub(r"&([A-Za-z][A-Za-z0-9]*);", vervang, t).encode("utf-8")
 
 
+# Herkenning van gesponsorde artikelen (advertorials). Alleen deze regels, niets anders:
+# 1. de feed markeert het zelf (Distrifood: <vmn:sponsored>true</vmn:sponsored>)
+# 2. het auteursveld bevat "Contentmarketing", "Partner" of "Advertorial"
+# 3. titel of tekst bevat "Gesponsord", "Advertorial" of "Partnercontent"
+# Bronnen zonder (gevuld) auteursveld (RetailDetail, Boerderij, FoodClicks, Google Nieuws) worden dus alleen via
+# regel 3 herkend. "In samenwerking met" telt bewust NIET mee: dat staat ook in gewoon nieuws.
+SPONSOR_AUTEUR = re.compile(r"contentmarketing|partner|advertorial", re.I)
+SPONSOR_TEKST = re.compile(r"\b(gesponsord|advertorial|partnercontent)\b", re.I)
+
+
+def sponsor_check(it):
+    """Geeft een korte reden (tekst) als het artikel gesponsord is, anders None."""
+    if it.get("sponsored_veld") == "true":
+        return "feed markeert het als gesponsord"
+    if it.get("auteur") and SPONSOR_AUTEUR.search(it["auteur"]):
+        return f"auteur: {it['auteur']}"
+    m = SPONSOR_TEKST.search(it.get("titel", "")) or SPONSOR_TEKST.search(it.get("snippet", ""))
+    if m:
+        return f"tekst bevat '{m.group(1)}'"
+    return None
+
+
 def parse_feed(data):
     """Leest RSS 2.0 en Atom. Geeft een lijst dicts met titel/link/datum/snippet/bron_extern."""
     try:
@@ -120,6 +142,11 @@ def parse_feed(data):
             if lokale_naam(entry.tag) != "entry":
                 continue
             velden = {lokale_naam(c.tag): c for c in entry}
+            auteur_el = velden.get("author")
+            auteur = ""
+            if auteur_el is not None:
+                naam = next((c for c in auteur_el if lokale_naam(c.tag) == "name"), None)
+                auteur = schoon(tekst(naam) if naam is not None else tekst(auteur_el))
             link = ""
             for c in entry:
                 if lokale_naam(c.tag) == "link" and c.get("rel", "alternate") == "alternate":
@@ -131,6 +158,8 @@ def parse_feed(data):
                 "datum": lees_datum(tekst(velden.get("published")) or tekst(velden.get("updated"))),
                 "snippet": schoon(tekst(velden.get("summary")) or tekst(velden.get("content"))),
                 "bron_extern": "",
+                "auteur": auteur,
+                "sponsored_veld": tekst(velden.get("sponsored")).strip().lower(),
             })
     else:  # RSS
         for item in wortel.iter("item"):
@@ -148,6 +177,8 @@ def parse_feed(data):
                 "datum": lees_datum(tekst(velden.get("pubDate")) or tekst(velden.get("date"))),
                 "snippet": snippet,
                 "bron_extern": tekst(velden.get("source")),
+                "auteur": schoon(tekst(velden.get("creator")) or tekst(velden.get("author"))),
+                "sponsored_veld": tekst(velden.get("sponsored")).strip().lower(),
             })
     return items
 
@@ -226,6 +257,9 @@ def verzamel(nu=None):
             if it["datum"] < grens or it["datum"] > nu + timedelta(days=1):
                 continue
             regel["recent"] += 1
+            sponsor = sponsor_check(it)
+            if sponsor:
+                regel["gesponsord"] = regel.get("gesponsord", 0) + 1
 
             tabs = vind_tabs((it["titel"] + " " + it["snippet"]).lower(), trefwoorden)
             if bron.get("tab"):
@@ -260,6 +294,7 @@ def verzamel(nu=None):
                 "eerst_gezien": nu.isoformat(),
                 "toegang": bron.get("toegang", "onbekend"),
                 "tabs": tabs,
+                **({"gesponsord": True, "gesponsord_reden": sponsor} if sponsor else {}),
                 # alleen in het geheugen, wordt NIET opgeslagen:
                 "_snippet": it["snippet"][:600],
             }

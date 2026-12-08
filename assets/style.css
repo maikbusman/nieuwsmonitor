@@ -256,3 +256,6 @@ h1, h2, h3 { line-height: 1.25; margin: 0; }
 
 /* Opmerking bij links die via Google Nieuws lopen */
 .hint-google { font-size: 12px; color: var(--tekst-zacht); align-self: center; }
+
+/* Label voor gesponsorde artikelen: rustige kleur */
+.chip-sponsor { background: #f5f3ff; color: #5b21b6; border: 1px solid #ede9fe; }
