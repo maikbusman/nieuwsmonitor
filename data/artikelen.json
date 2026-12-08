@@ -2697,5 +2697,577 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-07T09:33:00+00:00"
   }
+ },
+ "243c8b1210fb6417": {
+  "id": "243c8b1210fb6417",
+  "titel": "'Met onze partners werken aan de executie'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202840/met-onze-partners-werken-aan-de-executie",
+  "gepubliceerd": "2026-12-08T09:00:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "lohilo": [
+    "magnum"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "243c8b1210fb6417",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "lohilo"
+   ],
+   "uitleg": "Magnum is een directe concurrent in ijs; het artikel gaat over de koers en focus van het bedrijf na de afsplitsing.",
+   "samenvatting": "Magnum Ice Cream Company bestaat een jaar als zelfstandig bedrijf na de afsplitsing van Unilever. Het bedrijf richt zich nu volledig op ijs, en er wordt besproken wat dat heeft gedaan.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "b7bd1ad825807399": {
+  "id": "b7bd1ad825807399",
+  "titel": "Jumbo viert feest met Alberti en Kemps in kerstcommercial",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202878/jumbo-viert-feest-met-alberti-en-kemps-in-kerstcommercial",
+  "gepubliceerd": "2026-12-07T10:23:37+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "jumbo"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b7bd1ad825807399",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Kerstcommercial van Jumbo; algemeen campagnenieuws zonder directe impact op zuivel of het schap.",
+   "samenvatting": "In de nieuwste kerstcommercial van Jumbo figureren Willeke Alberti en Rob Kemps. De formule presenteert kerst als een feestje.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "5b8deded2557248e": {
+  "id": "5b8deded2557248e",
+  "titel": "Aldi pakt uit in aanloop naar kerst: 'Luxe hoeft niet duur te zijn'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202872/aldi-pakt-uit-in-aanloop-naar-kerst-luxe-hoeft-niet-duur-te-zijn",
+  "gepubliceerd": "2026-12-07T10:01:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "aldi"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "5b8deded2557248e",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Kerstcampagne van Aldi; algemeen campagnenieuws zonder directe impact op zuivel of het schap.",
+   "samenvatting": "Aldi brengt een nieuwe tv-spot uit in aanloop naar kerst. De discounter stelt dat een luxe kerst niet duur hoeft te zijn.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "94e601f4dd84f21b": {
+  "id": "94e601f4dd84f21b",
+  "titel": "Interview kerst bij AH: 'Niet meer de perfect gedekte kersttafel'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202870/interview-kerst-bij-ah-niet-meer-de-perfect-gedekte-kersttafel",
+  "gepubliceerd": "2026-12-07T09:50:08+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "94e601f4dd84f21b",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Interview over AH-kerstcampagne en spaaractie; deels promotie, maar vooral algemeen marketingnieuws.",
+   "samenvatting": "Albert Heijn bespreekt de kerstcampagne, aangepaste openingstijden, een spaaractie met huisjes en de groeiende rol van AI. Het gaat om de kerstperiode.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "439e0a15ff8f53dd": {
+  "id": "439e0a15ff8f53dd",
+  "titel": "Ahold Delhaize-ceo Frans Muller: 'Groei e-commerce zal versnellen'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202749/ahold-delhaize-ceo-frans-muller-groei-e-commerce-zal-versnellen",
+  "gepubliceerd": "2026-12-01T13:31:25+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn",
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "439e0a15ff8f53dd",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Strategische uitspraken van de Ahold Delhaize-ceo over e-commerce en gezondheid; trend met indirecte impact op het zuivelgesprek.",
+   "samenvatting": "Ahold Delhaize-ceo Frans Muller verwacht dat e-commerce sneller gaat groeien. Het moederbedrijf van AH wil de komende jaren ook meer aandacht besteden aan gezondheid.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "f3f7b765aa1e73ff": {
+  "id": "f3f7b765aa1e73ff",
+  "titel": "Action bereikt akkoord over zondagsopening in België",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/action-bereikt-akkoord-over-zondagsopening-in-belgie/",
+  "gepubliceerd": "2026-12-08T07:52:43+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f3f7b765aa1e73ff",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Zondagsopening van Action in België is algemeen retailnieuws; mogelijk effect op traffic, maar geen direct effect op het schap.",
+   "samenvatting": "Een deel van de Belgische Action-winkels gaat vanaf april op zondagochtend open. Dit is afgesproken met de sociale partners.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "da8f189f4d025f7b": {
+  "id": "da8f189f4d025f7b",
+  "titel": "Hack bij cadeaukaartgigant sleept aan: ook persoonsgegevens gestolen",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/hack-bij-cadeaukaartgigant-sleept-aan-ook-persoonsgegevens-gestolen/",
+  "gepubliceerd": "2026-12-07T11:44:44+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1d535f83eda11053",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Cyberaanval op een cadeaukaartverwerker zonder directe relatie tot zuivel, drank, ijs of het schap.",
+   "samenvatting": "Een cyberaanval op cadeaukaartverwerker Intersolve blokkeert cadeaukaarten van veel retailers. Ook zijn persoonsgegevens buitgemaakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "88fba4c04857f7df": {
+  "id": "88fba4c04857f7df",
+  "titel": "Zondagsplannen Colruyt lokken eerste stakingen uit",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/zondagsplannen-colruyt-lokken-eerste-stakingen-uit/",
+  "gepubliceerd": "2026-12-07T09:33:23+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "colruyt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "88fba4c04857f7df",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Vakbondsverzet tegen zondagsopening van Colruyt; mogelijke operationele impact, maar vooral algemeen retailnieuws.",
+   "samenvatting": "Colruyt wil zijn supermarkten ook op zondag en feestdagen openen, maar vakbond CNE stuit op verzet. Personeel in Luik legde het werk neer.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "fdc2ac415940fd02": {
+  "id": "fdc2ac415940fd02",
+  "titel": "Mode Unie start samenwerking voor psychische bijstand aan winkelmedewerkers",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/mode-unie-start-samenwerking-voor-psychische-bijstand-aan-winkelmedewerkers/",
+  "gepubliceerd": "2026-12-08T08:15:56+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "fdc2ac415940fd02",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Psychische ondersteuning voor winkelpersoneel heeft geen directe impact op zuivel, drank, ijs of het schap.",
+   "samenvatting": "Zelfstandige mode- en supermarktuitbaters in België kunnen steun krijgen voor mentale begeleiding van personeel. Werkgevers krijgen de helft van de kosten terug.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "2943a5cee512dafa": {
+  "id": "2943a5cee512dafa",
+  "titel": "Cru wil met feestcoaches de kerststress wegnemen",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/cru-wil-met-feestcoaches-de-kerststress-wegnemen/",
+  "gepubliceerd": "2026-12-04T15:38:59+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "colruyt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "2943a5cee512dafa",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Kerstservice van Cru met feestcoaches; algemeen retailnieuws zonder directe impact op zuivel of drank.",
+   "samenvatting": "Cru helpt klanten bij het samenstellen van hun eindejaarsmenu met persoonlijke feestcoaches. Dit moet de kerststress verminderen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "685e225a9d28dce6": {
+  "id": "685e225a9d28dce6",
+  "titel": "Promoties: supermarkten kiezen voor “multibuy”, discounters verlagen de prijs",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/promoties-supermarkten-kiezen-voor-multibuy-discounters-verlagen-de-prijs/",
+  "gepubliceerd": "2026-12-04T08:46:20+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "delhaize",
+    "carrefour",
+    "promotie"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "de40594d495fd379",
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Laat zien welke promotiemechanieken supermarkten en discounters in België gebruiken; direct relevant voor promoties en prijsgesprekken.",
+   "samenvatting": "Bij Carrefour en Delhaize zijn bijna alle promoties multibuy-acties, zoals 2e aan halve prijs. Discounters kiezen vaker voor directe prijsverlaging.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "6ee5e1124540b907": {
+  "id": "6ee5e1124540b907",
+  "titel": "Auchan test in Polen wandelende robots voor schapcontrole",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/auchan-test-in-polen-humanoide-robots-voor-schapcontrole/",
+  "gepubliceerd": "2026-12-04T08:13:46+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "schap"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "3f8576333664f142",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Robots voor schapcontrole zijn winkeltechniek; geen direct effect op assortiment of het schap van zuivel of drank.",
+   "samenvatting": "Auchan en de AGH in Polen testten humanoïde robots die langs de schappen lopen en leren herkennen wanneer producten ontbreken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "b02845c147c75353": {
+  "id": "b02845c147c75353",
+  "titel": "Cyberhack treft cadeaukaarten Albert Heijn, Bol en HEMA",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/cyberhack-treft-cadeaukaarten-albert-heijn-bol-en-hema/",
+  "gepubliceerd": "2026-12-03T13:50:55+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1d535f83eda11053",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Cyberaanval op een cadeaukaartverwerker zonder directe relatie tot zuivel, drank, ijs of het schap.",
+   "samenvatting": "Door een hack bij Intersolve kunnen klanten van onder andere Albert Heijn, Bol en HEMA momenteel geen cadeaukaarten inwisselen. Het platform is offline gehaald.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "c5acc9215c377538": {
+  "id": "c5acc9215c377538",
+  "titel": "Alle kerstcommercials van de supermarkten bij elkaar",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1NIc0NXcVEySmxRTWM2a2oyMWdqZk01NFA3c3lhUm5ocXRib0RzTHJXSnRSQTdZX2VucFNTUk1IdXJsMDlHbDdWcDB1MGRTN2JjbFVQUkRsRXQ4QXIwNDdkZzNoVU9XNUdWWDVveUxOUU5vQ0tWdzE4b09xS21DNTl2SnpRaGJLa09tazRxeHgybVBZcnFSSUVMQUN1Y1UtWFpjQkRB?oc=5",
+  "gepubliceerd": "2026-12-07T09:32:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c5acc9215c377538",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Overzicht van kerstcommercials van supermarkten; algemeen campagnenieuws zonder directe impact op het schap.",
+   "samenvatting": "Een overzicht van de kerstcommercials van de supermarkten. De tekst bevat alleen de titel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "1192e70fd4b75178": {
+  "id": "1192e70fd4b75178",
+  "titel": "Arla Foods telt meer dan 11.000 leden-melkveehouders",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/arla-foods-telt-meer-dan-11-000-leden-melkveehouders",
+  "gepubliceerd": "2026-12-07T15:40:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "arla"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "771dad7bf94140bc",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Arla is een directe zuivelconcurrent; het ledenaantal en de overgangstermijn na de fusie zijn relevant voor de markt.",
+   "samenvatting": "Arla verenigt na de fusie met DMK en DOC Kaas ruim 11.000 melkveehouders uit zeven landen. Voor prijsmodel en kwaliteitsprogramma's geldt een overgangstermijn.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "37f485a69ec899dc": {
+  "id": "37f485a69ec899dc",
+  "titel": "EU-melkprijs heeft grootste stijging in twee jaar",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/europese-melkprijzen",
+  "gepubliceerd": "2026-12-07T14:40:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "37f485a69ec899dc",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Melkprijsnieuws is indirect relevant voor zuivelkosten en prijzen, maar niet specifiek voor skyr of het schap.",
+   "samenvatting": "Een Europese melkprijsvergelijking van zestien zuivelproducenten laat de grootste stijging in twee jaar zien. De tekst bevat verder weinig details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "abaf471f0b20f9e6": {
+  "id": "abaf471f0b20f9e6",
+  "titel": "‘Cola zonder grenzen’",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/cola-zonder-grenzen",
+  "gepubliceerd": "2026-12-07T13:06:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "spraga": [
+    "frisdrank"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "abaf471f0b20f9e6",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "spraga"
+   ],
+   "uitleg": "Algemeen frisdrankmarktnieuws over leveringsbeperkingen; geen directe relatie met kombucha of Spraga.",
+   "samenvatting": "De Europese Commissie onderzoekt territoriale leveringsbeperkingen bij frisdrankproducenten. Dit kan invloed hebben op prijzen en grensoverschrijdende handel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "771dad7bf94140bc": {
+  "id": "771dad7bf94140bc",
+  "titel": "Arla nu écht grootste Europese zuivelcoöperatie",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917577/arla-nu-cht-grootste-europese-zuivelco-peratie",
+  "gepubliceerd": "2026-12-08T05:00:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel",
+    "arla"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "771dad7bf94140bc",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Arla is een directe zuivelconcurrent; de fusie met DMK en DOC Kaas maakt Arla de grootste Europese zuivelcoöperatie.",
+   "samenvatting": "Leden van DMK en DOC Kaas zijn vanaf 7 december volledig lid van Arla. De fusie is nu compleet, maar prijs- en kwaliteitssystemen zijn nog niet volledig gelijk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "db459ff70ae0d8e1": {
+  "id": "db459ff70ae0d8e1",
+  "titel": "Decemberprijs Leerdammer plust halve euro",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917572/decemberprijs-leerdammer-plust-halve-euro",
+  "gepubliceerd": "2026-12-07T14:15:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "db459ff70ae0d8e1",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Decemberprijs van een zuivelconcurrent; indirect relevant voor zuivelkosten, maar geen direct effect op skyr of het schap.",
+   "samenvatting": "Leerdammer verhoogt de melkprijs voor december met een halve euro, in lijn met FrieslandCampina. Het artikel verwijst verder naar een melkprijsvergelijker.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "c7da058f10b822b2": {
+  "id": "c7da058f10b822b2",
+  "titel": "De 7 geboden van de proteïnegekte: ‘De skyr-obsessie is wetenschappelijk volledig verantwoord’",
+  "bron": "Knack",
+  "via": "google-isey-nl",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa1k4YXpXanpmWGZtQVNBendYTDJVeDVkRkJodG5xSDFySEY2c3BYb3pjbE9HMmlSZ3gycGtQcFVWczlySWM3QzZFWnJJLUVydjBSYVZTS1RBQllSTFlXTkNlMkpxTElWWExuV19EYWhJakJPVWxTemtVendQLVEyUWFJME9IcW9HaGdTVl91aERyNzJFdk5OU1BCLXpaaXdTSnhlVXRFVFJLcVJvNzVMV1EzLTVORnJpamlIcUhLR2dpcmZBMHBneno0akZFV25ELUs4aDJR?oc=5",
+  "gepubliceerd": "2026-08-17T07:00:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "isey": [
+    "skyr",
+    "proteïne"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c7da058f10b822b2",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Gaat direct over skyr en de proteïnehype, wat de vraag naar Ísey en het gesprek met supermarkten beïnvloedt.",
+   "samenvatting": "Een artikel over de proteïnehype, met de stelling dat de skyr-obsessie wetenschappelijk goed onderbouwd is. De tekst bevat alleen de titel.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
+ },
+ "def322c2cc5e46b6": {
+  "id": "def322c2cc5e46b6",
+  "titel": "Albert Heijn en Royal A-ware bundelen krachten in vernieuwde zuivelfabriek",
+  "bron": "Albert Heijn",
+  "via": "google-isey-nl",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMU9vLWpKY0JLUkUzWDBJRVF3T0pSdG9KRnZaVFhGTGJrUW10T0JlSWRqdE9zNzh5WUQ5VTRuYzhXV0ZZM01yVnB2MEJKa2ZLUUFNeUJPbHJ3eFNRU3hCdExWZnJTMXpZNlNCS3lzUndKX0doN2lkY3hXOHdnSTFTUTUtSi05dEpPMGtsTGdxcWl2MjJNSTE3MktIc2Y?oc=5",
+  "gepubliceerd": "2026-11-05T08:00:00+00:00",
+  "eerst_gezien": "2026-12-08T09:10:37.369598+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ],
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "def322c2cc5e46b6",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "isey",
+    "algemeen"
+   ],
+   "uitleg": "Huismerkproductie van zuivel door AH en A-ware raakt aan het zuivelschap en de huismerk-concurrentie voor skyr en kwark.",
+   "samenvatting": "Albert Heijn en Royal A-ware werken samen in een vernieuwde zuivelfabriek. De beschikbare tekst bevat alleen de kop, dus details ontbreken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-08T09:10:37+00:00"
+  }
  }
 }
