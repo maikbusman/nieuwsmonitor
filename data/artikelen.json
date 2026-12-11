@@ -4319,6 +4319,739 @@
     "zuivel"
    ]
   },
-  "beoordeling": null
+  "beoordeling": {
+   "verhaal": "c6c2b329bca3b885",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Melkprijs en melkaanvoer bepalen de kostprijs van zuivel; indirect relevant voor prijsgesprekken met supermarkten.",
+   "samenvatting": "De zuivelexport heeft aan kracht ingeboet en de melkaanvoer is sterk gedaald doordat veel koeien zijn geslacht. De stijging van de melkprijs lijkt aan momentum te verliezen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "b534dbaa77886f3c": {
+  "id": "b534dbaa77886f3c",
+  "titel": "Picnic mikt met ex-Amazon-topvrouw op meer non-food",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203061/picnic-mikt-met-ex-amazon-topvrouw-op-meer-non-food",
+  "gepubliceerd": "2026-12-11T09:45:03+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "picnic"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b534dbaa77886f3c",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Personeelsnieuws over Picnic non-food; geen directe invloed op zuivel, drank of schap.",
+   "samenvatting": "Picnic heeft Eva Faict aangesteld als general manager non-food. Zij deed eerder ervaring op bij Amazon.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "548ac8fe3c528e7a": {
+  "id": "548ac8fe3c528e7a",
+  "titel": "Plus Bilthoven start 'vleeszuil-pilot' van BBQuality",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203023/plus-bilthoven-start-vleeszuil-pilot-van-bbquality",
+  "gepubliceerd": "2026-12-11T09:11:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "548ac8fe3c528e7a",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Pilot met een vleesbestelzuil bij Plus; winkeltechniek zonder relevantie voor zuivel, drank of ijs.",
+   "samenvatting": "Klanten van Plus Bilthoven kunnen vlees van BBQuality bestellen via een interactieve bestelzuil. De pilot kan later breder worden uitgerold.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "6ec88918a3dfe038": {
+  "id": "6ec88918a3dfe038",
+  "titel": "AH in conflict met dc: schrappen zondagavonddienst raakt 200 mensen",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203035/ah-in-conflict-met-dc-schrappen-zondagavonddienst-raakt-200-mensen",
+  "gepubliceerd": "2026-12-10T13:40:48+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "6ec88918a3dfe038",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Interne bedrijfsvoering en personeelsnieuws van AH; beperkte relevantie voor het salesteam.",
+   "samenvatting": "AH wil per 1 januari 2027 de zondagavonddienst in het distributiecentrum Geldermalsen schrappen. Circa 200 medewerkers worden daardoor geraakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "d3d34c1511f30eda": {
+  "id": "d3d34c1511f30eda",
+  "titel": "AH en franchisers clashen over zwaar verlieslatend concept",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203020/ah-en-franchisers-clashen-over-zwaar-verlieslatend-concept",
+  "gepubliceerd": "2026-12-10T12:30:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "d3d34c1511f30eda",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Juridisch conflict over het Maaltijd Thuis-concept; bedrijfsnieuws zonder directe invloed op zuivel of schap.",
+   "samenvatting": "AH is in hoger beroep gegaan in de zaak over het concept Maaltijd Thuis met franchisers. AH stelt dat het niet kunnen exploiteren van het concept ruim €17 miljoen verlies heeft veroorzaakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "2ee0ad419ec220d3": {
+  "id": "2ee0ad419ec220d3",
+  "titel": "Ton van Veen volgt Marit van Egmond op in RvC Royal A-Ware",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203014/ton-van-veen-volgt-marit-van-egmond-op-in-rvc-royal-a-ware",
+  "gepubliceerd": "2026-12-10T10:36:27+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "jumbo"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "2ee0ad419ec220d3",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Benoeming van oud-Jumbo-ceo in de RvC van Royal A-ware; personeelsnieuws van een zuivelconcurrent.",
+   "samenvatting": "Ton van Veen, voormalig Jumbo-ceo, treedt toe tot de Raad van Commissarissen van Royal A-ware. Hij volgt Marit van Egmond op.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "3ec0fe3a25b5a39d": {
+  "id": "3ec0fe3a25b5a39d",
+  "titel": "Lidl blijft partner TeamNL tot en met 2030",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203012/lidl-blijft-partner-teamnl-tot-en-met-2030",
+  "gepubliceerd": "2026-12-10T10:27:55+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "3ec0fe3a25b5a39d",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Sponsorpartnership van Lidl; marketingnieuws zonder directe impact op het salesgesprek.",
+   "samenvatting": "Lidl verlengt het partnership met TeamNL tot en met 2030. Topschaatster Femke Kok blijft het gezicht van de samenwerking.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "f06c4dab2bd56f1e": {
+  "id": "f06c4dab2bd56f1e",
+  "titel": "Nederlandse suikertaks viseert alles van frisdrank tot hagelslag",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/nederlandse-suikertaks-viseert-alles-van-frisdrank-tot-hagelslag/",
+  "gepubliceerd": "2026-12-11T08:34:11+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "spraga": [
+    "frisdrank"
+   ],
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f06c4dab2bd56f1e",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Suikertaks op voorverpakte voeding en frisdrank raakt supermarktprijzen en productkeuze, dus relevant voor prijsgesprekken.",
+   "samenvatting": "Nederland wil vanaf 2030 een suikertaks invoeren op voedingsmiddelen met meer dan 13% suiker en op frisdranken. Goedkopere supermarktproducten zouden daardoor relatief sterk in prijs stijgen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "c912bd5382736ec7": {
+  "id": "c912bd5382736ec7",
+  "titel": "Tabak keert terug in Belgische supermarkten, maar niet bij Lidl en Albert Heijn",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/tabak-keert-terug-in-belgische-supermarkten-maar-niet-bij-lidl-en-albert-heijn/",
+  "gepubliceerd": "2026-12-11T08:28:45+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "albert heijn",
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c912bd5382736ec7",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Assortimentsbesluit van Belgische supermarkten rond tabak; geen directe link met zuivel, drank of ijs.",
+   "samenvatting": "Belgische supermarkten mogen weer tabaksproducten verkopen na een uitspraak van het Grondwettelijk Hof. Lidl en Albert Heijn kiezen er niet voor.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "988786b9488a2ecd": {
+  "id": "988786b9488a2ecd",
+  "titel": "Nieuwe stakingsdag tegen zondagsopening bij Lidl: 30 Waalse winkels dicht",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/nieuwe-stakingsdag-tegen-zondagsopening-bij-lidl-30-waalse-winkels-dicht/",
+  "gepubliceerd": "2026-12-10T11:00:17+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "fda97cf83a87c997",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Stakingen tegen zondagsopening bij Lidl kunnen winkelsluitingen veroorzaken; indirect relevant voor beschikbaarheid.",
+   "samenvatting": "Ook donderdag bleven een dertigtal Lidl-winkels in Wallonië en Brussel dicht door stakingen tegen de zondagsopening. In Vlaanderen was er geen impact.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "ef04e96429cd7661": {
+  "id": "ef04e96429cd7661",
+  "titel": "Picnic gaat voor non-food met ex-Amazon-topvrouw",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/picnic-gaat-voor-non-food-met-ex-amazon-topvrouw/",
+  "gepubliceerd": "2026-12-10T10:42:49+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "picnic"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b534dbaa77886f3c",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Algemeen retailnieuws over Picnic non-food; geen directe invloed op zuivel, drank of schap.",
+   "samenvatting": "Picnic wil met non-food flink groeien onder leiding van Eva Faict, voormalig countrymanager van Amazon in België en Nederland. Het gaat om producten als shampoo, speelgoed en kookgerei.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "47d318741af4c7b3": {
+  "id": "47d318741af4c7b3",
+  "titel": "Nederlandse marktwaakhond keurt nieuwe spelregels voor Bol goed",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/nederlandse-marktwaakhond-keurt-nieuwe-spelregels-voor-bol-goed/",
+  "gepubliceerd": "2026-12-10T09:09:53+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "7416bc042ee400ed",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Toezichtbesluit over webwinkel Bol; beperkte directe impact op het supermarktschap.",
+   "samenvatting": "De toezichthouder ACM sluit het onderzoek naar Bol af zonder overtredingen, maar Bol moet verkopers eerlijker behandelen en meer data delen. De toezeggingen zijn nu bindend.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "20a4ffb0973c906c": {
+  "id": "20a4ffb0973c906c",
+  "titel": "Onderzoek: Europese prijsverschillen net zo goed veroorzaakt door retailers als door fabrikanten",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/onderzoek-europese-prijsverschillen-net-zo-goed-veroorzaakt-door-retailers-als-door-fabrikanten/",
+  "gepubliceerd": "2026-12-09T16:05:48+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "be1261a78922e97e",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Prijsverschillen in Europa worden ook door retailers veroorzaakt; relevant voor prijsonderhandelingen.",
+   "samenvatting": "Een nieuwe studie stelt dat grote prijsverschillen voor identieke producten in Europa niet alleen door fabrikanten, maar evenzeer door retailerstrategieën komen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "f7a30886fe79def7": {
+  "id": "f7a30886fe79def7",
+  "titel": "Pit&Pit wil omzet verviervoudigen: “Supermarkten zitten gevangen in hun eigen systeem”",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/pitpit-wil-omzet-verviervoudigen-supermarkten-zitten-gevangen-in-hun-eigen-systeem/",
+  "gepubliceerd": "2026-12-09T11:27:40+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "45393dfe0495a505",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Groeiplannen van een onlinesupermarkt; geen directe invloed op zuivel, prijzen, promoties of het schap van A-merken.",
+   "samenvatting": "De CEO van Pit&Pit wil de onlineverkoop van voeding binnen vijf jaar drie tot vier keer zo groot maken en wil aantonen dat die rendabel kan zijn.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "03f1fd5d450449bb": {
+  "id": "03f1fd5d450449bb",
+  "titel": "Albert Heijn neemt de kaap van 90 winkels in België",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/albert-heijn-neemt-de-kaap-van-90-winkels-in-belgie/",
+  "gepubliceerd": "2026-12-09T10:35:52+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "6938751d6dab44db",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Opening van de 90e AH-winkel in België; bedrijfsnieuws zonder directe impact op zuivel of assortiment.",
+   "samenvatting": "Albert Heijn opent in Lommel zijn negentigste winkel in België. Raf Van den Heuvel, general manager van Albert Heijn België, noemt dit een mijlpaal.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "966bd6fe7b24c26a": {
+  "id": "966bd6fe7b24c26a",
+  "titel": "Stakingen tegen zondagsopening bij Lidl: dertigtal Waalse winkels dicht",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/stakingen-tegen-zondagsopening-bij-lidl-dertigtal-waalse-winkels-dicht/",
+  "gepubliceerd": "2026-12-09T09:24:46+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "fda97cf83a87c997",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Sociale onrust over zondagsopening bij Lidl in Wallonië; geen directe impact op zuivel, prijzen of het schap.",
+   "samenvatting": "Na stakingen bij Action en Lidl vallen woensdag acties bij een dertigtal Waalse Lidl-winkels, terwijl er in Vlaanderen niets gebeurt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "3272d91433dbbd99": {
+  "id": "3272d91433dbbd99",
+  "titel": "Hiiper klantenkringen: penetratie AH en Plus onder druk",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV2NoWHUxcnNwUnFIUzZ0dkNhS3RRYVVMOHQ3RW80SFM5ci1oLVZqMTBMNUdocWxtMEluSUdtQ3h3TEVvTl94bGpvWDJSeHFmOWhIdEo3RzEzeHoxM1lGUVdRSUNDcTh0RzNncmk0RHdROTBmbWNZNjY1dkNNYWVJUWJBT2dFWEpPUUtxbDk2OWhwTlNiQ2dKaVZTamhCa3A1WUphR0s0cGdRdDF3d0hwU0VxcURpa2gwODVidW9wbzc?oc=5",
+  "gepubliceerd": "2026-12-10T09:04:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "3272d91433dbbd99",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Consumentenonderzoek over klantpenetratie bij AH en Plus; mogelijk relevant voor retailstrategie, maar alleen de kop is beschikbaar.",
+   "samenvatting": "Volgens de kop staat de klantpenetratie van AH en Plus onder druk, op basis van Hiiper-klantenkringen. Verdere tekst ontbreekt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "f6fd18b62a518ae5": {
+  "id": "f6fd18b62a518ae5",
+  "titel": "Huismerken blijven achter in online groei",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjR2SFFDbGtubDJkYjlNRUxRRWRRUjRRbEx0STVUUFZtMU4yaXU5TnhHMEVjbUswS2dPY1AtTDRLV1NfdzQxNmlZTVd2TTF6eFMzLXQwUG4xLW8tOTd1WGJzVFdiTnhqSWc1djdaNmc0dnJaM050M0hwZkdQeWE4WnRLVURBNmRpcXgxOG56cmtQcFVxMXJ4M2pkTHVwTzJnMlJUeDBhQVFpYVdDX0lj?oc=5",
+  "gepubliceerd": "2026-12-10T18:45:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "huismerk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f6fd18b62a518ae5",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Huismerktrend in online verkoop kan relevant zijn voor A-merken, maar alleen de kop is beschikbaar.",
+   "samenvatting": "Volgens de kop groeien huismerken minder hard online dan andere producten. Verdere tekst ontbreekt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "250366917e0cdc2b": {
+  "id": "250366917e0cdc2b",
+  "titel": "Joyce Hoekstra (ex-Plus) nieuwe ceo Seepje",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEJfV3h6cy1LdVdYZmpnN3pLc0w3b28zMVIzVFY2YWgtSk9nWE05V0NkTXktWklLVms2bzluUnZpcFhPMUhzZ2R4T2xRb0ZvVnpkUE96WFRNdXVPSVFrelA3RzlYV1BFZVhXX3F3TE9xVnBtV2pseG9BLWxCSE9HeDdDNllzX1ZLbHdDQ0Q0R0J5a24tanZpNEt2d0JXNjduRk1TUXFqdw?oc=5",
+  "gepubliceerd": "2026-12-10T09:55:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "250366917e0cdc2b",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Benoeming bij Seepje, een niet-voedingsmerk; geen relevantie voor zuivel, drank of ijs.",
+   "samenvatting": "Joyce Hoekstra, voorheen bij Plus, wordt nieuwe ceo van Seepje. Verdere tekst ontbreekt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "e75ab9ca8e176643": {
+  "id": "e75ab9ca8e176643",
+  "titel": "De werkelijkheid van het schap",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2ZibkJvV2xzcWhoRWE0aExVTklQYVIyWFdDYTJsMzFBZjlubDhoZlRzVXBfRk9sb0Ewd3RXTHpCYjFUaU9ZUkZLMnA0UTBxMlZLZXBuVTFhdG5fOHJEYzFwWWhZamFIUGlDeEIxMkpiNGlYZ010M3NjSXVvWnBnLUN5RV9waHA2WE5PQzU4OXNsTWFFb09z?oc=5",
+  "gepubliceerd": "2026-12-10T15:40:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "schap"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "e75ab9ca8e176643",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Alleen de kop is beschikbaar, dus de relevantie voor het schap valt niet vast te stellen.",
+   "samenvatting": "Het artikel gaat volgens de kop over het schap in de supermarkt. Verdere tekst ontbreekt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "5103fa61a4d0ae9f": {
+  "id": "5103fa61a4d0ae9f",
+  "titel": "BBQuality introduceert digitale vleestoonbank bij PLUS Bilthoven",
+  "bron": "FoodClicks",
+  "via": "foodclicks",
+  "link": "https://www.foodclicks.nl/nieuws/bbquality-introduceert-digitale-vleestoonbank-bij-plus-bilthoven",
+  "gepubliceerd": "2026-12-10T12:12:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "548ac8fe3c528e7a",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Digitale vleestoonbank bij Plus; geen relevantie voor zuivel, drank of ijs.",
+   "samenvatting": "BBQuality introduceert een digitale vleestoonbank bij Plus Bilthoven. Het artikel bevat verder geen tekst.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "ebccfb1424164e96": {
+  "id": "ebccfb1424164e96",
+  "titel": "Algerije haalt 30.000 koeien uit VS voor zuivelproject van $3,5 miljard",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/algerije-haalt-30-000-koeien-uit-vs-voor-zuivelproject-van-3-5-miljard",
+  "gepubliceerd": "2026-12-10T23:00:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "ebccfb1424164e96",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Internationaal zuivelproject in Algerije, zonder directe link met de Nederlandse of Belgische supermarktmarkt.",
+   "samenvatting": "Algerije importeert 30.000 Holsteinkoeien uit de VS voor een grootschalig zuivelproject. Doel is minder afhankelijkheid van melkpoederimport.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "55bd813a888c55e1": {
+  "id": "55bd813a888c55e1",
+  "titel": "BO Akkerbouw-directeur André Hoogendijk naar ZuivelNL",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/bo-akkerbouw-directeur-andr-hoogendijk-naar-zuivelnl",
+  "gepubliceerd": "2026-12-10T15:03:20+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f6f2c296b351355f",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Personeelswissel bij de zuivelketenorganisatie zonder impact op merk, concurrenten of schap.",
+   "samenvatting": "BO Akkerbouw-directeur André Hoogendijk gaat naar ZuivelNL en volgt Hubert Andela op als directeur van de zuivelketenorganisatie.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "9256fbbd907825e2": {
+  "id": "9256fbbd907825e2",
+  "titel": "'Geopolitiek vraagt om keuzes'",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/39-geopolitiek-vraagt-om-keuzes-39",
+  "gepubliceerd": "2026-12-10T14:00:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "9256fbbd907825e2",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Beleidsdiscussie over strategische autonomie; indirect relevant voor zuivelexport, maar geen concreet merk- of schapnieuws.",
+   "samenvatting": "Het artikel gaat over strategische autonomie in de landbouw en de keuzes die de overheid daarin moet maken. Gevolgen worden genoemd voor de veehouderij en zuivelexport.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "023e960fd8a49d97": {
+  "id": "023e960fd8a49d97",
+  "titel": "ZuivelNL houdt contributie gelijk en investeert in vijf projecten",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/zuivelnl-houdt-contributie-gelijk-en-investeert-in-vijf-projecten",
+  "gepubliceerd": "2026-12-10T12:45:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "023e960fd8a49d97",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Sectorinterne financiën en projecten van ZuivelNL, zonder relevantie voor merk of schap.",
+   "samenvatting": "ZuivelNL houdt de contributie gelijk en investeert in vijf projecten voor waterkwaliteit, dierenwelzijn en innovatie in de melkveehouderij.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "e659928930486447": {
+  "id": "e659928930486447",
+  "titel": "Vloeibare zuivelmarkt nog ver af van eindejaarsdip",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917607/vloeibare-zuivelmarkt-nog-ver-af-van-eindejaarsdip",
+  "gepubliceerd": "2026-12-10T16:00:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "e659928930486447",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Prijsontwikkeling op de vloeibare zuivelmarkt kan indirect van invloed zijn op zuivelprijzen, maar het is geen schapnieuws.",
+   "samenvatting": "De markt voor vloeibare zuivel wordt iets kalmer richting de feestdagen en prijzen dalen licht. Het verloop wijkt dit jaar af van eerdere jaren.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "f6f2c296b351355f": {
+  "id": "f6f2c296b351355f",
+  "titel": "Hoogendijk verkast van BO Akkerbouw naar ZuivelNL",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917605/hoogendijk-verkast-van-bo-akkerbouw-naar-zuivelnl",
+  "gepubliceerd": "2026-12-10T15:15:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f6f2c296b351355f",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Personeelswissel bij de zuivelketenorganisatie zonder impact op merk, concurrenten of schap.",
+   "samenvatting": "André Hoogendijk wordt per 1 maart 2027 directeur van ZuivelNL en volgt Hubert Andela op. Hij komt van BO Akkerbouw.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
+ },
+ "6f94bab8e8007812": {
+  "id": "6f94bab8e8007812",
+  "titel": "A-ware trekt met Ton van Veen weer retail-expert aan",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917599/a-ware-trekt-met-ton-van-veen-weer-retail-expert-aan",
+  "gepubliceerd": "2026-12-10T10:20:00+00:00",
+  "eerst_gezien": "2026-12-11T09:53:50.558922+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "jumbo",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "2ee0ad419ec220d3",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Benoeming van oud-Jumbo-ceo in de RvC van Royal A-ware; personeelsnieuws van een zuivelconcurrent.",
+   "samenvatting": "Ton van Veen, die ruim twintig jaar in de top van Jumbo actief was, treedt toe tot de RvC van Royal A-ware. Marit van Egmond is teruggetreden omdat zij CEO van Royal A-ware werd.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-11T09:53:50+00:00"
+  }
  }
 }
