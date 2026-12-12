@@ -5053,5 +5053,276 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-11T09:53:50+00:00"
   }
+ },
+ "8944e2671db91b63": {
+  "id": "8944e2671db91b63",
+  "titel": "Niet te missen: AH en franchisers clashen en de piekende promodruk",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203086/weekoverzicht-foodretail-2026-week-50",
+  "gepubliceerd": "2026-12-12T06:17:00+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "promodruk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8944e2671db91b63",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Wekelijks nieuwsoverzicht van Distrifood; geen eigen nieuws, dus maximaal score 1.",
+   "samenvatting": "Distrifood-weekoverzicht met acht verhalen van de afgelopen week, waaronder het conflict tussen AH en franchisers en de oplopende promodruk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "940235f0a89fbb99": {
+  "id": "940235f0a89fbb99",
+  "titel": "🎧 Distrifood Podcast: De piekende promodruk",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203060/%f0%9f%8e%a7-distrifood-podcast-de-piekende-promodruk",
+  "gepubliceerd": "2026-12-11T12:23:59+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "promodruk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "940235f0a89fbb99",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Podcast over promodruk; een podcast valt onder de maximale score 1.",
+   "samenvatting": "Distrifood-podcast over de oplopende promodruk. Nieuwe producten maakten 2024 een topjaar, maar wel tegen hoge promokosten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "238c183652a43c0b": {
+  "id": "238c183652a43c0b",
+  "titel": "Diepvrieslevering Jumbo vertraagd door stroomstoring Raalte",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203073/diepvrieslevering-jumbo-vertraagd-door-stroomstoring-raalte",
+  "gepubliceerd": "2026-12-11T11:08:39+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "jumbo"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "238c183652a43c0b",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Kleine logistieke storing; mogelijk vertraging bij diepvriesproducten, maar geen structureel schapnieuws.",
+   "samenvatting": "Een grote stroomstoring in Raalte kan de levering van diepvriesproducten aan Jumbo vertragen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "f363f438c96903ea": {
+  "id": "f363f438c96903ea",
+  "titel": "[Interview] “Klanten waarderen onze prijsinspanningen” (Alexandros Boussis, Delhaize)",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/interview-klanten-waarderen-onze-prijsinspanningen-alexandros-boussis-delhaize/",
+  "gepubliceerd": "2026-12-12T07:30:58+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f363f438c96903ea",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Delhaize-CEO over prijsperceptie en prijsinspanningen, relevant voor prijsgesprekken en het Belgische supermarktlandschap.",
+   "samenvatting": "Delhaize-CEO Alexandros Boussis zegt dat de marktaandeelgroei niet alleen door de zondagsopening komt. Hij wil inzetten op prijsperceptie, differentiatie en logistieke capaciteit.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "8fd4b4e2dac9b94a": {
+  "id": "8fd4b4e2dac9b94a",
+  "titel": "Pinterest voorspelt comeback van het “echte leven” in 2027",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/pinterest-voorspelt-comeback-van-het-echte-leven-in-2027/",
+  "gepubliceerd": "2026-12-11T15:51:31+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8fd4b4e2dac9b94a",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Algemene consumententrend-prognose van Pinterest, zonder directe link met zuivel, prijzen of schap.",
+   "samenvatting": "Pinterest verwacht in 2027 meer behoefte aan fysieke beleving en sociale verbondenheid, en minder sturing door algoritmes. Dat biedt kansen voor retailers en merken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "c0cb80a3765c296f": {
+  "id": "c0cb80a3765c296f",
+  "titel": "Nog steeds stakingen tegen zondagsopening bij Lidl",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/nog-steeds-stakingen-tegen-zondagsopening-bij-lidl/",
+  "gepubliceerd": "2026-12-11T11:26:51+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c0cb80a3765c296f",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Arbeidsconflict bij Lidl over zondagsopening; personeelsnieuws, geen directe impact op zuivel of schap in NL/BE.",
+   "samenvatting": "Lidl-personeel in Brussel en Wallonië blijft staken tegen de zondagsopening, waardoor vrijdag ruim twintig filialen dicht blijven. In Vlaanderen is er geen impact.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "384ea25c24ab8e66": {
+  "id": "384ea25c24ab8e66",
+  "titel": "[Interview] “Aldi-getrouwheidsprogramma overtreft stoutste verwachtingen”",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/interview-aldi-getrouwheidsprogramma-overtreft-stoutste-verwachtingen/",
+  "gepubliceerd": "2026-12-11T10:58:31+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "aldi",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "384ea25c24ab8e66",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Marketingnieuws over het loyaliteitsprogramma van Aldi België; campagnenieuws, geen directe prijs- of schapimpact.",
+   "samenvatting": "Aldi's getrouwheidsprogramma in België heeft na één jaar twee miljoen gebruikers. Er start ook een digitale adventskalender.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "e6bce263f31fef13": {
+  "id": "e6bce263f31fef13",
+  "titel": "Nieuwe stakingsdag tegen zondagsopening bij Lidl: 30 Waalse winkels dicht",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/nieuwe-stakingsdag-tegen-zondagsopening-bij-lidl-30-waalse-winkels-dicht/",
+  "gepubliceerd": "2026-12-10T11:00:12+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "fda97cf83a87c997",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nieuwe stakingsdag bij Lidl tegen zondagsopening; personeelsnieuws, zonder directe impact op het zuivelschap.",
+   "samenvatting": "Lidl-stakingen tegen de zondagsopening gaan door: donderdag bleven een dertigtal winkels in Wallonië en Brussel dicht. In Vlaanderen is er geen impact.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "8820fe9278d76e62": {
+  "id": "8820fe9278d76e62",
+  "titel": "Picnic gaat voor non-food met ex-Amazon-topvrouw",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/picnic-gaat-voor-non-food-met-ex-amazon-topvrouw/",
+  "gepubliceerd": "2026-12-10T10:42:46+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "picnic"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8820fe9278d76e62",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Non-foodplannen van Picnic raken zuivel, skyr, kombucha of ijs niet direct.",
+   "samenvatting": "Online supermarkt Picnic wil non-food uitbreiden en heeft oud-Amazon-topvrouw Eva Faict aangetrokken om die activiteiten op te bouwen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
+ },
+ "48f113c6558dfb82": {
+  "id": "48f113c6558dfb82",
+  "titel": "'FrieslandCampina zit zó in mijn hart'",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/rss/algemeen/artikel/10917508/039-frieslandcampina-zit-z-in-mijn-hart-039",
+  "gepubliceerd": "2026-12-12T06:00:00+00:00",
+  "eerst_gezien": "2026-12-12T09:26:24.995445+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "48f113c6558dfb82",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Bestuurlijk interview met FrieslandCampina-voorzitter; concurrent, maar geen directe impact op skyr, schap of prijzen.",
+   "samenvatting": "FrieslandCampina-voorzitter Sybren Attema blikt terug op zijn vijf jaar bij de coöperatie, met herstel van rust en vertrouwen en zorg voor opvolging. Het bedrijf blijft in beweging.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-12T09:26:24+00:00"
+  }
  }
 }
