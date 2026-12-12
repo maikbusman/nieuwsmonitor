@@ -215,6 +215,8 @@ h1, h2, h3 { line-height: 1.25; margin: 0; }
 .veld { display: block; border: 0; padding: 0; margin: 12px 0 0; font-size: 14px; font-weight: 600; }
 .veld legend { padding: 0; margin-bottom: 4px; }
 .veld select { display: block; width: 100%; margin-top: 4px; border: 1px solid var(--rand); border-radius: 8px; padding: 8px 10px; font-weight: 400; }
+.merkkeuze { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.link-knop { background: none; border: 0; padding: 2px 0; color: var(--accent); font: inherit; font-size: 13px; cursor: pointer; text-decoration: underline; }
 .keuze { display: flex; align-items: center; gap: 8px; font-weight: 400; padding: 4px 0; cursor: pointer; }
 .teller { margin: 14px 0 0; background: var(--accent-licht); color: var(--accent); border-radius: 8px; padding: 8px 10px; font-weight: 600; font-size: 14px; }
 .hint { font-size: 13px; color: var(--tekst-zacht); margin: 8px 0 0; }

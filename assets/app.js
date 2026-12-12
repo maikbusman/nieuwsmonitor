@@ -507,8 +507,8 @@
     return `<div class="titelregel">
         <h1>${titel}</h1><span class="sub">${esc(sub)}</span>
         <div class="rechts">
-          <button class="knop" data-export='${esc(JSON.stringify({ periode: vorige, scope: "alle" }))}'>Briefing vorige ${soort === "week" ? "week" : "maand"}</button>
-          <button class="knop knop-primair" data-export='${esc(JSON.stringify({ periode: p, scope: "alle" }))}'>⤓ Download briefing</button>
+          <button class="knop" data-export='${esc(JSON.stringify({ periode: vorige, merken: "alle" }))}'>Briefing vorige ${soort === "week" ? "week" : "maand"}</button>
+          <button class="knop knop-primair" data-export='${esc(JSON.stringify({ periode: p, merken: "alle" }))}'>⤓ Download briefing</button>
         </div>
       </div>
       ${totaal}
@@ -556,7 +556,7 @@
   }
 
   // ---------------- Export (Word / PDF) ----------------
-  let exportStaat = { periode: null, scope: "merk" };
+  let exportStaat = { periode: null };
   function exportPeriodes() {
     const v = vandaag();
     const lijst = [
@@ -567,10 +567,11 @@
     if (huidig.soort === "dag" && !lijst.some(p => p.soort === "dag" && p.dag === huidig.dag)) lijst.splice(3, 0, huidig);
     return lijst;
   }
+  // Welke merken zijn aangevinkt in het exportvenster (in de vaste volgorde van de tabs).
+  const gekozenMerken = () => [...document.querySelectorAll('input[name="expMerk"]:checked')].map(i => i.value);
   function exportSelectie() {
-    const scope = document.querySelector('input[name="expScope"]:checked').value;
-    const tab = scope === "alle" ? "alle" : staat.tab;
-    return vanTab(tab).filter(v => inBereik(v, bereik(exportStaat.periode))).sort((a, b) => b.impact - a.impact);
+    const merken = gekozenMerken();
+    return VERHALEN.filter(v => v.tabs.some(t => merken.includes(t)) && inBereik(v, bereik(exportStaat.periode))).sort((a, b) => b.impact - a.impact);
   }
   function openExport(opties = {}) {
     exportStaat.periode = opties.periode || staat.periode;
@@ -579,21 +580,25 @@
     if (!periodes.some(p => JSON.stringify(p) === JSON.stringify(exportStaat.periode))) periodes.unshift(exportStaat.periode);
     sel.innerHTML = periodes.map((p, i) => `<option value="${i}" ${JSON.stringify(p) === JSON.stringify(exportStaat.periode) ? "selected" : ""}>${esc(periodeOmschrijving(p))}</option>`).join("");
     sel.onchange = () => { exportStaat.periode = periodes[Number(sel.value)]; werkTellerBij(); };
-    document.getElementById("expMerkLabel").textContent = `Alleen ${TAB[staat.tab].naam}`;
-    document.querySelector(`input[name="expScope"][value="${opties.scope || "merk"}"]`).checked = true;
+    const aan = opties.merken === "alle" ? TABS.map(t => t.id) : [staat.tab];
+    document.getElementById("expMerken").innerHTML = TABS.map(t =>
+      `<label class="keuze"><input type="checkbox" name="expMerk" value="${t.id}" ${aan.includes(t.id) ? "checked" : ""}> ${esc(t.naam)}</label>`).join("");
     document.getElementById("exportVenster").hidden = false;
     werkTellerBij();
     sel.focus();
   }
   function werkTellerBij() {
     const n = exportSelectie().length;
-    document.getElementById("expTeller").textContent = `${n} ${n === 1 ? "artikel" : "artikelen"} in deze briefing`;
-    document.getElementById("expDownload").disabled = n === 0;
+    document.getElementById("expTeller").textContent = !gekozenMerken().length ? "Vink minstens één merk aan."
+      : n ? `${n} ${n === 1 ? "artikel" : "artikelen"} in deze briefing` : "Geen relevante artikelen in deze periode. Het document meldt dat dan per merk.";
+    const alles = gekozenMerken().length === TABS.length;
+    document.getElementById("expAlleMerken").textContent = alles ? "Alles uitvinken" : "Alle merken aanvinken";
+    document.getElementById("expDownload").disabled = !gekozenMerken().length;
   }
   function sluitExport() { document.getElementById("exportVenster").hidden = true; }
 
-  function briefingModel(verhalen, scope) {
-    const tabsInScope = scope === "alle" ? TABS : [TAB[staat.tab]];
+  function briefingModel(verhalen, merken) {
+    const tabsInScope = TABS.filter(t => merken.includes(t.id));
     const secties = tabsInScope.map(t => ({
       id: t.id, naam: t.naam, sub: t.sub, logo: t.logo,
       items: verhalen.filter(v => v.tabs.includes(t.id)).map(v => {
@@ -605,10 +610,10 @@
           ook: v.anderen.length ? v.anderen.map(x => x.bron).join(", ") : "", link: veiligeLink(a.link) === "#" ? "" : a.link,
         };
       }),
-    })).filter(s => scope === "alle" || s.items.length);
-    const logos = (scope === "alle" ? TABS : [TAB[staat.tab]]).filter(t => t.logo).map(t => ({ src: t.logo }));
+    }));
+    const logos = tabsInScope.filter(t => t.logo).map(t => ({ src: t.logo }));
     return {
-      titel: "Nieuwsbriefing", merkNaam: scope === "alle" ? "Alle merken" : TAB[staat.tab].naam,
+      titel: "Nieuwsbriefing", merkNaam: tabsInScope.length === TABS.length ? "Alle merken" : tabsInScope.map(t => t.naam).join(" & "),
       periode: periodeOmschrijving(exportStaat.periode), gemaakt: datumTijd(new Date().toISOString()), aantal: verhalen.length,
       toelichting: "Bron: Nieuwsmonitor Ísey Skyr Nederland. Alleen artikelen die als duidelijk relevant (score 2) zijn beoordeeld, per merk gesorteerd op impact (1-10). Beoordeling door Claude; scores zijn een hulpmiddel, geen oordeel van de redactie.",
       logos, secties,
@@ -617,15 +622,15 @@
 
   async function download() {
     const verhalen = exportSelectie();
-    if (!verhalen.length) return;
+    if (!gekozenMerken().length) return;
     const knop = document.getElementById("expDownload");
-    const scope = document.querySelector('input[name="expScope"]:checked').value;
+    const merken = gekozenMerken();
     const formaat = document.querySelector('input[name="expFormaat"]:checked').value;
     const [s, e] = bereik(exportStaat.periode);
-    const naam = `briefing-${scope === "alle" ? "alle-merken" : staat.tab}-${s}${e !== s ? "-tm-" + e : ""}`;
+    const naam = `briefing-${merken.length === TABS.length ? "alle-merken" : merken.join("-")}-${s}${e !== s ? "-tm-" + e : ""}`;
     knop.disabled = true; knop.textContent = "Bezig…";
     try {
-      const model = briefingModel(verhalen, scope);
+      const model = briefingModel(verhalen, merken);
       const blob = formaat === "word" ? await window.Briefing.maakDocx(model) : await window.Briefing.maakPdf(model);
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
@@ -669,7 +674,7 @@
 
   // ---------------- Gebeurtenissen ----------------
   document.addEventListener("click", e => {
-    const el = e.target.closest("[data-tab],[data-vast],[data-losse],[data-dagstap],[data-uitklap],[data-kopieer],[data-export],#exportKnop,#criteriaKnop,[data-sluit],#expDownload,#menuKnop");
+    const el = e.target.closest("[data-tab],[data-vast],[data-losse],[data-dagstap],[data-uitklap],[data-kopieer],[data-export],#exportKnop,#criteriaKnop,[data-sluit],#expDownload,#expAlleMerken,#menuKnop");
     if (!el) { if (e.target.id === "exportVenster") sluitExport(); return; }
     if (el.id === "menuKnop") {
       const m = document.getElementById("menu"); const open = !m.classList.contains("open");
@@ -700,6 +705,13 @@
     if (el.id === "criteriaKnop") { staat.criteriaOpen = !staat.criteriaOpen; teken(); return; }
     if (el.hasAttribute("data-sluit")) { sluitExport(); return; }
     if (el.id === "expDownload") { download(); return; }
+    if (el.id === "expAlleMerken") {
+      const vakjes = [...document.querySelectorAll('input[name="expMerk"]')];
+      const allesAan = vakjes.every(i => i.checked);
+      vakjes.forEach(i => { i.checked = !allesAan; });
+      werkTellerBij();
+      return;
+    }
   });
 
   document.addEventListener("input", e => {
@@ -711,7 +723,7 @@
     else if (e.target.id === "kiesDatum" && e.target.value) {
       kiesLosseDatum(e.target.value > vandaag() ? vandaag() : e.target.value);
     }
-    else if (e.target.name === "expScope" || e.target.name === "expFormaat") werkTellerBij();
+    else if (e.target.name === "expMerk" || e.target.name === "expFormaat") werkTellerBij();
   });
   document.addEventListener("keydown", e => { if (e.key === "Escape") sluitExport(); });
   window.addEventListener("hashchange", () => { teken(); window.scrollTo(0, 0); });
