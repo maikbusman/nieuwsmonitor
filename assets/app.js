@@ -588,74 +588,58 @@
   function werkTellerBij() {
     const n = exportSelectie().length;
     document.getElementById("expTeller").textContent = `${n} ${n === 1 ? "artikel" : "artikelen"} in deze briefing`;
-    const pdf = document.querySelector('input[name="expFormaat"]:checked').value === "pdf";
-    document.getElementById("expHint").hidden = !pdf;
     document.getElementById("expDownload").disabled = n === 0;
   }
   function sluitExport() { document.getElementById("exportVenster").hidden = true; }
 
-  function briefingHTML(verhalen, scope) {
-    const p = exportStaat.periode;
+  function briefingModel(verhalen, scope) {
     const tabsInScope = scope === "alle" ? TABS : [TAB[staat.tab]];
-    const secties = tabsInScope.map(t => {
-      const lijst = verhalen.filter(v => v.tabs.includes(t.id));
-      if (!lijst.length) return scope === "alle" ? `<h2>${esc(t.naam)}</h2><p class="geen">Geen relevante artikelen in deze periode.</p>` : "";
-      return `<h2>${esc(t.naam)} (${lijst.length})</h2>` + lijst.map(v => {
-        const a = v.hoofd, o = a.beoordeling;
-        return `<div class="item">
-          <h3>${esc(a.titel)}</h3>
-          <p class="meta">${esc(a.bron)} · ${esc(publicatie(a))} · impact ${fmtScore(v.impact)} · ${toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement"}${a.gesponsord ? " · Gesponsord" : ""}</p>
-          ${o.samenvatting ? `<p>${esc(o.samenvatting)}</p>` : ""}
-          ${o.uitleg ? `<p class="waarom"><b>Waarom relevant:</b> ${esc(o.uitleg)}</p>` : ""}
-          ${v.anderen.length ? `<p class="meta">Ook gemeld door: ${esc(v.anderen.map(x => x.bron).join(", "))}</p>` : ""}
-          <p class="meta"><a href="${esc(veiligeLink(a.link))}">${esc(a.link)}</a></p>
-        </div>`;
-      }).join("");
-    }).join("");
-    const scopeNaam = scope === "alle" ? "Alle merken" : TAB[staat.tab].naam;
-    return `<!DOCTYPE html><html lang="nl" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">
-      <head><meta charset="utf-8"><title>Nieuwsbriefing ${esc(scopeNaam)}</title>
-      <style>
-        body{font-family:Inter,Calibri,Arial,sans-serif;color:#111827;font-size:11pt;line-height:1.45;margin:24px}
-        h1{font-size:20pt;margin:0 0 4px} h2{font-size:14pt;color:#2563eb;border-bottom:1px solid #e5e7eb;padding-bottom:4px;margin:20px 0 8px}
-        h3{font-size:12pt;margin:0 0 2px} .item{margin:0 0 14px;page-break-inside:avoid} p{margin:3px 0}
-        .meta{color:#6b7280;font-size:9.5pt} .waarom{font-size:10pt} .kop{color:#6b7280;margin:0 0 12px} .geen{color:#6b7280}
-        a{color:#2563eb;word-break:break-all}
-      </style></head>
-      <body>
-        <h1>Nieuwsbriefing — ${esc(scopeNaam)}</h1>
-        <p class="kop">Periode: ${esc(periodeOmschrijving(p))} · ${verhalen.length} ${verhalen.length === 1 ? "artikel" : "artikelen"} · gemaakt op ${esc(datumTijd(new Date().toISOString()))}<br>
-        Bron: Nieuwsmonitor Ísey Skyr Nederland. Alleen artikelen die als duidelijk relevant (score 2) zijn beoordeeld, gesorteerd op impact.</p>
-        ${secties}
-      </body></html>`;
+    const secties = tabsInScope.map(t => ({
+      id: t.id, naam: t.naam, sub: t.sub, logo: t.logo,
+      items: verhalen.filter(v => v.tabs.includes(t.id)).map(v => {
+        const a = v.hoofd, o = a.beoordeling || {};
+        return {
+          titel: a.titel, bron: a.bron, datum: publicatie(a), impact: fmtScore(v.impact),
+          toegang: toegang(a) === "gratis" ? "Gratis te lezen" : "Abonnement", gesponsord: !!a.gesponsord,
+          samenvatting: o.samenvatting || "", uitleg: o.uitleg || "",
+          ook: v.anderen.length ? v.anderen.map(x => x.bron).join(", ") : "", link: veiligeLink(a.link) === "#" ? "" : a.link,
+        };
+      }),
+    })).filter(s => scope === "alle" || s.items.length);
+    const logos = (scope === "alle" ? TABS : [TAB[staat.tab]]).filter(t => t.logo).map(t => ({ src: t.logo }));
+    return {
+      titel: "Nieuwsbriefing", merkNaam: scope === "alle" ? "Alle merken" : TAB[staat.tab].naam,
+      periode: periodeOmschrijving(exportStaat.periode), gemaakt: datumTijd(new Date().toISOString()), aantal: verhalen.length,
+      toelichting: "Bron: Nieuwsmonitor Ísey Skyr Nederland. Alleen artikelen die als duidelijk relevant (score 2) zijn beoordeeld, per merk gesorteerd op impact (1-10). Beoordeling door Claude; scores zijn een hulpmiddel, geen oordeel van de redactie.",
+      logos, secties,
+    };
   }
 
-  function download() {
+  async function download() {
     const verhalen = exportSelectie();
     if (!verhalen.length) return;
+    const knop = document.getElementById("expDownload");
     const scope = document.querySelector('input[name="expScope"]:checked').value;
     const formaat = document.querySelector('input[name="expFormaat"]:checked').value;
-    const html = briefingHTML(verhalen, scope);
     const [s, e] = bereik(exportStaat.periode);
     const naam = `briefing-${scope === "alle" ? "alle-merken" : staat.tab}-${s}${e !== s ? "-tm-" + e : ""}`;
-    if (formaat === "word") {
-      const blob = new Blob(["﻿", html], { type: "application/msword" });
+    knop.disabled = true; knop.textContent = "Bezig…";
+    try {
+      const model = briefingModel(verhalen, scope);
+      const blob = formaat === "word" ? await window.Briefing.maakDocx(model) : await window.Briefing.maakPdf(model);
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url; a.download = naam + ".doc";
+      a.href = url; a.download = naam + (formaat === "word" ? ".docx" : ".pdf");
       document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 2000);
-      toast("Word-bestand gedownload");
-    } else {
-      const frame = document.createElement("iframe");
-      frame.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0";
-      document.body.appendChild(frame);
-      frame.contentDocument.open();
-      frame.contentDocument.write(html.replace("<title>", `<title>${naam} `));
-      frame.contentDocument.close();
-      setTimeout(() => { frame.contentWindow.focus(); frame.contentWindow.print(); setTimeout(() => frame.remove(), 60000); }, 300);
+      setTimeout(() => URL.revokeObjectURL(url), 5000);
+      toast(formaat === "word" ? "Word-bestand gedownload" : "PDF gedownload");
+      sluitExport();
+    } catch (fout) {
+      console.error(fout);
+      toast("Maken van de briefing is mislukt: " + (fout && fout.message ? fout.message : fout));
+    } finally {
+      knop.disabled = false; knop.textContent = "Downloaden";
     }
-    sluitExport();
   }
 
   // ---------------- Router en tekenen ----------------

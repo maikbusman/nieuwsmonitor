@@ -58,11 +58,11 @@
       </fieldset>
       <fieldset class="veld">
         <legend>Formaat</legend>
-        <label class="keuze"><input type="radio" name="expFormaat" value="word" checked> Word (.doc)</label>
+        <label class="keuze"><input type="radio" name="expFormaat" value="word" checked> Word (.docx)</label>
         <label class="keuze"><input type="radio" name="expFormaat" value="pdf"> PDF</label>
       </fieldset>
       <p class="teller" id="expTeller"></p>
-      <p class="hint" id="expHint" hidden>Je browser opent het afdrukvenster. Kies daar <strong>Opslaan als PDF</strong>.</p>
+      <p class="hint" id="expHint">Het bestand wordt direct gedownload, met logo's en klikbare links.</p>
       <div class="venster-voet">
         <button class="knop knop-licht" data-sluit>Annuleren</button>
         <button class="knop knop-primair" id="expDownload">Downloaden</button>
@@ -72,6 +72,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+  <script src="assets/briefing.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>
