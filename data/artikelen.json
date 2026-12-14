@@ -5324,5 +5324,278 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-12T09:26:24+00:00"
   }
+ },
+ "76c1fc66f15e086f": {
+  "id": "76c1fc66f15e086f",
+  "titel": "Suikertaks: Zeven cruciale effecten op de supermarkt",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203083/suikertaks-zeven-cruciale-effecten-op-de-supermarkt",
+  "gepubliceerd": "2026-12-14T08:49:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f06c4dab2bd56f1e",
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Analyse van de gevolgen van de suikertaks voor de winkelvloer, prijzen en assortiment.",
+   "samenvatting": "Distrifood bespreekt zeven effecten van de kabinetsplannen voor een suikerbelasting op de supermarkt. Het kabinet lijkt een politieke meerderheid te kunnen krijgen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "abff4e228e9e4fbe": {
+  "id": "abff4e228e9e4fbe",
+  "titel": "Voormalig Jumbo-topman Peter Isaac wordt algemeen directeur bij Shelf Service",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/voormalig-jumbo-topman-peter-isaac-wordt-algemeen-directeur-bij-shelf-service/",
+  "gepubliceerd": "2026-12-14T10:11:42+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "jumbo"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "abff4e228e9e4fbe",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Personeelsbericht over een retail-dienstverlener; geen directe impact op zuivel, drank of schap.",
+   "samenvatting": "Peter Isaac, voormalig topman van Jumbo België, is sinds 10 december algemeen directeur bij Shelf Service. Hij wil de groei versnellen en de organisatie professionaliseren.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "6f2319f5afaec65e": {
+  "id": "6f2319f5afaec65e",
+  "titel": "Diensten, omnichannel en retailmedia zijn winstmotoren voor MediaMarkt-eigenaar Ceconomy",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/elektro/diensten-omnichannel-en-retailmedia-zijn-winstmotoren-voor-mediamarkt-eigenaar-ceconomy/",
+  "gepubliceerd": "2026-12-14T09:29:37+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "6f2319f5afaec65e",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Financieel nieuws over een elektroretailer; geen relevantie voor zuivel, drank of het supermarktschap.",
+   "samenvatting": "Ceconomy, de eigenaar van MediaMarkt, boekte voor het vijftiende kwartaal op rij hogere winst. Het bedrijf richt zich op diensten, omnichannel en retailmedia.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "470d50512c162adb": {
+  "id": "470d50512c162adb",
+  "titel": "Nederlandse suikertaks viseert alles van frisdrank tot hagelslag",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/nederlandse-suikertaks-viseert-alles-van-frisdrank-tot-hagelslag/",
+  "gepubliceerd": "2026-12-11T08:34:08+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "spraga": [
+    "frisdrank"
+   ],
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f06c4dab2bd56f1e",
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Suikertaks op voorverpakte voeding raakt goedkopere supermarktproducten en dus prijzen en assortiment.",
+   "samenvatting": "Het kabinet wil vanaf 2030 een suikertaks op voorverpakte producten met meer dan 13% suiker, ook op frisdrank. Goedkopere supermarktproducten worden daardoor relatief duurder.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "c6f9839042470a3a": {
+  "id": "c6f9839042470a3a",
+  "titel": "Tabak keert terug in Belgische supermarkten, maar niet bij Lidl en Albert Heijn",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/tabak-keert-terug-in-belgische-supermarkten-maar-niet-bij-lidl-en-albert-heijn/",
+  "gepubliceerd": "2026-12-11T08:28:40+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "albert heijn",
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c912bd5382736ec7",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Assortimentsnieuws over tabaksverkoop in Belgische supermarkten; weinig relevant voor de categorieën van het salesteam.",
+   "samenvatting": "Belgische supermarkten mogen weer tabak verkopen nadat het Grondwettelijk Hof het verbod voor winkels boven 400 m² vernietigde. Niet alle ketens doen dat.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "bff1185680d5311e": {
+  "id": "bff1185680d5311e",
+  "titel": "Magnum mogelijk alweer van de beurs?",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUJ3RkRSYzU0MFlQU25iTWs3azVhOWVJMnVNYWJIUFA2dDE4YmZzV011OVNwVzdSNGJlUC1xS1VEVGFlSnBGbG9nZTJEMzd0RFI1LWFOMEFMbnFSTUNRQktKd3BWLWRHNGU0eEptX0pmdmJ5d3A0Q3k4ajZ0d0xqXzloQzM5aG1BWnl5RFlxMGs?oc=5",
+  "gepubliceerd": "2026-12-14T07:15:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "lohilo": [
+    "magnum"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "bff1185680d5311e",
+   "score": 2,
+   "impact": 3.0,
+   "tabs": [
+    "lohilo"
+   ],
+   "uitleg": "Nieuws over Magnum, een directe concurrent in ijs, al is het vooral financieel van aard.",
+   "samenvatting": "Het artikel vraagt zich af of Magnum mogelijk opnieuw van de beurs gaat. De aangeleverde tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "a8f0d573796cf0ae": {
+  "id": "a8f0d573796cf0ae",
+  "titel": "Stec Groep: 400 supermarkten sluiten binnen vijf jaar",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON25NeXpxVERZZ2QxVWxXQTlKd2VfM3c4YmdsVWRIeVJ5aFRjX1Z4TUc5aVl0cFNRdVlPaURuejRpRE5nVkJEVGtLYmFqXzJUNDlkeHd6NWlpX21Rdk4xcnNKMzBxdzB4WHNndGNaVk11RnlqOG1HaDV2cHpxaUlfM19HaE4tYlNzVGp3RkVZWmJIM3B4MndjSHJpTUc1N3ItSEN2dk5pT2xaSnRBSURRS2pKbXhZNzdZVjRBSVhn?oc=5",
+  "gepubliceerd": "2026-12-13T11:56:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "a8f0d573796cf0ae",
+   "score": 1,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Mogelijk ingrijpende verandering in het supermarktlandschap, zonder directe link met zuivel- of drankassortiment.",
+   "samenvatting": "De titel meldt dat Stec Groep verwacht dat 400 supermarkten binnen vijf jaar sluiten. De aangeleverde tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "ee7cc4a44c5c1c38": {
+  "id": "ee7cc4a44c5c1c38",
+  "titel": "‘Sybren Attema, tevreden vergaderboer bij FrieslandCampina’",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/sybren-attema-tevreden-vergaderboer-bij-frieslandcampina",
+  "gepubliceerd": "2026-12-14T09:00:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "ee7cc4a44c5c1c38",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Bestuurlijke ontwikkelingen bij FrieslandCampina, een concurrent; geen directe invloed op skyr of het schap.",
+   "samenvatting": "Het artikel gaat over Sybren Attema, die na eerdere onrust het vertrouwen en de rust in het bestuur van FrieslandCampina moet herstellen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "3f394d81acd9f71e": {
+  "id": "3f394d81acd9f71e",
+  "titel": "Marktsignalen dringen beperkt door in melkprijs",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917610/marktsignalen-dringen-beperkt-door-in-melkprijs",
+  "gepubliceerd": "2026-12-14T08:00:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "3f394d81acd9f71e",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Achtergrond over melkprijzen en melkproductie; indirecte invloed op zuivelkosten en prijzen.",
+   "samenvatting": "Ondanks een lagere gemiddelde melkprijs doen zuivelbedrijven hun best hoge uitbetalingen te geven. Melkveehouders richten zich op hoge gehaltes, maar of dat goed op elkaar aansluit, is de vraag.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
+ },
+ "b48cda9445803d89": {
+  "id": "b48cda9445803d89",
+  "titel": "De eiwitshift is dood, leve de eiwitschok",
+  "bron": "Doorbraak.be",
+  "via": "google-isey-nl",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vVWNnMnNuTnZmMWJOZVhXelZabVhQUnJFX1R6enl2bFlxNTItUldFY1ZTVy1tS05Od1k3MGVweGZtcS1SRE9YSllfaWxJN3JBNEduM3F6NlpBeWZlTVpWanhRd3Q4VFJfNWZEd0ZkUQ?oc=5",
+  "gepubliceerd": "2026-11-26T08:00:00+00:00",
+  "eerst_gezien": "2026-12-14T10:26:47.945273+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "isey": [
+    "merkzoekopdracht"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b48cda9445803d89",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Trendartikel over eiwitconsumptie, relevant voor het high-protein zuivelgesprek, al is alleen de titel beschikbaar.",
+   "samenvatting": "De titel stelt dat de eiwitshift voorbij is en dat er een eiwitschok aankomt. Verdere inhoud ontbreekt in de aangeleverde tekst.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-14T10:26:47+00:00"
+  }
  }
 }
