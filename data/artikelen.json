@@ -5597,5 +5597,464 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-14T10:26:47+00:00"
   }
+ },
+ "6c370872b2283288": {
+  "id": "6c370872b2283288",
+  "titel": "Supermarkt-cao is rond, bonden verdeeld over resultaat",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203175/supermarkt-cao-is-rond-bonden-verdeeld-over-resultaat",
+  "gepubliceerd": "2026-12-15T08:30:00+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "ec0f5581cfece925",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Arbeidsvoorwaarden in de supermarktsector; personeelsnieuws, maximaal score 1.",
+   "samenvatting": "De supermarktsector heeft een nieuwe cao, maar FNV wijst die af terwijl CNV instemt. Het resultaat wordt dus verschillend beoordeeld door de bonden.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "c2f686c911467170": {
+  "id": "c2f686c911467170",
+  "titel": "EU legt Iraanse cybereenheid sancties op om koelingenhack",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203184/eu-legt-iraanse-cybereenheid-sancties-op-om-koelingenhack",
+  "gepubliceerd": "2026-12-15T09:45:20+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c2f686c911467170",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Cyberaanval op koelingen in Franse supermarkten; winkeltechniek en IT, alleen twijfelachtig relevant.",
+   "samenvatting": "De EU legt sancties op aan een Iraanse hackerseenheid. Die zou koelsystemen van honderden Franse supermarkten hebben verstoord.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "c6be08e3bc25925f": {
+  "id": "c6be08e3bc25925f",
+  "titel": "Cadeaukaarten hele week nog niet verkocht of ingewisseld na hack",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203124/cadeaukaarten-hele-week-nog-niet-verkocht-of-ingewisseld-na-hack",
+  "gepubliceerd": "2026-12-14T14:04:25+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn",
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1d535f83eda11053",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Cadeaukaartenstoring na hack bij grote supermarkten; IT-nieuws, maximaal score 1.",
+   "samenvatting": "Intersolve meldt dat cadeaukaarten van onder meer Albert Heijn, Hema en Plus ook deze week nog niet te koop of in te wisselen zijn.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "25ff7a6be6c8eb7c": {
+  "id": "25ff7a6be6c8eb7c",
+  "titel": "Picnic verhoogt prijs voor plastic tasjes",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203093/picnic-verhoogt-prijs-voor-plastic-tasjes",
+  "gepubliceerd": "2026-12-14T12:56:00+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "picnic"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "25ff7a6be6c8eb7c",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Prijsverhoging voor plastic tasjes bij Picnic; kleine prijsaanpassing zonder effect op zuivelverkoop.",
+   "samenvatting": "Picnic verhoogt de prijs van plastic tasjes van €0,39 naar €0,95. Klanten krijgen €0,50 terug als ze de tas bij een volgende bestelling retourneren.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "46f24b315014cd2a": {
+  "id": "46f24b315014cd2a",
+  "titel": "Woolworths doelwit van hack: lege schappen en miljoenenverlies",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203099/woolworths-kampt-met-lege-schappen-en-miljoenenverlies-na-cyberaanval",
+  "gepubliceerd": "2026-12-14T11:51:53+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "schap",
+    "boodschappen"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "46f24b315014cd2a",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Cyberaanval bij een Australische retailer; buiten NL/BE en niet relevant voor het salesteam.",
+   "samenvatting": "Woolworths in Australië verliest na een cyberaanval veel omzet, en schappen blijven leeg. Online bestellen is ook niet mogelijk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "1d5f031d080bf812": {
+  "id": "1d5f031d080bf812",
+  "titel": "Datalek bij marketingbedrijf treft Marie-Stella-Maris, Barnes & Noble en meer retailers",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/datalek-bij-marketingbedrijf-treft-marie-stella-maris-barnes-noble-en-meer-retailers/",
+  "gepubliceerd": "2026-12-15T09:54:07+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1d5f031d080bf812",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Cyberincident bij een marketingleverancier van retailers; IT-nieuws, maximaal score 1.",
+   "samenvatting": "Een datalek bij marketingplatform Yotpo heeft klantgegevens van meerdere Europese en Amerikaanse retailers buitgemaakt. Ook enkele bekende winkelketens worden genoemd.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "39bf42e76fd8777b": {
+  "id": "39bf42e76fd8777b",
+  "titel": "Carrefour zet punt achter test met “anti-inflatieformule” Atacadão in Frankrijk",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/carrefour-zet-punt-achter-test-met-anti-inflatieformule-atacadao-in-frankrijk/",
+  "gepubliceerd": "2026-12-15T08:45:24+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "carrefour"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "39bf42e76fd8777b",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Franse cash-and-carryformule; geen directe relevantie voor NL/BE-supermarkten.",
+   "samenvatting": "Carrefour stopt met de enige Franse vestiging van de Braziliaanse cash-and-carryformule Atacadão. De reden zijn tegenvallende resultaten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "25609170d3e65a0d": {
+  "id": "25609170d3e65a0d",
+  "titel": "Cadeaukaarten van Nederlandse retailers nog steeds niet beschikbaar na cyberaanval",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/cadeaukaarten-nog-steeds-niet-beschikbaar-na-cyberaanval/",
+  "gepubliceerd": "2026-12-14T14:48:34+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "albert heijn",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1d535f83eda11053",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Cyberincident met cadeaukaarten van grote NL-retailers; IT-nieuws, maximaal score 1.",
+   "samenvatting": "Cadeaukaarten van Nederlandse retailers zijn na een cyberaanval nog steeds niet in te wisselen. Het probleem blijft ook in de kerstperiode bestaan.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "9082b27d52f6bed9": {
+  "id": "9082b27d52f6bed9",
+  "titel": "Carrefour opent eerste winkels in Ethiopië",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/carrefour-opent-eerste-winkels-in-ethiopie/",
+  "gepubliceerd": "2026-12-14T10:37:29+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "carrefour",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "9082b27d52f6bed9",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Carrefour-expansie in Ethiopië; buiten NL/BE en zonder relevantie voor het salesteam.",
+   "samenvatting": "Carrefour opent drie supermarkten in Addis Abeba met een lokale franchisepartner. Op termijn wil de retailer dertig winkels in Ethiopië.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "5574662bad74972c": {
+  "id": "5574662bad74972c",
+  "titel": "Diensten, omnichannel en retailmedia zijn winstmotoren voor MediaMarkt-eigenaar Ceconomy",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/elektro/diensten-omnichannel-en-retailmedia-zijn-winstmotoren-voor-mediamarkt-eigenaar-ceconomy/",
+  "gepubliceerd": "2026-12-14T09:29:34+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "5574662bad74972c",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Financiële resultaten van MediaMarkt-eigenaar; elektronica zonder zuivel- of drankrelevantie.",
+   "samenvatting": "Ceconomy, eigenaar van MediaMarkt, boekt voor het vijftiende kwartaal op rij hogere winst. Diensten en retailmedia dragen daaraan bij.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "47285ecac03bd788": {
+  "id": "47285ecac03bd788",
+  "titel": "[Interview] “Klanten waarderen onze prijsinspanningen” (Alexandros Boussis, Delhaize)",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/interview-klanten-waarderen-onze-prijsinspanningen-alexandros-boussis-delhaize/",
+  "gepubliceerd": "2026-12-12T06:00:00+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f363f438c96903ea",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "CEO-interview over prijsperceptie en marktaandeel bij een grote Belgische supermarkt; direct relevant voor prijsstrategie.",
+   "samenvatting": "Delhaize-CEO Alexandros Boussis stelt dat de marktaandeelwinst niet alleen door zondagsopening komt. Hij wil inzetten op prijsperceptie, differentiatie en logistiek.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "51641884ab4e37be": {
+  "id": "51641884ab4e37be",
+  "titel": "Pinterest voorspelt comeback van het “echte leven” in 2027",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/pinterest-voorspelt-comeback-van-het-echte-leven-in-2027/",
+  "gepubliceerd": "2026-12-11T15:51:27+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "8fd4b4e2dac9b94a",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Consumententrendprognose van Pinterest; algemene trend zonder directe impact op zuivel of schap.",
+   "samenvatting": "Pinterest verwacht in 2027 een terugkeer van fysieke beleving en sociale verbondenheid. Consumenten zouden minder willen opgaan in algoritmes.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "c20a87e07fa1771b": {
+  "id": "c20a87e07fa1771b",
+  "titel": "Nog steeds stakingen tegen zondagsopening bij Lidl",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/nog-steeds-stakingen-tegen-zondagsopening-bij-lidl/",
+  "gepubliceerd": "2026-12-11T11:26:49+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c0cb80a3765c296f",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Stakingen tegen zondagsopening bij Lidl in België; vooral arbeidsnieuws met beperkte impact op het schap.",
+   "samenvatting": "Ook vrijdag blijven ruim twintig Lidl-filialen in Brussel en Wallonië dicht uit protest tegen zondagsopening. Vlaanderen is niet geraakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "37f405c919428a73": {
+  "id": "37f405c919428a73",
+  "titel": "[Interview] “Aldi-getrouwheidsprogramma overtreft stoutste verwachtingen”",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/interview-aldi-getrouwheidsprogramma-overtreft-stoutste-verwachtingen/",
+  "gepubliceerd": "2026-12-11T10:58:28+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "aldi",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "384ea25c24ab8e66",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Aldi's loyaliteitsprogramma in België; retailtrend met mogelijke gevolgen voor promoties, maar twijfelachtig.",
+   "samenvatting": "Het getrouwheidsprogramma van Aldi België heeft na één jaar twee miljoen gebruikers. Aldi lanceerde ook een digitale adventskalender.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "ec0f5581cfece925": {
+  "id": "ec0f5581cfece925",
+  "titel": "FNV-leden wijzen nieuwe supermarkt-cao af; CNV stemt wel in",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnBkakRTdloyUE5TVzNZX0gxYTJVQ0UzTFlkSmYwZUx4TWdMRjJwbUp5dFJZalNtdEp0dWFoYzB5aEpIU3h1ZDZQbE0yczc2aEJNRUt5ampEY0c5V2hmbHczaHFUVVZtblI1c2lEUU1jNDFpbWFicGw1cHRoZ29tUF9UaVlZTmxERTc1SEFGZ0FHVVBXSUxKNjJyWHJmRGFaM1BLbjdCTzRMSWdnMUE?oc=5",
+  "gepubliceerd": "2026-12-15T09:22:00+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "ec0f5581cfece925",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Arbeidsvoorwaarden in de supermarktsector; personeelsnieuws, maximaal score 1.",
+   "samenvatting": "FNV-leden verwerpen de nieuwe supermarkt-cao, terwijl CNV-leden wel instemmen. De cao is daarmee onderwerp van verdeeldheid tussen de bonden.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "93558aeba0791a18": {
+  "id": "93558aeba0791a18",
+  "titel": "Forse winststijging bij FrieslandCampina-partner Ultrajaya",
+  "bron": "Boerderij",
+  "via": "boerderij",
+  "link": "https://www.boerderij.nl/forse-winststijging-bij-frieslandcampina-partner-ultrajaya",
+  "gepubliceerd": "2026-12-14T13:08:34+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel",
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "93558aeba0791a18",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Indonesisch zuivelbedrijf en FrieslandCampina-partner; weinig directe relevantie voor het NL/BE-schap.",
+   "samenvatting": "Ultrajaya boekt een sterk hogere winst dankzij de samenwerking met FrieslandCampina. De groei komt vooral uit een toenemende zuivelvraag in Indonesië.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
+ },
+ "bbc81d9448ad1faa": {
+  "id": "bbc81d9448ad1faa",
+  "titel": "Den Besten stroopt mouwen op bij FrieslandCampina",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917628/den-besten-stroopt-mouwen-op-bij-frieslandcampina",
+  "gepubliceerd": "2026-12-15T07:00:00+00:00",
+  "eerst_gezien": "2026-12-15T10:02:31.376669+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel",
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "bbc81d9448ad1faa",
+   "score": 2,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Nieuwe voorzitter van FrieslandCampina, een directe concurrent in zuivel; vooral bestuurlijk nieuws met beperkte directe verkoopimpact.",
+   "samenvatting": "Nils den Besten neemt het voorzitterschap van FrieslandCampina over van Sybren Attema. De coöperatie staat er financieel weer beter voor, maar de melkveehouderij kampt met grote uitdagingen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-15T10:02:31+00:00"
+  }
  }
 }
