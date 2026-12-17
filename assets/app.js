@@ -597,6 +597,31 @@
   }
   function sluitExport() { document.getElementById("exportVenster").hidden = true; }
 
+  // Samenvatting bovenaan de briefing. Gebruikt alleen tekst uit de artikelen die in de briefing staan:
+  // de top 3 op impact (titel + bron) en de eerste zin van hun eigen "Waarom relevant"-uitleg.
+  // 0 artikelen: korte melding. 1 artikel: geen blok (het artikel staat er direct onder).
+  function eersteZin(tekst) {
+    const t = String(tekst || "").replace(/\s+/g, " ").trim();
+    if (!t) return "";
+    const m = t.match(/^.+?[.!?](?=\s+["'‘“(]?[A-ZÀ-Ý]|$)/);
+    const zin = (m ? m[0] : t).trim();
+    return /[.!?]$/.test(zin) ? zin : zin + ".";
+  }
+  function maakSamenvatting(verhalen) {
+    if (verhalen.length === 0) return { leeg: true };
+    if (verhalen.length === 1) return null;
+    const top = verhalen.slice(0, 3);          // verhalen zijn al gesorteerd op impact, hoogste eerst
+    const zinnen = [];
+    for (const v of top) {
+      const z = eersteZin((v.hoofd.beoordeling || {}).uitleg);
+      if (z && !zinnen.includes(z)) zinnen.push(z);
+    }
+    return {
+      top: top.map(v => ({ titel: v.hoofd.titel, bron: v.hoofd.bron, impact: fmtScore(v.impact) })),
+      zinnen: zinnen.slice(0, 3),
+    };
+  }
+
   function briefingModel(verhalen, merken) {
     const tabsInScope = TABS.filter(t => merken.includes(t.id));
     const secties = tabsInScope.map(t => ({
@@ -613,6 +638,7 @@
     }));
     const logos = tabsInScope.filter(t => t.logo).map(t => ({ src: t.logo }));
     return {
+      samenvatting: maakSamenvatting(verhalen),
       titel: "Nieuwsbriefing", merkNaam: tabsInScope.length === TABS.length ? "Alle merken" : tabsInScope.map(t => t.naam).join(" & "),
       periode: periodeOmschrijving(exportStaat.periode), gemaakt: datumTijd(new Date().toISOString()), aantal: verhalen.length,
       toelichting: "Bron: Nieuwsmonitor Ísey Skyr Nederland. Alleen artikelen die als duidelijk relevant (score 2) zijn beoordeeld, per merk gesorteerd op impact (1-10). Beoordeling door Claude; scores zijn een hulpmiddel, geen oordeel van de redactie.",

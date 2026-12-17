@@ -97,6 +97,26 @@
       const rijen = m.secties.map(s => `<w:tr><w:tc><w:tcPr><w:tcW w:w="5200" w:type="dxa"/></w:tcPr>${alinea(run(s.naam, { vet: true, kleur: KLEUR[s.id] || DONKER }), { na: 0 })}</w:tc><w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr>${alinea(run(`${s.items.length} ${s.items.length === 1 ? "artikel" : "artikelen"}`), { na: 0 })}</w:tc></w:tr>`).join("");
       delen.push(`<w:tbl><w:tblPr><w:tblW w:w="7400" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="4" w:color="E5E7EB"/><w:bottom w:val="single" w:sz="4" w:color="E5E7EB"/><w:insideH w:val="single" w:sz="4" w:color="E5E7EB"/></w:tblBorders><w:tblCellMar><w:top w:w="60" w:type="dxa"/><w:bottom w:w="60" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid><w:gridCol w:w="5200"/><w:gridCol w:w="2200"/></w:tblGrid>${rijen}</w:tbl>`);
     }
+    // Samenvatting: één kader (tabel met één cel), lichte achtergrond, dunne grijze rand, geen extra kleuren
+    if (m.samenvatting) {
+      const sv = m.samenvatting, regels = [];
+      const r = (inhoud, voor, na) => `<w:p><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before="${voor}" w:after="${na}"/></w:pPr>${inhoud}</w:p>`;
+      regels.push(r(run("Samenvatting", { vet: true, grootte: 12, kleur: DONKER }), 0, 80));
+      if (sv.leeg) regels.push(r(run("Geen relevante artikelen in deze periode.", { grootte: 10, kleur: GRIJS }), 0, 0));
+      else {
+        sv.top.forEach((t, n) => regels.push(r(run(`${n + 1}. `, { grootte: 10 }) + run(opEenRegel(n + 1, t.titel, t.bron, 10, 455), { vet: true, grootte: 10 }) + run(` · ${t.bron}`, { grootte: 10, kleur: GRIJS }), 0, 40)));
+        if (sv.zinnen.length) {
+          regels.push(r(run("Wat betekent dit voor accountmanagers?", { vet: true, grootte: 9.5 }), 80, 20));
+          regels.push(r(run(sv.zinnen.join(" "), { grootte: 9.5, kleur: "374151" }), 0, 0));
+        }
+      }
+      const rand = c => `<w:${c} w:val="single" w:sz="4" w:space="0" w:color="E5E7EB"/>`;
+      delen.push(alinea("", { na: 120 }));
+      delen.push(`<w:tbl><w:tblPr><w:tblW w:w="9638" w:type="dxa"/><w:tblBorders>${["top", "left", "bottom", "right"].map(rand).join("")}</w:tblBorders>`
+        + `<w:tblCellMar><w:top w:w="160" w:type="dxa"/><w:left w:w="200" w:type="dxa"/><w:bottom w:w="160" w:type="dxa"/><w:right w:w="200" w:type="dxa"/></w:tblCellMar></w:tblPr>`
+        + `<w:tblGrid><w:gridCol w:w="9638"/></w:tblGrid><w:tr><w:trPr><w:cantSplit/></w:trPr><w:tc><w:tcPr><w:tcW w:w="9638" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="F8F9FB"/></w:tcPr>${regels.join("")}</w:tc></w:tr></w:tbl>`);
+    }
+
     // Secties per merk
     for (let i = 0; i < m.secties.length; i++) {
       const s = m.secties[i], kleur = KLEUR[s.id] || LINK;
@@ -194,6 +214,16 @@
     if (regel) regels.push(regel);
     return regels;
   }
+  // Kort een titel in (met …) zodat "1. titel · bron" op één regel past.
+  function opEenRegel(nr, titel, bron, grootte, max) {
+    const rest = breedte(`${nr}. `, grootte, "normaal") + breedte(` · ${bron}`, grootte, "normaal");
+    let t = schoon(titel);
+    if (breedte(t, grootte, "vet") + rest <= max) return t;
+    while (t.length > 5 && breedte(t + " …", grootte, "vet") + rest > max) t = t.slice(0, -1);
+    const knip = t.lastIndexOf(" ");                      // op een heel woord afbreken
+    if (knip > 20) t = t.slice(0, knip);
+    return t.replace(/[\s:;,.–-]+$/, "") + " …";
+  }
   const rgb = hex => [0, 2, 4].map(i => (parseInt(hex.substr(i, 2), 16) / 255).toFixed(3)).join(" ");
 
   async function jpegVan(src) {
@@ -261,6 +291,37 @@
       }
     }
     y -= 6;
+
+    // Samenvatting: lichte achtergrond, dunne grijze rand, geen extra kleuren
+    if (m.samenvatting) {
+      const sv = m.samenvatting, P = 12, BIN = INHOUD - 2 * P, X = MARGE + P;
+      const zinRegels = sv.leeg ? [] : breekAf(sv.zinnen.join(" "), 9, "normaal", BIN);
+      const hoogte = P + 16 + (sv.leeg ? 13 : sv.top.length * 14 + (zinRegels.length ? 8 + 13 + zinRegels.length * 12 : 0)) + P - 2;
+      y -= 12;
+      plaatsNodig(hoogte + 10);
+      const top = y;
+      vlak(MARGE, top - hoogte, INHOUD, hoogte, "F8F9FB");
+      for (const [bx, by, bw, bh] of [[MARGE, top - 0.6, INHOUD, 0.6], [MARGE, top - hoogte, INHOUD, 0.6], [MARGE, top - hoogte, 0.6, hoogte], [MARGE + INHOUD - 0.6, top - hoogte, 0.6, hoogte]]) vlak(bx, by, bw, bh, "E5E7EB");
+      let yy = top - P;
+      tekst("Samenvatting", X, yy - 11, 12, "vet"); yy -= 16;
+      if (sv.leeg) { tekst("Geen relevante artikelen in deze periode.", X, yy - 10, 10, "normaal", GRIJS); yy -= 13; }
+      else {
+        sv.top.forEach((t, n) => {
+          const nr = `${n + 1}. `, titel = opEenRegel(n + 1, t.titel, t.bron, 10, BIN);
+          tekst(nr, X, yy - 10, 10);
+          const tx = X + breedte(nr, 10, "normaal");
+          tekst(titel, tx, yy - 10, 10, "vet");
+          tekst(` · ${t.bron}`, tx + breedte(titel, 10, "vet"), yy - 10, 10, "normaal", GRIJS);
+          yy -= 14;
+        });
+        if (zinRegels.length) {
+          yy -= 8;
+          tekst("Wat betekent dit voor accountmanagers?", X, yy - 9, 9.5, "vet"); yy -= 13;
+          for (const r of zinRegels) { tekst(r, X, yy - 9, 9, "normaal", "374151"); yy -= 12; }
+        }
+      }
+      y = top - hoogte - 4;
+    }
 
     // Secties
     for (let i = 0; i < m.secties.length; i++) {
