@@ -7029,5 +7029,523 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-18T08:52:41+00:00"
   }
+ },
+ "b97d90a518697eb9": {
+  "id": "b97d90a518697eb9",
+  "titel": "AH-clash: Frustratie, angst voor Ahold en onhandige Van Egmond",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203618/ah-clash-angst-voor-ahold-gijzeling-en-onhandige-van-egmond",
+  "gepubliceerd": "2026-12-18T09:11:00+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn",
+    "delhaize"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "d3d34c1511f30eda",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Interne AH-strijd over het bezorgconcept Maaltijd Thuis; bedrijfsnieuws, maar Albert Heijn is grote klant.",
+   "samenvatting": "Franchisers en Albert Heijn zijn het oneens over het bezorgconcept Maaltijd Thuis. Ook ex-ceo Marit van Egmond speelt een rol in de discussie.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "324cecf4b1e87b29": {
+  "id": "324cecf4b1e87b29",
+  "titel": "Peiling: AH verhoogt prijzen, concurrentie volgt unaniem",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203690/peiling-ah-verhoogt-prijzen-concurrentie-volgt-unaniem",
+  "gepubliceerd": "2026-12-18T12:44:38+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "324cecf4b1e87b29",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Prijsverhogingen bij bijna alle supermarktformules in december; direct effect op prijzen en promoties.",
+   "samenvatting": "Na een korte prijzenslag rond budgetmerken hebben bijna alle supermarktformules in december hun prijzen weer verhoogd, volgens een peiling.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "6c79555ee720263a": {
+  "id": "6c79555ee720263a",
+  "titel": "🎧 Distrifood Podcast: Het supermarktjaar 2026",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203673/%f0%9f%8e%a7-distrifood-podcast-het-supermarktjaar-2026",
+  "gepubliceerd": "2026-12-18T12:25:01+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "6c79555ee720263a",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Podcast met jaaroverzicht; podcasts krijgen maximaal score 1.",
+   "samenvatting": "Distrifood blikt in een podcast terug op het supermarktjaar 2026 en kijkt vooruit naar 2027.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "1e849a78040582e6": {
+  "id": "1e849a78040582e6",
+  "titel": "Britse kerstgroenten voor 1 penny: Lidl, Aldi en Morrisons breken record",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203681/britse-kerstgroenten-voor-1-penny-lidl-aldi-en-morrisons-breken-record",
+  "gepubliceerd": "2026-12-18T09:40:41+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "lidl",
+    "aldi"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1e849a78040582e6",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Britse prijzenoorlog om kerstgroenten; buitenlandse markt zonder directe impact op NL/BE-schap.",
+   "samenvatting": "In het Verenigd Koninkrijk verkopen Aldi, Lidl en Morrisons kerstgroenten nu voor 1 penny per zak, een nieuw prijsrecord.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "881192262bc2e63e": {
+  "id": "881192262bc2e63e",
+  "titel": "Terugblik: retailjaar 2026 in 10 interviews",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/algemeen/terugblik-retailjaar-2026-in-10-interviews/",
+  "gepubliceerd": "2026-12-18T14:18:43+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "881192262bc2e63e",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Jaarterugblik in interviewvorm; terugblikken vallen onder weekoverzichten met maximaal score 1.",
+   "samenvatting": "Terugblik op het retailjaar 2026 aan de hand van tien interviews met retailers en managers.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "f0e20878eebd8aa5": {
+  "id": "f0e20878eebd8aa5",
+  "titel": "Onderzoek: “Voedingsinflatie niet het gevolg van stijgende winstmarges supermarkten”",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/onderzoek-voedingsinflatie-niet-het-gevolg-van-stijgende-winstmarges-supermarkten/",
+  "gepubliceerd": "2026-12-18T10:53:51+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "f0e20878eebd8aa5",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Onderzoek naar prijsstijgingen in supermarkten; raakt de prijsdiscussie met retailers en de concurrentiepositie.",
+   "samenvatting": "Onderzoek stelt dat forse prijsstijgingen van de afgelopen vijf jaar niet door hogere retailermarges kwamen, maar mogelijk deels door gebrek aan concurrentie.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "64876256dba59111": {
+  "id": "64876256dba59111",
+  "titel": "FrieslandCampina wil kaassite in Brugge sluiten: 160 jobs op de tocht",
+  "bron": "RetailDetail NL",
+  "via": "retaildetail-nl",
+  "link": "https://www.retaildetail.nl/news/food/frieslandcampina-kaassite-brugge-sluiting/",
+  "gepubliceerd": "2026-12-18T08:21:12+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "275b5280c6370c0e",
+   "score": 2,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Sluiting kaaslocatie van FrieslandCampina-dochter Velder; FrieslandCampina is directe zuivelconcurrent, dus relevant voor het zuivelveld.",
+   "samenvatting": "FrieslandCampina-dochter Velder wil de kaassite in Brugge in 2027 sluiten, waardoor 160 banen verdwijnen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "42984a5723be3c23": {
+  "id": "42984a5723be3c23",
+  "titel": "[Filet Pur] In vrije val",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/filet-pur-in-vrije-val/",
+  "gepubliceerd": "2026-12-18T11:23:40+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "42984a5723be3c23",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Column over conflicten tussen retailers en fabrikanten; opinies krijgen maximaal score 1.",
+   "samenvatting": "Column van RetailDetail BE over ruzies tussen retailers en fabrikanten. De tekst is vooral beeldend en weinig concreet.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "fcf398701797ae20": {
+  "id": "fcf398701797ae20",
+  "titel": "[Interview] “Wij willen een schokdemper tegen de inflatie zijn” (Geoffroy Gersdorff, Carrefour Belgium)",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/interview-wij-willen-een-schokdemper-tegen-de-inflatie-zijn-geoffroy-gersdorff-carrefour-belgium/",
+  "gepubliceerd": "2026-12-18T07:34:42+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "carrefour",
+    "retail",
+    "boodschappen"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "fcf398701797ae20",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Carrefour België onderhandelt intensief met leveranciers over prijsverhogingen; direct relevant voor inkoopgesprekken.",
+   "samenvatting": "De CEO van Carrefour België zegt dat de retailer intensief onderhandelt met leveranciers die forse tariefverhogingen eisen, en wil als schokdemper tegen inflatie werken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "b959239dfe115496": {
+  "id": "b959239dfe115496",
+  "titel": "Terugblik: deze retailmanagers vonden een nieuwe uitdaging in 2026",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/terugblik-deze-retailmanagers-vonden-een-nieuwe-uitdaging-in-2026/",
+  "gepubliceerd": "2026-12-17T15:04:22+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b959239dfe115496",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Benoemingen van retail- en merkmanagers; personeelsnieuws, maximaal score 1.",
+   "samenvatting": "Overzicht van retailers en merkenmultinationals die in 2026 nieuwe toplui kregen. Sommige benoemingen starten pas in 2027.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "4609fd43e250df28": {
+  "id": "4609fd43e250df28",
+  "titel": "Ikea zet vaart achter kleinere winkels en wil supermarkten in huis halen",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/wonen/ikea-kleinere-winkels-supermarkten/",
+  "gepubliceerd": "2026-12-17T14:45:38+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "4609fd43e250df28",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Ikea-expansie met compacte winkels en supermarkten in megawinkels; nieuwe retailvorm, indirect relevant.",
+   "samenvatting": "Ikea wil in twee jaar 200 tot 300 compacte winkels openen en in bestaande megawinkels onder meer supermarkten huisvesten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "0f7e443673c68972": {
+  "id": "0f7e443673c68972",
+  "titel": "Colruyt, Coca-Cola en 18 andere bedrijven eisen coherent beleid voor emissievrij transport",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/colruyt-coca-cola-en-18-andere-bedrijven-eisen-coherent-beleid-voor-emissievrij-transport/",
+  "gepubliceerd": "2026-12-17T13:24:01+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "colruyt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "0f7e443673c68972",
+   "score": 1,
+   "impact": 1.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Duurzaamheidscoalitie van Belgische CEO's, waaronder Colruyt en Coca-Cola; geen directe salesimpact.",
+   "samenvatting": "Twintig Belgische CEO's vragen de overheden om één actieplan voor emissievrij vrachtvervoer.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "5093673fb12e5832": {
+  "id": "5093673fb12e5832",
+  "titel": "Colruyt opent ten vroegste in april op zondag",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/colruyt-opent-ten-vroegste-in-april-op-zondag/",
+  "gepubliceerd": "2026-12-17T08:38:20+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "colruyt",
+    "boodschappen"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "3a904305f62687d8",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Zondagsopening van Colruyt pas vanaf april; winkeltijden, geen directe impact op assortiment of schap.",
+   "samenvatting": "Colruyt opent op zondag pas in april, het overleg met de vakbonden start in januari. De keten verwacht dat haar marktaandeel onder druk blijft staan.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "017455afc655b8b1": {
+  "id": "017455afc655b8b1",
+  "titel": "Cyberhacks treffen nu ook Sainsbury’s, Cdiscount, XXL Nutrition…",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/algemeen/cyberhacks-treffen-nu-ook-sainsburys-cdisount-xxl-nutrition/",
+  "gepubliceerd": "2026-12-16T13:24:01+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "017455afc655b8b1",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Cyberincidenten bij retailers; IT-nieuws zonder directe impact op zuivel, ijs, drank of schap.",
+   "samenvatting": "Sainsbury's, Cdiscount en XXL Nutrition melden dat hackers mogelijk gevoelige klantgegevens hebben buitgemaakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "5b4487efed07a21e": {
+  "id": "5b4487efed07a21e",
+  "titel": "Wereldprimeur in Gent: Decathlon opent eerste fietsenwinkel",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/vrije-tijd/wereldprimeur-in-gent-decathlon-opent-eerste-fietsenwinkel/",
+  "gepubliceerd": "2026-12-16T07:34:05+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "5b4487efed07a21e",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Decathlon opent een fietsenwinkel in Gent; niet relevant voor zuivel, ijs of drank.",
+   "samenvatting": "Decathlon opent eind februari in Gent een winkel die volledig in het teken staat van fietsen en stedelijke mobiliteit.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "b978de1fc85b2d0d": {
+  "id": "b978de1fc85b2d0d",
+  "titel": "Colruyt blijft marktaandeel inleveren, lastige tweede jaarhelft verwacht",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/colruyt-blijft-marktaandeel-inleveren-lastige-tweede-jaarhelft-verwacht/",
+  "gepubliceerd": "2026-12-15T17:36:48+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "colruyt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c6847a97721198ec",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Colruyt verliest marktaandeel in foodretail; indirect relevant als klantcontext voor het gesprek met de keten.",
+   "samenvatting": "Colruyt Group zag de omzet in het eerste halfjaar met 0,5% stijgen, maar in foodretail daalden omzet en marktaandeel van Colruyt Laagste Prijzen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "767f2bdb97ce394b": {
+  "id": "767f2bdb97ce394b",
+  "titel": "Jumbo België trekt opnieuw ex-Lidl manager aan",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/jumbo-belgie-trekt-opnieuw-ex-lidl-manager-aan/",
+  "gepubliceerd": "2026-12-15T14:22:30+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "jumbo",
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "767f2bdb97ce394b",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Nieuwe operationeel directeur bij Jumbo België; personeelsnieuws, mogelijk relevant voor accountcontacten.",
+   "samenvatting": "Jumbo België heeft Jeroen Bal aangesteld als operationeel directeur. Hij heeft eerder bij Lidl gewerkt, net als andere directieleden.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "275b5280c6370c0e": {
+  "id": "275b5280c6370c0e",
+  "titel": "FrieslandCampina-dochter sluit kaasfabriek in België",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917662/frieslandcampina-dochter-sluit-kaasfabriek-in-belgi",
+  "gepubliceerd": "2026-12-18T11:05:00+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "frieslandcampina"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "275b5280c6370c0e",
+   "score": 2,
+   "impact": 4.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Sluiting kaaslocatie van FrieslandCampina-dochter Velder; FrieslandCampina is directe zuivelconcurrent, dus relevant voor het zuivelveld.",
+   "samenvatting": "Velder, dochter van FrieslandCampina, wil de verouderde kaaslocatie in het Belgische Brugge sluiten vanwege teruglopende afzetvolumes en hoge kosten.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
+ },
+ "14b4c4cf5a986656": {
+  "id": "14b4c4cf5a986656",
+  "titel": "De eiwitshift is dood, leve de eiwitschok",
+  "bron": "Doorbraak.be",
+  "via": "google-isey-nl",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11Nlk4NFFYV1JaMjloSEFMaU5QQzFYYldtdUFpOE5haDhEYlJRQ2kxNGwtS3FqNHBodlpvcEZXMG1kejctYzBoSFZTSXlpY3FJT1FPeVY2XzBpbWYteGVaQUJ1YktqN2ZNQW5TcGJn?oc=5",
+  "gepubliceerd": "2026-11-26T08:00:00+00:00",
+  "eerst_gezien": "2026-12-19T08:41:07.226872+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "isey": [
+    "merkzoekopdracht"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "14b4c4cf5a986656",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Titel gaat over de eiwittrend, wat raakt aan high-protein zuivel, maar de tekst ontbreekt en de inhoud is niet te beoordelen.",
+   "samenvatting": "Opiniestuk van Doorbraak.be over de eiwittrend in voeding. Alleen de titel is beschikbaar, dus de inhoud kan niet worden beoordeeld.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-19T08:41:07+00:00"
+  }
  }
 }
