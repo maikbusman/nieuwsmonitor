@@ -7547,5 +7547,112 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-19T08:41:07+00:00"
   }
+ },
+ "0e5ea899347ca089": {
+  "id": "0e5ea899347ca089",
+  "titel": "Lidl vermindert weekacties: 'Komt werkbelasting ten goede'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203621/lidl-vermindert-weekacties-komt-werkbelasting-ten-goede",
+  "gepubliceerd": "2026-12-21T06:07:00+00:00",
+  "eerst_gezien": "2026-12-21T09:00:05.676789+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "lidl"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "0e5ea899347ca089",
+   "score": 2,
+   "impact": 6.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Lidl schrapt weekacties, wat direct invloed heeft op promotieplanning en promotiemogelijkheden voor leveranciers.",
+   "samenvatting": "Lidl gaat het aantal weekacties terugschroeven om de werkdruk te verlagen, na kritiek van vakbond FNV. Beide partijen voeren constructieve gesprekken.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-21T09:00:05+00:00"
+  }
+ },
+ "c96737450d38ceb5": {
+  "id": "c96737450d38ceb5",
+  "titel": "[Analyse] El Niño dreigt koffie en chocolade opnieuw duurder te maken",
+  "bron": "RetailDetail BE",
+  "via": "retaildetail-be",
+  "link": "https://www.retaildetail.be/nl/news/food/el-nino-koffie-chocolade-duurder/",
+  "gepubliceerd": "2026-12-21T07:46:00+00:00",
+  "eerst_gezien": "2026-12-21T09:00:05.676789+00:00",
+  "toegang": "gratis",
+  "tabs": {
+   "algemeen": [
+    "retail"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "c96737450d38ceb5",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Prijsdruk op koffie en cacao raakt supermarktmarges, maar het gaat niet direct om zuivel of schapbeslissingen.",
+   "samenvatting": "Een analyse waarschuwt dat El Niño koffie, cacao, suiker en palmolie in 2027 opnieuw duurder kan maken. Dat zet de marges van producenten en retailers onder druk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-21T09:00:05+00:00"
+  }
+ },
+ "e2974e02ff007c36": {
+  "id": "e2974e02ff007c36",
+  "titel": "ACM: concurrentie op A-merken in supermarkten schiet tekort",
+  "bron": "FoodPersonality",
+  "via": "foodpersonality-via-google",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUFsOFVlejRfa0xWRzZRbWZXMUJGTHBxT3dZbTFsNFR6VnI0WFdveXotY3JvRjZ5YWoyUHZuUVJTbUd4dExVT2FaVlRKeFh3WmRQdjlWc3BZUHYyTXVnaEtwRHVMRDFjZEVkRmtqeXdzc1BzaTFpRmpFOUhfRHUxeEVNRTk1dkkzQzhBNXk0eU9PNXZnLXJZSm5pb29ldUtka0lZaEdFRGVtV1lSSUNockhjQXg2SDk2TWJMYWhmbnpVOGVldUE?oc=5",
+  "gepubliceerd": "2026-12-16T12:27:00+00:00",
+  "eerst_gezien": "2026-12-21T09:00:05.676789+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "a-merk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "5325204fdc00d189",
+   "score": 2,
+   "impact": 7.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Raakt de concurrentiepositie van A-merken in supermarkten, direct relevant voor een A-merk salesteam.",
+   "samenvatting": "De ACM stelt dat de concurrentie op A-merken in supermarkten onvoldoende is. De beschikbare tekst bevat verder geen details.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-21T09:00:05+00:00"
+  }
+ },
+ "cde59dce01021173": {
+  "id": "cde59dce01021173",
+  "titel": "EU's new data center rating has a green certificate loophole",
+  "bron": "IO+",
+  "via": "google-spraga-en",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR01YaGhaSDQ5dFBocnZLVFFHeWFPc3g3Y3J3TlFkQ3FBVkdQNjFUV3RwSXdrdnZMVlZjRnZRSU1IcktXYXFEWm1LUHFNMmVSUU0xNWdJVVBKTXJCYzZOazhjbmN1OFVhQUxHYmFBNVphTGNfTjZFQmk1TWEyREI4VS1fYm93SVBaQVFPVGMwNA?oc=5",
+  "gepubliceerd": "2026-09-23T07:00:00+00:00",
+  "eerst_gezien": "2026-12-21T09:00:05.676789+00:00",
+  "toegang": "onbekend",
+  "tabs": {
+   "spraga": [
+    "merkzoekopdracht"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "cde59dce01021173",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Gaat over EU-regels voor datacenters en groene certificaten, niets over zuivel, drank, ijs of supermarkten.",
+   "samenvatting": "IO+ meldt dat een nieuwe EU-beoordeling van datacenters een mogelijke achterdeur bij groene certificaten bevat. De tekst is verder niet beschikbaar.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-21T09:00:05+00:00"
+  }
  }
 }
