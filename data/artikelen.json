@@ -7926,5 +7926,108 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-22T08:55:20+00:00"
   }
+ },
+ "5f3b982dc622a825": {
+  "id": "5f3b982dc622a825",
+  "titel": "Picnic krijgt met Migros sterke nieuwe inkooppartner",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203859/picnic-krijgt-met-migros-sterke-nieuwe-inkooppartner",
+  "gepubliceerd": "2026-12-23T07:44:00+00:00",
+  "eerst_gezien": "2026-12-23T08:55:10.753486+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "picnic"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "5f3b982dc622a825",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [],
+   "uitleg": "Inkoopsamenwerking tussen supermarkten, alleen indirect relevant voor inkoopmacht en listings van A-merken.",
+   "samenvatting": "Het Zwitserse concern Migros sluit zich aan bij het inkoopverbond Everest. Volgens de titel wordt Migros daarmee een nieuwe inkooppartner van Picnic.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-23T08:55:10+00:00"
+  }
+ },
+ "1094bd484dbfd3ee": {
+  "id": "1094bd484dbfd3ee",
+  "titel": "Strijd op het koffieschap: Promodruk naar ongekende hoogte",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/202919/strijd-op-het-koffieschap-promodruk-naar-ongekende-hoogte",
+  "gepubliceerd": "2026-12-22T12:13:00+00:00",
+  "eerst_gezien": "2026-12-23T08:55:10.753486+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "promodruk"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1094bd484dbfd3ee",
+   "score": 1,
+   "impact": 4.0,
+   "tabs": [],
+   "uitleg": "Promodruk op koffie zegt iets over promotiebeleid, maar raakt de eigen categorieën niet direct.",
+   "samenvatting": "De koffiecategorie kampt met een volumeprobleem, terwijl de promodruk en de omzet in de categorie juist sterk stijgen.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-23T08:55:10+00:00"
+  }
+ },
+ "ba9d7ce845ab0f9b": {
+  "id": "ba9d7ce845ab0f9b",
+  "titel": "Voeding zonder suiker vaak duurder, bond wil ander prijsbeleid",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203784/voeding-zonder-suiker-vaak-duurder-bond-wil-ander-prijsbeleid",
+  "gepubliceerd": "2026-12-22T09:58:31+00:00",
+  "eerst_gezien": "2026-12-23T08:55:10.753486+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "ba9d7ce845ab0f9b",
+   "score": 2,
+   "impact": 5.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Raakt prijsbeleid voor gezonde voeding en is relevant voor prijsgesprekken met supermarkten over gezonde producten.",
+   "samenvatting": "Suikervrije of suikerarme voeding is vaak duurder dan suikerhoudende varianten, volgens de Consumentenbond na onderzoek naar 70 producten. De bond vraagt om ander prijsbeleid.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-23T08:55:10+00:00"
+  }
+ },
+ "7845aad0b4158001": {
+  "id": "7845aad0b4158001",
+  "titel": "Carrefour slachtoffer van cyberincident, klantgegevens zijn gestolen",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203788/carrefour-slachtoffer-van-cyberincident-klantgegevens-zijn-gestolen",
+  "gepubliceerd": "2026-12-22T08:53:00+00:00",
+  "eerst_gezien": "2026-12-23T08:55:10.753486+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "carrefour"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "7845aad0b4158001",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [],
+   "uitleg": "Cyberhack bij een supermarktformule; beveiligingsnieuws met nauwelijks invloed op assortiment of schap.",
+   "samenvatting": "Carrefour België is getroffen door een cyberincident waarbij persoonsgegevens van klanten met een Carrefour Bonus Card zijn buitgemaakt.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-23T08:55:10+00:00"
+  }
  }
 }
