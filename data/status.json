@@ -1,9 +1,9 @@
 {
- "laatste_run": "2026-12-24T08:56:39+00:00",
- "laatste_geslaagde_run": "2026-12-24T08:56:39+00:00",
- "laatste_status": "ok",
- "laatste_melding": null,
- "volgende_scan": "2026-12-25T08:05:00+00:00",
- "aantal_artikelen": 309,
+ "laatste_run": "2026-12-25T08:54:19+00:00",
+ "laatste_geslaagde_run": "2026-12-25T08:54:19+00:00",
+ "laatste_status": "gedeeltelijk",
+ "laatste_melding": "3 bron(nen) met fout",
+ "volgende_scan": "2026-12-26T08:05:00+00:00",
+ "aantal_artikelen": 313,
  "wachtrij": 0
 }

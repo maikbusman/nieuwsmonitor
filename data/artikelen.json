@@ -8373,5 +8373,117 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-24T08:56:39+00:00"
   }
+ },
+ "9e020c4bd19d4be5": {
+  "id": "9e020c4bd19d4be5",
+  "titel": "Het jaar van AH in 11 punten: Zeldzame onrust bij marktleider",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203872/het-jaar-van-ah-in-11-punten-zeldzame-onrust-bij-marktleider",
+  "gepubliceerd": "2026-12-24T11:29:45+00:00",
+  "eerst_gezien": "2026-12-25T08:54:19.689434+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "albert heijn"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "9e020c4bd19d4be5",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Jaaroverzicht van Albert Heijn; retrospectieve rubrieken vallen onder maximaal score 1.",
+   "samenvatting": "Distrifood blikt in elf punten terug op 2026 voor Albert Heijn, met een cybercrisis en veel personeelswisselingen in het management.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-25T08:54:19+00:00"
+  }
+ },
+ "191ad3268ad4ad38": {
+  "id": "191ad3268ad4ad38",
+  "titel": "Carrefour in België dichtst bij huis, Albert Heijn verste weg",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203983/carrefour-in-belgie-dichtst-bij-huis-albert-heijn-verste-weg",
+  "gepubliceerd": "2026-12-24T11:10:29+00:00",
+  "eerst_gezien": "2026-12-25T08:54:19.689434+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "supermarkt",
+    "albert heijn",
+    "delhaize",
+    "carrefour"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "191ad3268ad4ad38",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Consumentenonderzoek over winkelnabijheid in België; geen directe invloed op zuivel, prijzen of schap.",
+   "samenvatting": "Volgens een onderzoek is Carrefour voor 24 procent van de Belgen de dichtstbijzijnde supermarkt, gevolgd door Delhaize met 20 procent. Albert Heijn is het verst weg.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-25T08:54:19+00:00"
+  }
+ },
+ "c738505715aae6c1": {
+  "id": "c738505715aae6c1",
+  "titel": "Britse boeren woedend over stuntactie kerstgroenten: 'Klap in gezicht'",
+  "bron": "Distrifood",
+  "via": "distrifood",
+  "link": "https://www.distrifood.nl/203975/britse-boeren-woedend-over-prijzenoorlog-kerstgroenten-klap-in-het-gezicht",
+  "gepubliceerd": "2026-12-24T10:05:56+00:00",
+  "eerst_gezien": "2026-12-25T08:54:19.689434+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "lidl",
+    "aldi"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "1e849a78040582e6",
+   "score": 1,
+   "impact": 2.0,
+   "tabs": [
+    "algemeen"
+   ],
+   "uitleg": "Britse prijsactie met kerstgroenten; buitenlands nieuws zonder directe impact op NL/BE zuivel of schap.",
+   "samenvatting": "Aldi, Lidl en Morrisons verkopen Britse kerstgroenten voor 1 penny per zak. Britse boeren zijn woedend en noemen de actie schadelijk.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-25T08:54:19+00:00"
+  }
+ },
+ "b19c62e652aa9ea4": {
+  "id": "b19c62e652aa9ea4",
+  "titel": "Vloeibare zuivel houdt afstand van prijsputje",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/melk/artikel/10917702/vloeibare-zuivel-houdt-afstand-van-prijsputje",
+  "gepubliceerd": "2026-12-24T15:20:00+00:00",
+  "eerst_gezien": "2026-12-25T08:54:19.689434+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "isey": [
+    "zuivel"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "b19c62e652aa9ea4",
+   "score": 1,
+   "impact": 3.0,
+   "tabs": [
+    "isey"
+   ],
+   "uitleg": "Rauwe melkprijs beïnvloedt indirect de zuivelkosten, maar er is geen direct merk-, concurrent- of schapnieuws voor Ísey.",
+   "samenvatting": "De spotprijs voor rauwe melk stijgt rond de Kerstdagen iets, na een sterke daling vorig jaar. Het artikel vergelijkt dit met 2022.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-25T08:54:19+00:00"
+  }
  }
 }
