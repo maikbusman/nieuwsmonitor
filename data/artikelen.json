@@ -8485,5 +8485,30 @@
    "model": "Claude (haiku) via Pro-abonnement",
    "beoordeeld_op": "2026-12-25T08:54:19+00:00"
   }
+ },
+ "d87fd0ce88e79ac8": {
+  "id": "d87fd0ce88e79ac8",
+  "titel": "Varkensvleesproductie in EU toont tekenen van krimp",
+  "bron": "Boerenbusiness",
+  "via": "boerenbusiness",
+  "link": "https://www.boerenbusiness.nl/varkens/artikel/10917694/varkensvleesproductie-in-eu-toont-tekenen-van-krimp",
+  "gepubliceerd": "2026-12-26T07:00:00+00:00",
+  "eerst_gezien": "2026-12-26T08:45:10.208787+00:00",
+  "toegang": "abonnement",
+  "tabs": {
+   "algemeen": [
+    "plus"
+   ]
+  },
+  "beoordeling": {
+   "verhaal": "d87fd0ce88e79ac8",
+   "score": 0,
+   "impact": 1.0,
+   "tabs": [],
+   "uitleg": "Varkensvleesslachtingen in de EU hebben geen directe invloed op zuivel, skyr, kombucha of ijs en niet op het supermarktschap van onze merken.",
+   "samenvatting": "De Europese varkensslachtingen groeiden in de eerste helft van 2026 nog, maar in het derde kwartaal zijn de aantallen nagenoeg gestabiliseerd.",
+   "model": "Claude (haiku) via Pro-abonnement",
+   "beoordeeld_op": "2026-12-26T08:45:10+00:00"
+  }
  }
 }
